@@ -1,0 +1,189 @@
+{
+"batterie": [
+{
+"f": "img/batterie-0.jpg",
+"c": "Photo : FailedImitator · CC BY-SA 2.0",
+"u": "https://www.flickr.com/photos/25144737@N08/4071064709"
+},
+{
+"f": "img/batterie-1.jpg",
+"c": "Photo : Doug Waldron · CC BY-SA 2.0",
+"u": "https://www.flickr.com/photos/96713863@N00/2472899811"
+}
+],
+"biais": [
+{
+"f": "img/biais-0.jpg",
+"c": "Photo : Todd Chandler · CC BY-SA 2.0",
+"u": "https://www.flickr.com/photos/46864401@N07/10120260443"
+},
+{
+"f": "img/biais-1.jpg",
+"c": "Photo : Images_of_Money · CC BY 2.0",
+"u": "https://www.flickr.com/photos/59937401@N07/5857443389"
+}
+],
+"ciel": [
+{
+"f": "img/ciel-0.jpg",
+"c": "Photo : Cindy Funk · CC BY 2.0",
+"u": "https://www.flickr.com/photos/84858864@N00/2514854823"
+}
+],
+"deepfake": [
+{
+"f": "img/deepfake-0.jpg",
+"c": "Photo : stefan.erschwendner · CC BY 2.0",
+"u": "https://www.flickr.com/photos/75243987@N00/5369668460"
+}
+],
+"desj": [
+{
+"f": "img/desj-0.jpg",
+"c": "Photo : Debs (ò‿ó)♪ · CC BY 2.0",
+"u": "https://www.flickr.com/photos/30223382@N06/4687828358"
+}
+],
+"dmarc": [
+{
+"f": "img/dmarc-0.jpg",
+"c": "Photo : Robert Scoble · CC BY 2.0",
+"u": "https://www.flickr.com/photos/35034363287@N01/4632633277"
+}
+],
+"evier": [
+{
+"f": "img/evier-0.jpg",
+"c": "Photo : spierzchala · CC BY 2.0",
+"u": "https://www.flickr.com/photos/56261168@N00/2682229531"
+}
+],
+"golf": [
+{
+"f": "img/golf-0.jpg",
+"c": "Photo : Trostle · CC BY 2.0",
+"u": "https://www.flickr.com/photos/42183150@N00/6994905691"
+},
+{
+"f": "img/golf-1.jpg",
+"c": "Photo : One Tree Hill Studios · CC BY-SA 2.0",
+"u": "https://www.flickr.com/photos/13672753@N00/1975875218"
+}
+],
+"gps": [
+{
+"f": "img/gps-0.jpg",
+"c": "Photo : ken2004 · CC BY 2.0",
+"u": "https://www.flickr.com/photos/81664624@N00/6136242860"
+}
+],
+"hash": [
+{
+"f": "img/hash-0.jpg",
+"c": "Photo : Auteur inconnu · CC0",
+"u": "https://www.rawpixel.com/image/5908216/image-background-public-domain-laptop"
+}
+],
+"interets": [
+{
+"f": "img/interets-0.jpg",
+"c": "Photo : 401(K) 2013 · CC BY-SA 2.0",
+"u": "https://www.flickr.com/photos/68751915@N05/6793819699"
+}
+],
+"passkey": [
+{
+"f": "img/passkey-0.jpg",
+"c": "Photo : mroach · CC BY-SA 2.0",
+"u": "https://www.flickr.com/photos/73569497@N00/2836146903"
+}
+],
+"pqc": [
+{
+"f": "img/pqc-1.jpg",
+"c": "Photo : IBM España. · Domaine public",
+"u": "https://www.flickr.com/photos/115281417@N03/26744876961"
+}
+],
+"qc2026": [
+{
+"f": "img/qc2026-1.jpg",
+"c": "Photo : comicpie · CC BY 2.0",
+"u": "https://www.flickr.com/photos/90678392@N00/6001881647"
+},
+{
+"f": "img/qc2026-2.jpg",
+"c": "Photo : comicpie · CC BY 2.0",
+"u": "https://www.flickr.com/photos/90678392@N00/6002432792"
+}
+],
+"quebec": [
+{
+"f": "img/quebec-0.jpg",
+"c": "Photo : Me in ME · CC BY 2.0",
+"u": "https://www.flickr.com/photos/12357841@N02/11251303773"
+},
+{
+"f": "img/quebec-1.jpg",
+"c": "Photo : zerojay · CC BY 2.0",
+"u": "https://www.flickr.com/photos/15969266@N04/2941805405"
+}
+],
+"ransom": [
+{
+"f": "img/ransom-0.jpg",
+"c": "Photo : Christiaan Colen · CC BY-SA 2.0",
+"u": "https://www.flickr.com/photos/132889348@N07/20012127713"
+},
+{
+"f": "img/ransom-1.jpg",
+"c": "Photo : Christiaan Colen · CC BY-SA 2.0",
+"u": "https://www.flickr.com/photos/132889348@N07/20446354369"
+}
+],
+"scrutin": [
+{
+"f": "img/scrutin-1.jpg",
+"c": "Photo : secretlondon123 · CC BY-SA 2.0",
+"u": "https://www.flickr.com/photos/25834786@N03/2462581488"
+}
+],
+"sommeil": [
+{
+"f": "img/sommeil-1.jpg",
+"c": "Photo : Carlos Ebert · CC BY 2.0",
+"u": "https://www.flickr.com/photos/42042512@N00/14161813006"
+}
+],
+"usa": [
+{
+"f": "img/usa-0.jpg",
+"c": "Photo : Bernt Rostad · CC BY 2.0",
+"u": "https://www.flickr.com/photos/67975030@N00/3547624867"
+},
+{
+"f": "img/usa-1.jpg",
+"c": "Photo : Phil Roeder · CC BY 2.0",
+"u": "https://www.flickr.com/photos/88876166@N00/5596155149"
+}
+],
+"verglas": [
+{
+"f": "img/verglas-0.jpg",
+"c": "Photo : LadyDragonflyCC - >;< · CC BY 2.0",
+"u": "https://www.flickr.com/photos/19646481@N06/11542081846"
+},
+{
+"f": "img/verglas-1.jpg",
+"c": "Photo : LadyDragonflyCC - >;< · CC BY 2.0",
+"u": "https://www.flickr.com/photos/19646481@N06/11541965245"
+}
+],
+"zt": [
+{
+"f": "img/zt-0.jpg",
+"c": "Photo : mbergisch · CC BY 2.0",
+"u": "https://www.flickr.com/photos/12431307@N08/2059717145"
+}
+]
+}

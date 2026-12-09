@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Déclic</title>
+<meta name="claude:search" content="Déclic est une petite app mobile de culture générale en français : des leçons courtes en cartes illustrées qu'on fait défiler, suivies d'un mini quiz. On y gagne des points et des niveaux, on suit un objectif de minutes par jour et une série de jours consécutifs. Les leçons couvrent l'actualité, la politique, la cybersécurité, la fraude, le futur, la techno, l'histoire, la science, l'argent, le cerveau et des trucs pratiques comme survolter une batterie. Ressemble à une app de micro-apprentissage par cartes.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Déclic">
+<meta name="theme-color" content="#162127">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calme, haut de gamme, comme une app domotique soignée; précis sans être froid
+   IDEA: un tableau de bord personnel du savoir : cartes charbon et cartes pierre posées sur un fond taupe
+   PICTURE: un cadran à graduations orange qui se remplit avec tes minutes du jour; chaque leçon porte son dessin dans un médaillon arrondi
+   COLOUR and TYPE: café #724b39, laiton antique #cf9d78, vert jungle foncé #162127 (fonds clairs teintés laiton); Outfit 300 à 600
+   LAYOUT: salutation, cadran, deux tuiles de stats, leçon du jour, grille alternée sombre/claire, barre d'onglets flottante */
+:root{color-scheme:light dark;--bg:light-dark(#e8dacb,#0f171b);--bg2:light-dark(#dccbb8,#162127);--ink:light-dark(#162127,#f3e9dd);--mute:light-dark(#6e6054,#a99d90);--panel:#162127;--pink:#f3e9dd;--stone:light-dark(#f6efe6,#1f2f37);--stoneink:light-dark(#162127,#f3e9dd);--line:light-dark(rgba(22,33,39,.09),rgba(243,233,221,.1));--chip:light-dark(rgba(255,255,255,.5),rgba(243,233,221,.07));--hot:#cf9d78;--hotink:#162127;--hot2:light-dark(#724b39,#cf9d78);--coffee:#724b39}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(120% 70% at 85% 0%,var(--bg2),var(--bg) 60%) fixed,var(--bg);color:var(--ink);font:16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Outfit,system-ui,sans-serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.01em}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--hot2);outline-offset:2px}
+.home{max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 112px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
+.logo{font:600 26px/1 Outfit,sans-serif;letter-spacing:-.02em}
+.logo i{font-style:normal;color:var(--hot2)}
+.stats{display:flex;gap:8px}
+.pill{background:var(--chip);border-radius:99px;padding:7px 13px 7px 10px;font-size:14px;font-weight:500;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;backdrop-filter:blur(8px)}
+.pill svg{width:17px;height:17px}
+.hi{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.av{position:relative;width:52px;height:52px;border-radius:50%;background:var(--panel);color:var(--pink);display:grid;place-items:center;font:500 22px Outfit,sans-serif}
+.av span{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);background:var(--hot);color:var(--hotink);font-size:11px;font-weight:600;border-radius:99px;padding:1px 8px;white-space:nowrap}
+.ib{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;background:var(--chip)}
+.ib svg{width:20px;height:20px}
+.hello{font-size:clamp(32px,9vw,40px);font-weight:400;margin:6px 0 2px}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.sec{font:500 20px/1.2 Outfit,sans-serif;margin:28px 4px 12px}
+.dark{background:var(--panel);color:var(--pink);border-radius:30px}
+.dialc{padding:18px 18px 16px;position:relative}
+.dialc h3{font-size:19px;font-weight:500}
+.dialc .row{display:flex;justify-content:space-between;align-items:center}
+.tog{width:52px;height:30px;border-radius:99px;background:var(--hot);position:relative;flex:none}
+.tog::after{content:"";position:absolute;right:4px;top:4px;width:22px;height:22px;border-radius:50%;background:#fff}
+.tog.off{background:rgba(255,255,255,.18)}.tog.off::after{right:auto;left:4px}
+.dial{position:relative;max-width:330px;margin:6px auto 0}
+.dial svg{display:block;width:100%;height:auto}
+.dv{position:absolute;left:0;right:0;bottom:4px;text-align:center;line-height:1}
+.dv small{display:block;font-size:12px;opacity:.6;margin-bottom:2px}
+.dv b{font-weight:300;font-size:58px;letter-spacing:-.03em}
+.dv span{display:block;font-size:12px;opacity:.6;margin-top:4px}
+.rb{position:absolute;bottom:10px;width:40px;height:40px;border-radius:50%;background:var(--pink);color:var(--panel);font-size:22px;line-height:1;display:grid;place-items:center}
+.rb.l{left:25%}.rb.r{right:25%;background:var(--hot);color:var(--hotink)}
+.rb:disabled{opacity:.3}
+.dmsg{text-align:center;font-size:14px;opacity:.75;margin:10px 0 12px}
+.week{display:flex;gap:6px;justify-content:center}
+.week span{flex:1;max-width:38px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:500;background:rgba(255,255,255,.08);color:rgba(255,255,255,.6)}
+.week span.on{background:var(--hot);color:var(--hotink)}
+.week span.now{box-shadow:inset 0 0 0 1.5px var(--hot2)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.mini{background:var(--stone);color:var(--stoneink);border-radius:24px;padding:14px;display:flex;align-items:center;gap:10px;text-align:left}
+.mini i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--hot);display:grid;place-items:center}
+.mini i svg{width:20px;height:20px}
+.mini b{display:block;font-weight:500;font-size:22px;line-height:1.1}
+.mini span{font-size:12px;color:var(--mute)}
+.lvl{margin-top:10px;display:grid;gap:7px;background:var(--stone);color:var(--stoneink);border-radius:24px;padding:14px 16px}
+.lvl div{display:flex;justify-content:space-between;gap:8px;font-size:14px;font-weight:500}
+.lvl div span+span{color:var(--mute);font-weight:400}
+.lvl i{display:block;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.lvl i em{display:block;height:100%;background:var(--hot2);border-radius:9px;transition:width .6s}
+.pic{position:relative;border-radius:22px;background:var(--in);padding:10px 12px;overflow:hidden}
+.pic svg{display:block;width:100%;height:auto}
+.arr{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;background:var(--k);color:var(--c);display:grid;place-items:center;font-size:18px}
+.hero{display:block;width:100%;text-align:left;border-radius:30px;background:var(--c);color:var(--k);padding:10px 10px 18px;margin-top:10px;box-shadow:0 24px 50px -30px rgba(0,0,0,.55)}
+.hero .pic svg{max-height:190px}
+.hero .lab{font-size:13px;opacity:.65;margin:14px 10px 4px}
+.hero h2{font-size:clamp(26px,7.4vw,34px);font-weight:400;margin:0 10px 6px}
+.hero p{margin:0 10px 14px;opacity:.75;max-width:36ch}
+.go{display:inline-flex;align-items:center;gap:8px;background:var(--a,var(--hot));color:var(--c,var(--hotink));border-radius:99px;padding:11px 20px;font-weight:500;min-height:46px;margin-left:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{text-align:left;border-radius:26px;background:var(--c);color:var(--k);padding:8px 8px 14px;min-height:190px;display:flex;flex-direction:column;gap:10px;position:relative}
+.tile .pic{border-radius:20px;padding:8px}
+.tile .pic svg{height:74px}
+.tile div:last-child{padding:0 6px}
+.tile h3{font-size:16.5px;font-weight:500;margin-top:2px}
+.tile small{font-size:12px;opacity:.6}
+.nwb{position:absolute;top:14px;right:14px;z-index:1;background:var(--a,var(--hot));color:var(--c,var(--hotink));font-size:11px;font-weight:600;border-radius:99px;padding:3px 9px}
+.done::after{content:"✓";position:absolute;top:14px;right:14px;width:26px;height:26px;border-radius:50%;background:var(--a,var(--hot));color:var(--c,var(--hotink));display:grid;place-items:center;font-weight:600;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{background:var(--chip);border-radius:99px;padding:9px 15px;min-height:40px;font-weight:500;font-size:14.5px}
+.chip.on{background:var(--panel);color:var(--pink)}
+.ask{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--stone);color:var(--stoneink);border-radius:26px;padding:16px;margin-top:10px}
+.ask b{display:block;font:500 17px/1.2 Outfit,sans-serif}
+.ask span{color:var(--mute);font-size:14px}
+.ask svg{flex:none;width:44px;height:44px}
+.big-lvl{background:var(--panel);color:var(--pink);border-radius:30px;padding:22px}
+.big-lvl small{opacity:.7}
+.big-lvl h2{font-size:clamp(30px,9vw,42px);font-weight:400;margin:4px 0 14px}
+.pcard .lvl i em,.big-lvl .lvl i em{background:var(--hot)}
+.big-lvl .lvl{background:none;padding:0;color:inherit}.big-lvl .lvl i{background:rgba(255,255,255,.15)}.big-lvl .lvl div span+span{color:rgba(255,255,255,.6)}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.nums div{background:var(--stone);color:var(--stoneink);border-radius:24px;padding:14px 16px}
+.nums b{display:block;font:300 34px/1.1 Outfit,sans-serif}
+.nums span{font-size:13px;color:var(--mute)}
+.set{background:var(--stone);color:var(--stoneink);border-radius:26px;padding:18px;margin-top:10px}
+.set h3{font-size:18px;margin-bottom:6px}
+.set p{margin:0 0 12px;color:var(--mute);font-size:14px}
+.set .chip{background:var(--line)}.set .chip.on{background:var(--hot);color:var(--hotink)}
+.set ol{margin:12px 0 0;padding-left:22px;font-size:15px}
+.set ol li{margin-bottom:6px}
+.set input[type=time]{background:var(--line);border:0;border-radius:14px;padding:10px 14px;font-size:16px;min-height:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--hot);color:var(--hotink);border-radius:99px;padding:12px 22px;font-weight:500;min-height:48px}
+.note{color:var(--mute);font-size:13px;margin-top:22px}
+.reset{color:var(--mute);text-decoration:underline;font-size:13px;min-height:44px}
+.tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:3;display:flex;gap:4px;padding:6px;background:rgba(22,33,39,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:99px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);width:min(92vw,360px)}
+.tabs button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:50px;border-radius:99px;font-size:13px;font-weight:500;color:rgba(255,255,255,.6)}
+.tabs button svg{width:21px;height:21px;flex:none}
+.tabs button.on{background:var(--hot);color:var(--hotink)}
+.tabs button:not(.on) span{display:none}
+.ls{position:fixed;inset:0;background:#162127;z-index:5;animation:up .35s ease}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.06)}100%{transform:none;opacity:1}}
+@keyframes bob{50%{transform:translateY(-7px)}}
+@media (prefers-reduced-motion:reduce){.ls,.pop,.hint{animation:none!important}.sc{scroll-behavior:auto!important}}
+.bar{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 10px) 14px 18px;background:linear-gradient(var(--c) 62%,transparent);color:var(--k)}
+.bmid{flex:1;display:grid;gap:7px}
+.lt{font-size:12px;opacity:.65;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.segs{display:flex;gap:4px}
+.segs span{flex:1;height:4px;border-radius:4px;background:color-mix(in srgb,var(--k) 18%,transparent)}
+.segs span.on{background:var(--a,var(--hot))}
+.x{width:44px;height:44px;border-radius:50%;font-size:24px;line-height:1;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 10%,transparent);flex:none}
+.lpts{font-weight:500;font-size:13px;white-space:nowrap;padding:5px 11px;border-radius:99px;background:color-mix(in srgb,var(--k) 10%,transparent);max-width:45vw;overflow:hidden;text-overflow:ellipsis}
+.sc{position:absolute;inset:0;outline:none;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior-y:contain;scroll-behavior:smooth}
+.sc::-webkit-scrollbar{display:none}
+.card{position:relative;min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;background:var(--c);color:var(--k);padding:calc(env(safe-area-inset-top) + 84px) 20px calc(env(safe-area-inset-bottom) + 56px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.card>*{max-width:540px;width:100%;margin-inline:auto}
+.hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 16px);text-align:center;font-size:13px;opacity:.6;animation:bob 1.6s ease-in-out infinite}
+.nextup{display:grid;gap:2px;margin-top:6px;padding:14px 16px;border-radius:22px;background:color-mix(in srgb,var(--k) 8%,transparent)}
+.nextup small{font-size:12px;opacity:.6}.nextup b{font-weight:500;font-size:18px}.nextup span{font-size:13px;color:var(--a)}
+figure.ph{margin:0;position:relative;overflow:hidden;border-radius:24px;background:var(--in,#22323a);aspect-ratio:4/3;max-height:40vh}
+figure.ph img{width:100%;height:100%;object-fit:cover;display:block;animation:kb 18s ease-in-out infinite alternate}
+figure.kb1 img{animation-name:kb1}figure.kb2 img{animation-name:kb2}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-2%,-2%)}}
+@keyframes kb1{from{transform:scale(1.12) translate(2%,0)}to{transform:scale(1.02)}}
+@keyframes kb2{from{transform:scale(1.04) translate(0,2%)}to{transform:scale(1.16) translate(1%,-2%)}}
+figure.ph figcaption{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);font-size:10.5px;line-height:1.3;color:#fff;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:99px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tph{aspect-ratio:auto;height:96px;border-radius:20px}.tph figcaption{display:none}
+.hpic{position:relative}.hph{aspect-ratio:16/10;max-height:240px;border-radius:24px}
+@media (prefers-reduced-motion:reduce){figure.ph img{animation:none}}
+.srcs{font-size:13px;opacity:.7}.srcs a{color:inherit}
+.card .k{font-size:13px;opacity:.6}
+.card h2{font-size:clamp(27px,7.8vw,40px);font-weight:400}
+.card p{margin:0;font-size:17px;line-height:1.55;opacity:.9}
+.card .pic svg{max-height:32vh}
+.big{font-size:clamp(64px,21vw,112px);font-weight:300;letter-spacing:-.04em;white-space:nowrap;color:var(--a)}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;background:color-mix(in srgb,var(--k) 8%,transparent);border-radius:20px;padding:14px 18px;min-height:54px;font-weight:500;font-size:16px;transition:transform .15s}
+.opt:active{transform:scale(.98)}
+.opt.ok{background:var(--a);color:var(--c)}
+.opt.no{opacity:.4;text-decoration:line-through}
+.why{font-size:16px;border-left:3px solid var(--a);padding-left:12px;display:none;opacity:.85}
+.why.on{display:block}
+.score{font:300 clamp(80px,26vw,130px)/1 Outfit,sans-serif;letter-spacing:-.04em;color:var(--a)}
+.tally{display:grid;gap:6px;font-size:16px}
+.tally div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid color-mix(in srgb,var(--k) 15%,transparent);padding-bottom:6px}
+.tally .tot{font:500 22px Outfit,sans-serif;border:0}
+.pop{animation:pop .5s ease both}
+.cf{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+.qz{position:fixed;inset:0;z-index:6;background:var(--bg);overflow-y:auto;padding:calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 30px)}
+.qz .in{max-width:600px;margin:0 auto}
+.qz h2{font-size:clamp(28px,8vw,38px);font-weight:400;margin:8px 0 6px}
+.qz .lead{color:var(--mute);margin:0 0 18px}
+.qq{background:var(--stone);color:var(--stoneink);border-radius:24px;padding:16px;margin-bottom:10px}
+.qq .chip{background:var(--line)}.qq .chip.on{background:var(--hot);color:var(--hotink)}
+.qq label,.qq .l{display:block;font:500 17px/1.3 Outfit,sans-serif;margin-bottom:12px}
+.qq textarea{width:100%;min-height:84px;border-radius:16px;border:0;background:var(--line);padding:12px;font-size:16px;resize:vertical}
+.out{width:100%;min-height:160px;font-size:13px;border-radius:16px;border:0;background:var(--stone);color:var(--stoneink);padding:12px;margin-top:12px}
+.qhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+
+.av{border:0;padding:0;overflow:hidden;cursor:pointer}.av img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.av{overflow:visible}
+.pcard{background:var(--panel);color:var(--pink);border-radius:30px;padding:20px}
+.pc-top{display:flex;gap:14px;align-items:center}
+.pav{width:76px;height:76px;flex:none;border-radius:50%;background:#22323a;color:var(--pink);display:grid;place-items:center;font:500 30px Outfit,sans-serif;overflow:hidden;box-shadow:0 0 0 3px var(--hot)}
+.pav img{width:100%;height:100%;object-fit:cover;display:block}
+.pid{min-width:0;flex:1}.pid h2{font:400 clamp(22px,6.5vw,28px)/1.15 Outfit,sans-serif;margin:0;overflow-wrap:anywhere}
+.pid p{margin:2px 0 0;font-size:13.5px;opacity:.7}.pid .bio{opacity:.9;font-size:14px;margin-top:6px}
+.pedit{background:rgba(255,255,255,.12);color:var(--pink);border-radius:99px;padding:8px 14px;font-size:13.5px;min-height:40px;align-self:flex-start}
+.pcard .lvl{background:none;padding:0;color:inherit;margin-top:16px}.pcard .lvl i{background:rgba(255,255,255,.15)}.pcard .lvl div span+span{color:rgba(255,255,255,.6)}
+.pst{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+.pst div{background:rgba(255,255,255,.07);border-radius:20px;padding:12px 14px}
+.pst b{display:block;font:300 30px/1.1 Outfit,sans-serif;color:#fff}.pst span{font-size:12.5px;opacity:.65}
+.set h3 .cnt{font-weight:400;opacity:.55;font-size:.8em;margin-left:6px}
+.wk7{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px;text-align:center}
+.wk7 i{display:block;position:relative;height:96px;border-radius:12px;background:var(--line);overflow:hidden}
+.wk7 em{position:absolute;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--hot2) 45%,var(--line));border-radius:12px}.wk7 em.ok{background:var(--hot2)}
+.wk7 u{position:absolute;left:0;right:0;border-top:1.5px dashed rgba(0,0,0,.35);height:0}
+.wk7 span{display:block;font-size:12px;margin-top:6px;color:var(--mute)}.wk7 .now span{color:var(--hot2);font-weight:600}.wk7 b{font-weight:500;font-size:12.5px}
+.heat{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;margin-top:10px}
+.heat i{aspect-ratio:1;border-radius:5px;background:var(--line)}.heat .h1{background:color-mix(in srgb,#cf9d78 40%,transparent)}.heat .h2{background:color-mix(in srgb,#cf9d78 80%,transparent)}.heat .h3{background:var(--hot2)}.heat .hf{background:transparent}
+.cbar{display:grid;gap:9px;margin-top:10px}.cbar div{display:grid;grid-template-columns:110px 1fr 24px;gap:10px;align-items:center;font-size:13.5px}
+.cbar i{height:10px;border-radius:99px;background:var(--line);overflow:hidden}.cbar em{display:block;height:100%;background:var(--hot2);border-radius:99px}.cbar b{text-align:right;font-weight:500}
+.tro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.tro div{border-radius:18px;padding:12px 8px;text-align:center;background:var(--line);opacity:.5}.tro .on{background:var(--panel);color:var(--pink);opacity:1}
+.tro i{display:block;font-style:normal;font-size:22px;line-height:1.2;color:var(--hot2)}.tro .on i{color:var(--hot)}.tro b{display:block;font-size:12.5px;font-weight:500;margin-top:2px}.tro span{display:block;font-size:10.5px;opacity:.65;margin-top:2px}
+.pph{display:flex;align-items:center;gap:16px}.pbtns{display:grid;gap:8px;justify-items:start}
+.btn.ghost{background:var(--line);color:var(--stoneink);cursor:pointer}
+.tin{width:100%;border:0;border-radius:16px;background:var(--line);padding:12px;font-size:16px;color:inherit}
+.dot{color:var(--hot2)}
+.phint{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+</style>
+</head>
+<body>
+<main class="home" id="home"><p>Chargement…</p></main>
+<nav class="tabs" id="tabs" aria-label="Sections">
+  <button data-tab="auj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Aujourd'hui</span></button>
+  <button data-tab="lecons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="6" y="3.5" width="13" height="17" rx="3"/><path d="M3.5 7v11a3 3 0 0 0 3 3"/></svg><span>Leçons</span></button>
+  <button data-tab="profil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.5-4 4.3-5.5 7.5-5.5s6 1.5 7.5 5.5"/></svg><span>Profil</span></button>
+</nav>
+<div id="lesson"></div>
+<div id="form"></div>
+<script>
+{
+const P = {
+  loupe(){ let d=''; const cols=['k','a','k','k','a','k','a','k','k','a','k','k','a','k','k','a','k','a'];
+    cols.forEach((c,i)=>{const x=30+(i%6)*48,y=40+Math.floor(i/6)*58; d+=`<circle cx="${x}" cy="${y}" r="13" fill="${c==='a'?'var(--a)':'currentColor'}" opacity="${c==='a'?1:.22}"/>`});
+    return d+`<circle cx="152" cy="98" r="70" fill="none" stroke="currentColor" stroke-width="10"/><circle cx="152" cy="98" r="70" fill="currentColor" opacity=".06"/><path d="M203 150l52 44" stroke="currentColor" stroke-width="20" stroke-linecap="round"/>`},
+  wason(){ return [2,4,6].map((n,i)=>`<rect x="${20+i*92}" y="30" width="78" height="100" rx="16" fill="currentColor"/><text x="${59+i*92}" y="102" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="62" fill="var(--c)">${n}</text>`).join('')+`<text x="150" y="178" text-anchor="middle" font-family="Outfit" font-weight="800" font-size="26" fill="currentColor">?  ?  ?</text>`},
+  barres(){ let d='',n=31; for(let i=0;i<n;i++){const v=Math.pow(1.07,i),h=v/7.612*170; d+=`<rect x="${8+i*9.4}" y="${188-h}" width="7" height="${h}" rx="2" fill="currentColor" opacity="${i%10===0||i===30?1:.45}"/>`}
+    return d+`<line x1="4" y1="189" x2="296" y2="189" stroke="currentColor" stroke-width="2"/>`},
+  double(){ return [0,1,2,3].map(i=>{const s=12*Math.pow(2,i)/2+8;return `<rect x="${18+[0,40,100,180][i]}" y="${170-s*1.6}" width="${s}" height="${s*1.6}" rx="5" fill="currentColor" opacity="${.35+i*.2}"/>`}).join('')+`<text x="20" y="196" font-family="Outfit" font-weight="600" font-size="13" fill="currentColor">0 an      10 ans          20 ans                 30 ans</text>`},
+  fleuve(){ return `<path d="M0 150 C60 140 90 120 140 105 S230 60 300 30 L300 62 C240 90 200 110 150 130 S60 168 0 178Z" fill="currentColor" opacity=".9"/>
+    ${[[72,130,'Trois-Rivières'],[190,86,'Québec'],[34,168,'Montréal']].map(([x,y,n])=>`<circle cx="${x}" cy="${y-14}" r="7" fill="var(--a)" stroke="var(--c)" stroke-width="3"/><text x="${x+11}" y="${y-22}" font-family="Outfit" font-weight="600" font-size="13" fill="currentColor">${n}</text>`).join('')}`},
+  loi(){ return `<rect x="70" y="14" width="160" height="176" rx="10" fill="currentColor"/>${[50,66,82,98,114,130,146].map((y,i)=>`<rect x="92" y="${y}" width="${i%3===2?80:116}" height="6" rx="3" fill="var(--c)" opacity=".6"/>`).join('')}<text x="150" y="40" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="20" fill="var(--c)">LOI 101</text><circle cx="205" cy="170" r="26" fill="var(--a)"/><path d="M193 170l8 8 15-16" stroke="var(--c)" stroke-width="5" fill="none" stroke-linecap="round"/>`},
+  hypno(){ const st=[0,2,3,3,2,1,4,4,2,3,2,1,4,4,4,2,1,4,4,4,4,0];
+    const yy=v=>({0:30,4:70,1:100,2:120,3:160})[v]; let p=`M10 ${yy(st[0])}`; st.forEach((v,i)=>{const x=10+i*13.4;p+=` H${x} V${yy(v)}`}); p+=' H296';
+    return `<rect x="0" y="16" width="300" height="164" rx="12" fill="currentColor" opacity=".07"/><path d="${p}" fill="none" stroke="var(--a)" stroke-width="5" stroke-linejoin="round"/>`+[[30,'Éveil'],[70,'Paradoxal'],[120,'Léger'],[160,'Profond']].map(([y,t])=>`<text x="300" y="${y-6}" text-anchor="end" font-family="Outfit" font-weight="600" font-size="12" fill="currentColor" opacity=".8">${t}</text>`).join('')+`<text x="10" y="198" font-family="Outfit" font-size="12" fill="currentColor" opacity=".7">23 h</text><text x="296" y="198" text-anchor="end" font-family="Outfit" font-size="12" fill="currentColor" opacity=".7">7 h</text>`},
+  lune(){ return `<circle cx="150" cy="96" r="72" fill="var(--a)"/><circle cx="186" cy="74" r="64" fill="var(--c)"/>${[[40,40],[262,52],[236,160],[60,150],[100,24]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${2+i%3}" fill="currentColor"/>`).join('')}`},
+  boites(){ return `<rect x="16" y="56" width="110" height="90" rx="14" fill="currentColor" opacity=".25"/><text x="71" y="170" text-anchor="middle" font-family="Outfit" font-weight="600" font-size="13" fill="currentColor">hippocampe</text><rect x="174" y="30" width="110" height="130" rx="14" fill="currentColor"/><text x="229" y="180" text-anchor="middle" font-family="Outfit" font-weight="600" font-size="13" fill="currentColor">cortex</text>${[70,95,120].map((y,i)=>`<circle cx="${40+i*22}" cy="${y-10}" r="8" fill="var(--a)"/>`).join('')}<path d="M132 100 C150 80 158 80 168 92" stroke="var(--a)" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M160 82l10 10-13 4" stroke="var(--a)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`},
+  batt(){ const b=(x,lab)=>`<rect x="${x}" y="70" width="110" height="100" rx="10" fill="currentColor" opacity=".9"/><rect x="${x+14}" y="58" width="20" height="14" rx="3" fill="#e5484d"/><rect x="${x+76}" y="58" width="20" height="14" rx="3" fill="currentColor"/><text x="${x+24}" y="100" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="22" fill="var(--c)">+</text><text x="${x+86}" y="100" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="22" fill="var(--c)">−</text><text x="${x+55}" y="148" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="14" fill="var(--c)">${lab}</text>`;
+    return b(18,'à plat')+b(172,'bonne')+`<path d="M42 58 C60 10 180 10 196 58" stroke="#e5484d" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M258 58 C258 22 150 26 112 190" stroke="var(--a)" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="112" cy="190" r="7" fill="var(--a)"/>`},
+  siphon(){ return `<rect x="30" y="18" width="240" height="40" rx="8" fill="currentColor" opacity=".25"/><path d="M150 58 V96 a36 36 0 0 0 72 0 V84 H286" stroke="currentColor" stroke-width="24" fill="none" stroke-linejoin="round"/><path d="M150 100 a36 36 0 0 0 72 0" stroke="var(--a)" stroke-width="12" fill="none" opacity=".9"/><rect x="138" y="66" width="24" height="12" rx="3" fill="var(--a)"/><rect x="210" y="66" width="24" height="12" rx="3" fill="var(--a)"/><rect x="134" y="160" width="106" height="34" rx="6" fill="currentColor" opacity=".35"/>`},
+  verglas(){ let d=`<path d="M60 196 L84 40 L108 196 M70 130 H98 M74 100 H94 M78 70 H90 M40 40 H128" stroke="currentColor" stroke-width="7" fill="none" stroke-linejoin="round"/><path d="M128 44 Q210 120 300 62" stroke="currentColor" stroke-width="6" fill="none"/>`;
+    for(let i=1;i<9;i++){const t=i/9,x=(1-t)*(1-t)*128+2*(1-t)*t*210+t*t*300,y=(1-t)*(1-t)*44+2*(1-t)*t*120+t*t*62;d+=`<path d="M${x-5} ${y+2} L${x} ${y+16+(i%3)*9} L${x+5} ${y+2}Z" fill="var(--a)"/>`}
+    return d+[[30,24],[150,20],[250,150],[200,180],[20,110],[240,20]].map(([x,y])=>`<path d="M${x} ${y} l-8 18" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/>`).join('')},
+  soleil(){ const cs=['#e5484d','#ff9a2e','#ffd43b','#40c057','#228be6','#7048e8']; return `<circle cx="46" cy="100" r="34" fill="#ffd43b"/>`+cs.map((c,i)=>`<path d="M84 ${82+i*7} H${i>=4?170:300}" stroke="${c}" stroke-width="5" stroke-linecap="round"/>`).join('')+[[190,40],[230,160],[210,18],[262,60],[176,170]].map(([x,y],i)=>`<path d="M170 ${110} L${x} ${y}" stroke="${i%2?'#7048e8':'#228be6'}" stroke-width="4" stroke-linecap="round" opacity=".85"/><circle cx="${x}" cy="${y}" r="5" fill="currentColor"/>`).join('')},
+  balle(){ let d=`<path d="M0 60 H300 M0 100 H300 M0 140 H300" stroke="currentColor" stroke-width="2" opacity=".25" stroke-dasharray="6 8"/><circle cx="130" cy="100" r="70" fill="#ffffff"/>`;
+    for(let r=0;r<6;r++)for(let c=0;c<8;c++){const x=78+c*15+(r%2)*7,y=50+r*20;if(Math.hypot(x-130,y-100)<62)d+=`<circle cx="${x}" cy="${y}" r="5" fill="#000" opacity=".13"/>`}
+    return d+`<path d="M200 72 C240 72 250 90 296 86 M200 128 C240 128 250 110 296 114" stroke="var(--a)" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M100 22 a90 90 0 0 0 -60 60" stroke="var(--a)" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M34 70 l6 14 l9 -10" stroke="var(--a)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`},
+  pareto(){ const v=[80,9,5,3,2,1]; let d=''; v.forEach((n,i)=>{const h=n*2;d+=`<rect x="${18+i*46}" y="${180-h}" width="38" height="${h}" rx="6" fill="currentColor" opacity="${i?.35:1}"/>`});
+    return d+`<text x="37" y="14" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="18" fill="currentColor">80 %</text><text x="180" y="130" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="14" fill="currentColor" opacity=".85">les autres causes</text><line x1="10" y1="181" x2="290" y2="181" stroke="currentColor" stroke-width="2"/>`},
+  hemi(){ const R=[50,67,84,101,118,135],N=[11,15,19,23,27,32],pts=[];
+    R.forEach((r,i)=>{for(let j=0;j<N[i];j++){const a=Math.PI-j*Math.PI/(N[i]-1);pts.push([150+r*Math.cos(a),172-r*Math.sin(a),a])}});
+    pts.sort((p,q)=>q[2]-p[2]); const cols=[[9,'#ff8a1f'],[59,'#4c7dff'],[40,'#ff4d4d'],[19,'#8fd3ff']].flatMap(([n,c])=>Array(n).fill(c));
+    return pts.map((p,i)=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="5.2" fill="${cols[i]}"/>`).join('')+`<text x="150" y="168" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="30" fill="currentColor">127</text><text x="150" y="194" text-anchor="middle" font-family="Outfit" font-weight="600" font-size="12" fill="currentColor" opacity=".85">QS 9 · PQ 59 · PLQ 40 · PCQ 19 · CAQ 0</text>`},
+  votes(){ return [['Votes',28,.45],['Sièges',46,1]].map(([t,v,o],i)=>`<text x="10" y="${54+i*80}" font-family="Outfit" font-weight="700" font-size="15" fill="currentColor">${t}</text><rect x="10" y="${64+i*80}" width="280" height="30" rx="8" fill="currentColor" opacity=".15"/><rect x="10" y="${64+i*80}" width="${280*v/100}" height="30" rx="8" fill="currentColor" opacity="${o}"/><text x="${18+280*v/100}" y="${85+i*80}" font-family="Outfit" font-weight="900" font-size="18" fill="currentColor">${v} %</text>`).join('')+`<line x1="150" y1="40" x2="150" y2="186" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5"/><text x="155" y="196" font-family="Outfit" font-size="12" fill="currentColor">50 %</text>`},
+  jauge(){ const f=270/538, x1=150-120*Math.cos(Math.PI*f), y1=170-120*Math.sin(Math.PI*f);
+    return `<path d="M30 170 A120 120 0 0 1 270 170" stroke="currentColor" stroke-width="26" fill="none" opacity=".2"/><path d="M30 170 A120 120 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}" stroke="currentColor" stroke-width="26" fill="none"/><line x1="150" y1="32" x2="150" y2="68" stroke="var(--a)" stroke-width="5"/><text x="150" y="24" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="18" fill="currentColor">270</text><text x="150" y="158" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="40" fill="currentColor">538</text><text x="150" y="190" text-anchor="middle" font-family="Outfit" font-weight="600" font-size="13" fill="currentColor">grands électeurs</text>`},
+  hash(){ return `<rect x="10" y="30" width="120" height="48" rx="10" fill="currentColor"/><text x="70" y="60" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="14" fill="var(--c)">golf2026!</text><path d="M138 54 H170" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M162 44 l12 10 -12 10" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="180" y="20" width="110" height="68" rx="10" fill="currentColor" opacity=".15"/>${['3f9a1c07','e48b5d2a','c61f90b4'].map((t,i)=>`<text x="235" y="${42+i*19}" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-weight="700" font-size="14" fill="currentColor">${t}</text>`).join('')}<path d="M235 96 V130 H70 V86" stroke="currentColor" stroke-width="3" stroke-dasharray="5 6" fill="none"/><circle cx="150" cy="130" r="16" fill="var(--a)"/><path d="M143 123 l14 14 M157 123 l-14 14" stroke="var(--c)" stroke-width="4" stroke-linecap="round"/><text x="150" y="176" text-anchor="middle" font-family="Outfit" font-weight="600" font-size="13" fill="currentColor">impossible de revenir en arrière</text>`},
+  gps(){ const s=[[40,40],[120,18],[200,30],[262,64]]; return `<path d="M-20 210 Q150 120 320 210" fill="currentColor" opacity=".18"/>`+s.map(([x,y])=>`<path d="M${x} ${y} L150 160" stroke="var(--a)" stroke-width="2.5" stroke-dasharray="5 6"/><rect x="${x-14}" y="${y-6}" width="28" height="12" rx="3" fill="currentColor"/><rect x="${x-30}" y="${y-4}" width="12" height="8" fill="var(--a)"/><rect x="${x+18}" y="${y-4}" width="12" height="8" fill="var(--a)"/>`).join('')+`<rect x="140" y="150" width="20" height="34" rx="4" fill="currentColor"/><circle cx="150" cy="166" r="5" fill="var(--a)"/>`},
+  courbe(){ let p='M22 30',x=22; const seg=[[58,.08,1],[70,.04,.8],[80,.022,.6],[62,.012,.45]];
+    seg.forEach(([w,k,m],i)=>{for(let t=2;t<=w;t+=2){p+=` L${x+t} ${(30+140*m*(1-Math.exp(-k*t))).toFixed(1)}`} x+=w; if(i<3)p+=` L${x} 30`});
+    return `<line x1="20" y1="20" x2="20" y2="180" stroke="currentColor" stroke-width="2"/><line x1="20" y1="180" x2="292" y2="180" stroke="currentColor" stroke-width="2"/><path d="${p}" stroke="currentColor" stroke-width="5" fill="none" stroke-linejoin="round"/>`+[80,150,230].map(x=>`<circle cx="${x}" cy="30" r="7" fill="var(--a)"/>`).join('')+`<text x="28" y="196" font-family="Outfit" font-size="12" fill="currentColor">temps</text><text x="232" y="16" text-anchor="end" font-family="Outfit" font-weight="600" font-size="12" fill="currentColor">révisions</text>`},
+  visio(){ return [[10,14],[154,14],[10,106],[154,106]].map(([x,y],i)=>`<rect x="${x}" y="${y}" width="136" height="84" rx="10" fill="currentColor" opacity="${i===3?.9:.22}"/><circle cx="${x+68}" cy="${y+36}" r="16" fill="${i===3?'var(--c)':'currentColor'}" opacity="${i===3?1:.7}"/><path d="M${x+40} ${y+84} q28 -34 56 0" fill="${i===3?'var(--c)':'currentColor'}" opacity="${i===3?1:.7}"/>`).join('')+`<rect x="242" y="114" width="40" height="22" rx="6" fill="var(--a)"/><text x="262" y="130" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="13" fill="var(--c)">IA</text>`+[[10,14],[154,14],[10,106]].map(([x,y])=>`<rect x="${x+104}" y="${y+8}" width="24" height="14" rx="4" fill="var(--a)"/>`).join('')},
+  courriel(){ return `<rect x="20" y="30" width="150" height="104" rx="10" fill="currentColor"/><path d="M20 40 L95 92 L170 40" stroke="var(--c)" stroke-width="6" fill="none" stroke-linejoin="round"/>`+['SPF','DKIM','DMARC'].map((t,i)=>`<rect x="186" y="${26+i*46}" width="104" height="36" rx="18" fill="currentColor" opacity=".15"/><circle cx="206" cy="${44+i*46}" r="11" fill="var(--a)"/><path d="M200 ${44+i*46} l5 5 9 -10" stroke="var(--c)" stroke-width="3" fill="none" stroke-linecap="round"/><text x="224" y="${50+i*46}" font-family="Outfit" font-weight="800" font-size="15" fill="currentColor">${t}</text>`).join('')+`<text x="95" y="166" text-anchor="middle" font-family="Outfit" font-weight="600" font-size="13" fill="currentColor">De : patron@entreprise.ca</text>`},
+  cadenas(){ let d=''; for(let i=0;i<4;i++) d+=`<rect x="${30+i*16}" y="${40+i*14}" width="110" height="130" rx="8" fill="currentColor" opacity="${.25+i*.18}"/>`;
+    return d+[0,1,2,3,4].map(i=>`<rect x="96" y="${102+i*12}" width="${i%2?40:60}" height="5" rx="2" fill="var(--c)" opacity=".6"/>`).join('')+`<path d="M196 92 v-24 a32 32 0 0 1 64 0 v24" stroke="var(--a)" stroke-width="14" fill="none"/><rect x="180" y="90" width="96" height="82" rx="12" fill="var(--a)"/><circle cx="228" cy="124" r="9" fill="var(--c)"/><rect x="224" y="128" width="8" height="22" rx="3" fill="var(--c)"/>`},
+  treillis(){ let d=''; for(let r=0;r<6;r++)for(let c=0;c<9;c++){const x=22+c*32+r*8,y=20+r*32; if(x<292) d+=`<circle cx="${x}" cy="${y}" r="4" fill="currentColor" opacity=".55"/>`}
+    return d+`<path d="M86 116 L174 84" stroke="var(--a)" stroke-width="5" stroke-linecap="round"/><path d="M86 116 L126 148" stroke="var(--a)" stroke-width="5" stroke-linecap="round"/><circle cx="86" cy="116" r="8" fill="var(--a)"/><circle cx="200" cy="66" r="10" fill="none" stroke="currentColor" stroke-width="3"/><text x="150" y="198" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="12" fill="currentColor">point le plus proche? Dur, même en quantique</text>`},
+  chateau(){ let d=`<path d="M14 190 V70 h16 v-14 h16 v14 h16 v-14 h16 v14 h16 v-14 h16 v14 h16 V190 Z" fill="currentColor" opacity=".9"/><rect x="58" y="140" width="40" height="50" rx="20" fill="var(--c)"/>`;
+    for(let r=0;r<3;r++)for(let c=0;c<3;c++){const x=166+c*42,y=56+r*44;d+=`<rect x="${x}" y="${y}" width="34" height="34" rx="8" fill="currentColor" opacity=".2"/><circle cx="${x+17}" cy="${y+17}" r="9" fill="var(--a)"/><path d="M${x+12} ${y+17} l4 4 7 -8" stroke="var(--c)" stroke-width="2.6" fill="none" stroke-linecap="round"/>`}
+    return d+`<text x="78" y="40" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="13" fill="currentColor">avant</text><text x="229" y="40" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="13" fill="currentColor">Zero Trust</text>`},
+  usb(){ let d=`<rect x="20" y="70" width="140" height="60" rx="12" fill="currentColor"/><rect x="160" y="80" width="40" height="40" rx="4" fill="currentColor" opacity=".55"/><rect x="170" y="90" width="8" height="8" fill="var(--c)"/><rect x="184" y="90" width="8" height="8" fill="var(--c)"/>`;
+    for(let i=0;i<14;i++){const x=210+(i%4)*22,y=40+Math.floor(i/4)*34+(i%2)*8;d+=`<rect x="${x}" y="${y}" width="14" height="18" rx="3" fill="var(--a)" opacity="${1-i*.05}"/>`}
+    return d+`<text x="90" y="108" text-anchor="middle" font-family="Outfit" font-weight="900" font-size="24" fill="var(--c)">9,7 M</text><text x="90" y="160" text-anchor="middle" font-family="Outfit" font-weight="600" font-size="13" fill="currentColor">personnes touchées</text>`},
+  cle(){ return `<circle cx="70" cy="80" r="40" fill="none" stroke="currentColor" stroke-width="16"/><path d="M106 96 L200 140 M168 125 l-10 22 M186 133 l-10 22" stroke="currentColor" stroke-width="16" stroke-linecap="round"/>`+[['banque.ca',1],['banque-ca.co',0]].map(([t,ok],i)=>`<rect x="150" y="${20+i*48}" width="146" height="36" rx="18" fill="currentColor" opacity=".15"/><circle cx="168" cy="${38+i*48}" r="11" fill="${ok?'var(--a)':'#e5484d'}"/><path d="${ok?`M162 ${38+i*48} l5 5 8 -9`:`M163 ${33+i*48} l10 10 M173 ${33+i*48} l-10 10`}" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><text x="184" y="${44+i*48}" font-family="Outfit" font-weight="700" font-size="13" fill="currentColor">${t}</text>`).join('')},
+  panneau(){ let d=`<rect x="70" y="10" width="160" height="184" rx="12" fill="currentColor" opacity=".9"/>`;
+    for(let r=0;r<6;r++)for(let c=0;c<2;c++){const x=c?162:86,y=24+r*27,hot=r===3&&c===1;d+=`<rect x="${x}" y="${y}" width="52" height="21" rx="4" fill="${hot?'var(--a)':'var(--c)'}"/><rect x="${x+(hot?20:c?34:6)}" y="${y+5}" width="12" height="11" rx="2" fill="currentColor"/>`}
+    return d+`<path d="M240 115 H286" stroke="var(--a)" stroke-width="5" stroke-linecap="round"/><path d="M250 105 l-10 10 10 10" stroke="var(--a)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`},
+};
+const svg = n => P[n]?`<svg viewBox="0 0 300 200" aria-hidden="true">${P[n]()}</svg>`:'';
+let PH={};
+const phot=(l,k=0,cls='ph')=>{const a=(l.ph||PH[l.id]||[]); if(!a.length) return ''; const o=a[k%a.length]; return `<figure class="${cls} kb${k%3}"><img src="${esc(o.f)}" alt="" loading="lazy" decoding="async">${o.c?`<figcaption>${esc(o.c)}</figcaption>`:''}</figure>`};
+const visual=(l,k)=>phot(l,k)||(l.pic?`<div class="pic">${svg(l.pic)}</div>`:'');
+const flame = `<svg viewBox="0 0 24 24"><path d="M12 2.5c1 3.6 5.5 5.6 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.3-4.2 2.6-5.3.2 1.7 1 2.8 2.1 3.2C10.6 8 11 5 12 2.5Z" fill="#cf9d78"/><path d="M12 13c.6 1.6 2.3 2.4 2.3 4.4a2.3 2.3 0 0 1-4.6 0c0-1.5.9-2.4 2.3-4.4Z" fill="#f5dfc6"/></svg>`;
+const star = `<svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 16.7l-5.6 3.1 1.3-6.2L3 9.3l6.3-.7Z" fill="#c48c63"/></svg>`;
+
+const L = [
+ {id:'deepfake', nw:2, cat:'Fraude', t:'La fraude au président, version IA', s:'25 M$ perdus en une visioconférence', c:'#e11d48', k:'#ffffff', a:'#ffd43b', pic:'visio', cards:[
+  {pic:'visio', h:'25 millions $ perdus en une visioconférence', b:'Début 2024, un employé de la firme d’ingénierie Arup, à Hong Kong, participe à un appel vidéo avec le directeur financier et des collègues. Tous sont des hypertrucages (deepfakes). Il fait 15 virements, environ 200 millions de dollars de Hong Kong, soit quelque 25 millions $ US.'},
+  {h:'Une vieille arnaque, un nouvel outil', b:'C’est la fraude au président, une forme de compromission de courriel d’affaires (BEC) : un faux dirigeant exige un paiement urgent et confidentiel. L’IA ajoute la voix et le visage, ce qui neutralise le réflexe « je vais voir si c’est vraiment lui ».'},
+  {h:'Les leviers psychologiques', b:'Autorité (un dirigeant le demande), urgence (avant la fin de la journée) et secret (n’en parle à personne). Les trois ensemble devraient déclencher une alarme, peu importe à quel point la voix ou le visage semble réel.'},
+  {h:'Les contrôles qui fonctionnent', b:'Vérifier par un autre canal déjà connu : rappeler le numéro du répertoire, jamais celui fourni dans la demande. Exiger une double approbation pour les virements. Refuser tout changement de coordonnées bancaires sans validation. Aucun de ces contrôles ne dépend de la détection du faux.'},
+  {h:'Pourquoi la détection ne suffit pas', b:'Les hypertrucages s’améliorent plus vite que l’œil humain. La défense robuste est un processus : peu importe qui le demande, certaines opérations exigent une vérification hors bande.'},
+  {q:'Un fournisseur t’écrit pour changer ses coordonnées bancaires avant le prochain paiement. Le meilleur réflexe?', o:['Répondre au courriel pour confirmer','Appeler le fournisseur au numéro déjà dans tes dossiers','Faire un petit virement test'], a:1, w:'La vérification hors bande passe par un canal que l’attaquant ne contrôle pas.'},
+  {q:'Qu’est-ce que l’IA change à la fraude au président?', o:['Elle contourne les antivirus','Elle imite la voix et le visage, ce qui trompe la vérification informelle','Elle chiffre les virements'], a:1, w:'Voir et entendre « le patron » ne prouve plus rien. Seul un processus de vérification indépendant protège.'}
+ ]},
+ {id:'desj', nw:2, cat:'Cyber', t:'La fuite chez Desjardins et la Loi 25', s:'Le plus gros incident de l’histoire du Québec', c:'#c2410c', k:'#ffffff', a:'#ffd43b', pic:'usb', cards:[
+  {pic:'usb', h:'La plus grosse fuite de l’histoire du Québec', b:'En 2019, Desjardins apprend par la police qu’un employé de son équipe marketing a exfiltré des renseignements personnels pendant 26 mois. Selon la Commission d’accès à l’information, 9,7 millions de personnes sont touchées, dont près de 7 millions de Québécois.'},
+  {h:'Pas un pirate : un initié', b:'L’employé copiait des données sur des clés USB depuis son poste de travail. Des renseignements confidentiels se trouvaient dans des répertoires partagés par toute l’équipe, et il accédait à plus de données que ses droits ne le permettaient.'},
+  {big:'4 M', b:'Plus de 4 millions des personnes touchées n’étaient plus membres ni clients. Desjardins conservait leurs données sans en limiter l’usage. Une donnée qu’on ne garde pas ne peut pas fuir.'},
+  {h:'La Loi 25', b:'En 2021, le Québec réforme sa loi sur la protection des renseignements personnels, avec une entrée en vigueur par étapes de 2022 à 2024. Les entreprises doivent notamment déclarer à la Commission, et aux personnes concernées, tout incident qui présente un risque de préjudice sérieux.'},
+  {h:'Des sanctions sérieuses', b:'Depuis septembre 2023, la Commission peut imposer des sanctions administratives allant jusqu’à 10 M$ ou 2 % du chiffre d’affaires mondial. Les amendes pénales vont jusqu’à 25 M$ ou 4 %, le montant le plus élevé étant retenu.'},
+  {q:'Qui était à l’origine de la fuite chez Desjardins?', o:['Un groupe de pirates étrangers','Un employé de l’équipe marketing','Un fournisseur infonuagique'], a:1, w:'Une menace interne, rendue possible par des accès trop larges et des données mal cloisonnées.'},
+  {q:'Selon la Loi 25, quel incident faut-il déclarer à la Commission?', o:['Tout courriel d’hameçonnage reçu','Un incident qui présente un risque de préjudice sérieux','Seulement les fuites de plus d’un million de personnes'], a:1, w:'Le critère est le risque de préjudice sérieux pour les personnes concernées, pas la taille de la fuite.'}
+ ]},
+ {id:'ransom', nw:2, cat:'Cyber', t:'Anatomie d’un rançongiciel', s:'De WannaCry à la double extorsion', c:'#111827', k:'#ffffff', a:'#ef4444', pic:'cadenas', cards:[
+  {pic:'cadenas', h:'WannaCry, mai 2017', b:'En quelques jours, le rançongiciel WannaCry infecte plus de 200 000 ordinateurs dans environ 150 pays, dont des hôpitaux du NHS britannique. Il se propage tout seul grâce à EternalBlue, un exploit de Windows développé par la NSA puis volé et divulgué.'},
+  {h:'Le correctif existait déjà', b:'Microsoft avait publié le correctif MS17-010 environ deux mois plus tôt. Les machines touchées n’étaient simplement pas à jour. La gestion des correctifs reste l’une des défenses les plus rentables.'},
+  {h:'La double extorsion', b:'Aujourd’hui, les groupes ne se contentent plus de chiffrer : ils volent d’abord les données, puis menacent de les publier. Une bonne sauvegarde ne suffit donc plus à elle seule, puisque la fuite a déjà eu lieu.'},
+  {big:'3-2-1', b:'La règle de sauvegarde : 3 copies des données, sur 2 supports différents, dont 1 hors site. On ajoute souvent une copie hors ligne ou immuable, que le rançongiciel ne peut pas atteindre.'},
+  {h:'Un modèle de franchise', b:'Avec le rançongiciel-service (RaaS), des développeurs louent leur logiciel à des affiliés qui mènent les attaques, contre un pourcentage de la rançon. L’accès initial vient souvent d’identifiants volés ou d’équipements VPN non corrigés.'},
+  {q:'Pourquoi les sauvegardes ne suffisent plus contre la double extorsion?', o:['Parce qu’elles sont chiffrées elles aussi','Parce que les données ont déjà été volées et peuvent être publiées','Parce qu’elles prennent trop de place'], a:1, w:'La sauvegarde règle la disponibilité, pas la confidentialité.'},
+  {q:'Qu’est-ce qui aurait évité la plupart des infections WannaCry?', o:['Un meilleur antivirus','Appliquer le correctif MS17-010, publié deux mois avant','Changer les mots de passe'], a:1, w:'La faille exploitée était connue et corrigée. Les victimes n’avaient pas appliqué la mise à jour.'}
+ ]},
+ {id:'dmarc', nw:2, cat:'Cyber', t:'SPF, DKIM et DMARC', s:'Comment un courriel prouve qui l’envoie', c:'#0ea5e9', k:'#04121c', a:'#04121c', pic:'courriel', cards:[
+  {pic:'courriel', h:'Le courriel n’a jamais été conçu pour être sûr', b:'Le protocole SMTP date du début des années 1980. Rien n’empêche d’écrire n’importe quelle adresse dans le champ « De ». C’est la base de l’usurpation d’identité par courriel.'},
+  {h:'SPF : qui a le droit d’envoyer', b:'Le propriétaire d’un domaine publie dans son DNS la liste des serveurs autorisés à envoyer en son nom. Le serveur qui reçoit vérifie si le serveur d’envoi fait partie de la liste.'},
+  {h:'DKIM : une signature numérique', b:'Le serveur d’envoi signe le message avec une clé privée; la clé publique est publiée dans le DNS du domaine. Si le contenu signé a été modifié en route, la signature ne correspond plus.'},
+  {h:'DMARC : alignement et politique', b:'DMARC exige que le domaine validé par SPF ou DKIM corresponde au domaine affiché dans « De », puis indique quoi faire en cas d’échec : rien (none), mettre en quarantaine (quarantine) ou rejeter (reject). Le domaine reçoit aussi des rapports.'},
+  {h:'Ce que ça ne bloque pas', b:'DMARC empêche d’usurper exactement ton domaine, pas d’en enregistrer un qui lui ressemble. Les domaines sosies et les comptes légitimes compromis restent des vecteurs majeurs d’hameçonnage.'},
+  {q:'Quel mécanisme permet de vérifier que le contenu n’a pas été modifié?', o:['SPF','DKIM','DMARC'], a:1, w:'DKIM signe le contenu. SPF vérifie seulement le serveur d’envoi.'},
+  {q:'Un domaine a une politique DMARC « p=reject ». Qu’est-ce que ça empêche?', o:['Les domaines sosies','L’usurpation exacte de son domaine dans le champ « De »','Les pièces jointes malveillantes'], a:1, w:'DMARC protège le domaine exact. Un domaine qui lui ressemble n’est pas couvert.'}
+ ]},
+ {id:'zt', nw:2, cat:'Cyber', t:'Zero Trust : la fin du château fort', s:'Ne jamais faire confiance, toujours vérifier', c:'#84cc16', k:'#0f1a00', a:'#0f1a00', pic:'chateau', cards:[
+  {pic:'chateau', h:'Le modèle du château fort', b:'Pendant longtemps, la sécurité a fonctionné comme un château : un périmètre solide (pare-feu, VPN) et une grande confiance une fois à l’intérieur. Un attaquant qui franchit le mur circule ensuite librement.'},
+  {h:'Ne jamais faire confiance, toujours vérifier', b:'Le Zero Trust, popularisé vers 2010 par l’analyste John Kindervag chez Forrester, part du principe que le réseau est déjà compromis. Chaque accès est vérifié, peu importe d’où il vient.'},
+  {h:'Trois principes', b:'Vérifier explicitement (identité, appareil, contexte). Accorder le moindre privilège : juste l’accès nécessaire, juste le temps nécessaire. Présumer la brèche : segmenter pour limiter les déplacements latéraux.'},
+  {h:'Un exemple réel', b:'Après l’opération Aurora en 2009, Google a bâti BeyondCorp : ses employés accèdent aux applications internes sans VPN, selon leur identité et l’état de leur appareil, comme s’ils étaient sur Internet.'},
+  {h:'Pourquoi c’est concret', b:'Un employé du marketing qui peut copier des millions de dossiers sur une clé USB, c’est exactement ce que le moindre privilège veut empêcher. La référence technique est la publication NIST SP 800-207, parue en 2020.'},
+  {q:'Lequel n’est PAS un principe du Zero Trust?', o:['Le moindre privilège','Faire confiance au réseau interne','Présumer la brèche'], a:1, w:'Le Zero Trust refuse justement la confiance implicite accordée au réseau interne.'},
+  {q:'Qui a popularisé le terme Zero Trust?', o:['John Kindervag, chez Forrester','Bruce Schneier','Kevin Mitnick'], a:0, w:'John Kindervag, analyste chez Forrester, vers 2010.'}
+ ]},
+ {id:'pqc', nw:2, cat:'Futur', t:'La menace quantique sur le chiffrement', s:'Récolter maintenant, déchiffrer plus tard', c:'#312e81', k:'#ffffff', a:'#a5f3fc', pic:'treillis', cards:[
+  {h:'Le chiffrement repose sur des problèmes difficiles', b:'RSA repose sur la difficulté de factoriser de très grands nombres; la cryptographie sur courbes elliptiques, sur celle du logarithme discret. Pour un ordinateur classique, ces problèmes sont hors de portée à la taille utilisée.'},
+  {big:'1994', b:'Le mathématicien Peter Shor publie un algorithme qui, sur un ordinateur quantique assez puissant, résoudrait ces deux problèmes efficacement. Un tel ordinateur n’existe pas encore, mais il est pris au sérieux.'},
+  {h:'Récolter maintenant, déchiffrer plus tard', b:'Un adversaire peut intercepter aujourd’hui des communications chiffrées et les stocker en attendant de pouvoir les déchiffrer. Les données qui doivent rester secrètes 10 ou 20 ans sont donc déjà exposées.'},
+  {pic:'treillis', h:'Les nouvelles normes', b:'En août 2024, le NIST publie ses trois premières normes post-quantiques : FIPS 203 (ML-KEM, issu de Kyber) pour l’établissement de clés, FIPS 204 (ML-DSA, issu de Dilithium) et FIPS 205 (SLH-DSA, issu de SPHINCS+) pour les signatures. Les deux premiers reposent sur des problèmes de réseaux euclidiens.'},
+  {h:'L’agilité cryptographique', b:'Migrer prend des années : il faut d’abord inventorier où chaque algorithme est utilisé. Le NIST prévoit d’abandonner RSA et les courbes elliptiques d’ici 2035. HQC a été retenu en mars 2025 comme solution de rechange à ML-KEM.'},
+  {q:'Pourquoi s’en préoccuper avant l’arrivée des ordinateurs quantiques?', o:['Les ordinateurs actuels peuvent déjà casser RSA','Des données interceptées aujourd’hui pourraient être déchiffrées plus tard','Une loi l’exige depuis 1994'], a:1, w:'C’est le risque « récolter maintenant, déchiffrer plus tard ».'},
+  {q:'À quoi sert ML-KEM (FIPS 203)?', o:['À signer des documents','À établir une clé secrète partagée','À hacher des mots de passe'], a:1, w:'KEM signifie mécanisme d’encapsulation de clé : il sert à établir une clé partagée.'}
+ ]},
+ {id:'passkey', nw:2, cat:'Futur', t:'Les clés d’accès vont remplacer les mots de passe', s:'Pourquoi les codes par texto ne suffisent plus', c:'#fde68a', k:'#1c1400', a:'#15803d', pic:'cle', cards:[
+  {h:'Le problème des codes par texto', b:'Avec l’échange de carte SIM (SIM swap), un fraudeur convainc ton opérateur de transférer ton numéro sur sa propre carte. Il reçoit alors tes codes de vérification par texto.'},
+  {h:'Même une appli d’authentification se fait hameçonner', b:'Un faux site peut te demander ton mot de passe et ton code à 6 chiffres, puis les relayer en temps réel au vrai site. Cette attaque de l’intercepteur contourne la plupart des doubles authentifications classiques.'},
+  {pic:'cle', h:'Les clés d’accès (passkeys)', b:'Basées sur les normes FIDO2 et WebAuthn, elles remplacent le mot de passe par une paire de clés. La clé privée reste dans ton appareil; le site ne garde que la clé publique. Tu déverrouilles avec Face ID ou ton empreinte.'},
+  {h:'Résistantes à l’hameçonnage', b:'Chaque clé est liée au domaine exact du site. Sur un faux site, ton appareil ne trouve aucune clé à utiliser. Il n’y a rien à taper, donc rien à se faire voler.'},
+  {h:'Et si le site se fait pirater?', b:'Le site ne stocke qu’une clé publique, inutile pour se connecter à ta place. Une fuite de sa base de données ne donne rien qu’on puisse réutiliser ailleurs, contrairement aux mots de passe.'},
+  {q:'Pourquoi une clé d’accès résiste-t-elle à un faux site?', o:['Elle change toutes les 30 secondes','Elle est liée au domaine exact du vrai site','Elle est envoyée par texto'], a:1, w:'Le navigateur ne propose la clé qu’au domaine pour lequel elle a été créée.'},
+  {q:'Quelle attaque vise surtout les codes reçus par texto?', o:['L’échange de carte SIM','L’injection SQL','Le déni de service'], a:0, w:'Le SIM swap détourne ton numéro, et donc tes codes.'}
+ ]},
+ {id:'qc2026', nw:1, maj:'Résultats du 5 octobre 2026, à jour en décembre 2026', cat:'Actualité', t:'L’élection québécoise de 2026', s:'Le retour du PQ, la chute de la CAQ', c:'#13203a', k:'#ffffff', a:'#ffd43b', pic:'hemi', cards:[
+  {pic:'hemi', h:'Octobre 2026 : le PQ reprend le pouvoir', b:'Le 5 octobre 2026, le Parti québécois remporte 59 des 127 circonscriptions et forme un gouvernement minoritaire. En 2022, il n’en avait gagné que 3.'},
+  {big:'34e', b:'Paul St-Pierre Plamondon est assermenté le 21 octobre 2026 comme 34e premier ministre du Québec, avec un conseil de 22 ministres.'},
+  {h:'La CAQ rayée de la carte', b:'Après huit ans au pouvoir, la Coalition avenir Québec obtient environ 13 % des voix et aucun siège. Sa cheffe, Christine Fréchette, qui avait succédé à François Legault en avril 2026, est battue dans Trois-Rivières.'},
+  {h:'Une Assemblée éclatée', b:'Libéraux de Charles Milliard : 40 sièges, opposition officielle. Conservateurs d’Éric Duhaime : 19 sièges, leurs premiers élus depuis 1935. Québec solidaire : 9 sièges. Cinq partis dépassent 10 % des voix, aucun ne dépasse 30 %.'},
+  {h:'Et le référendum?', b:'Le PQ promet un référendum sur la souveraineté, mais pas tant que Donald Trump est à la Maison-Blanche, donc pas avant 2029. Minoritaire, il aura besoin d’appuis. Le PQ et QS, tous deux souverainistes, détiennent ensemble 68 sièges sur 127.'},
+  {q:'Combien de sièges faut-il pour être majoritaire à l’Assemblée nationale depuis 2026?', o:['63','64','66'], a:1, w:'L’Assemblée compte 127 sièges : la majorité est à 64. Le PQ en a 59, cinq de moins.'},
+  {q:'Quel parti a perdu tous ses sièges?', o:['Québec solidaire','La Coalition avenir Québec','Le Parti libéral'], a:1, w:'La CAQ, au pouvoir depuis 2018, passe de gouvernement à aucun siège.'}
+ ]},
+ {id:'scrutin', nw:1, cat:'Politique', t:'Comment on élit un gouvernement au Québec', s:'Pourquoi 28 % des voix peut donner 46 % des sièges', c:'#e5484d', k:'#ffffff', a:'#ffd43b', pic:'votes', cards:[
+  {h:'Un vote, une circonscription', b:'Au Québec, chaque électeur vote dans sa circonscription. Le candidat qui obtient le plus de votes gagne le siège, même sans majorité absolue. C’est le scrutin uninominal majoritaire à un tour.'},
+  {h:'Qui devient premier ministre?', b:'Le chef du parti qui peut obtenir la confiance de l’Assemblée nationale, en pratique celui qui a le plus de sièges. On ne vote pas directement pour le premier ministre : seulement dans sa propre circonscription.'},
+  {pic:'votes', h:'Le système amplifie le gagnant', b:'En 2026, le PQ obtient environ 28 % des voix, mais 46 % des sièges (59 sur 127). À l’inverse, la CAQ obtient environ 13 % des voix et aucun siège : ses votes étaient dispersés partout sans gagner nulle part.'},
+  {h:'Majoritaire ou minoritaire', b:'Avec 64 sièges ou plus, un parti gouverne seul. En dessous, il est minoritaire : pour faire adopter un budget ou survivre à un vote de confiance, il doit obtenir l’appui d’au moins un autre parti.'},
+  {h:'Des élections à date fixe', b:'Depuis 2013, l’élection générale a lieu le premier lundi d’octobre, tous les quatre ans. Un gouvernement minoritaire peut toutefois tomber plus tôt s’il perd un vote de confiance.'},
+  {q:'Avec le mode de scrutin actuel, pour gagner une circonscription il faut…', o:['Plus de 50 % des votes','Plus de votes que chacun des autres candidats','L’accord du lieutenant-gouverneur'], a:1, w:'Une majorité simple suffit : arriver premier, même avec 30 % des votes.'},
+  {q:'Un gouvernement minoritaire peut tomber avant la date prévue si…', o:['Il perd un vote de confiance à l’Assemblée','Le maire de Montréal le demande','Il ne dépose pas de projet de loi pendant un mois'], a:0, w:'Un vote de confiance perdu, comme sur un budget, peut mener à une élection anticipée.'}
+ ]},
+ {id:'usa', nw:1, cat:'Politique', t:'Le collège électoral américain', s:'Pourquoi on peut perdre le vote et gagner', c:'#ff9f1c', k:'#1a0f00', a:'#1a0f00', pic:'jauge', cards:[
+  {pic:'jauge', h:'On ne vote pas directement pour le président', b:'Aux États-Unis, les électeurs de chaque État choisissent en fait des grands électeurs, qui eux élisent le président. C’est le collège électoral.'},
+  {big:'538', b:'Il y a 538 grands électeurs : un par représentant et un par sénateur de chaque État, plus 3 pour Washington D.C. Pour gagner, il en faut 270.'},
+  {h:'Le gagnant rafle tout', b:'Dans 48 États, le candidat qui arrive premier remporte tous les grands électeurs de l’État. Seuls le Maine et le Nebraska les répartissent en partie selon les districts.'},
+  {h:'Gagner sans la majorité des votes', b:'Un candidat peut perdre le vote populaire national et gagner quand même. C’est arrivé notamment en 2000, avec George W. Bush, et en 2016, avec Donald Trump.'},
+  {h:'Pourquoi les États pivots comptent', b:'Comme la plupart des États votent toujours pour le même parti, les campagnes se concentrent sur une poignée d’États serrés, comme la Pennsylvanie, la Géorgie ou l’Arizona.'},
+  {q:'Combien de grands électeurs faut-il pour gagner?', o:['269','270','300'], a:1, w:'270, soit la majorité de 538. À 269-269, c’est la Chambre des représentants qui tranche.'},
+  {q:'Quels États ne fonctionnent pas entièrement en « gagnant rafle tout »?', o:['Le Texas et la Floride','Le Maine et le Nebraska','La Californie et New York'], a:1, w:'Le Maine et le Nebraska attribuent une partie de leurs grands électeurs par district.'}
+ ]},
+ {id:'hash', nw:1, cat:'Techno', t:'Pourquoi un site ne connaît pas ton mot de passe', s:'Hachage, sel et fuites de données', c:'#00b3a4', k:'#00201c', a:'#ffffff', pic:'hash', cards:[
+  {pic:'hash', h:'Un bon site ne garde pas ton mot de passe', b:'Quand tu crées un compte, un site bien conçu ne stocke pas ton mot de passe. Il stocke son empreinte, calculée par une fonction de hachage.'},
+  {h:'Une empreinte à sens unique', b:'Le hachage transforme n’importe quel texte en une suite de caractères de longueur fixe. Facile à calculer dans un sens, pratiquement impossible à inverser. À la connexion, le site hache ce que tu tapes et compare les deux empreintes.'},
+  {h:'Le sel', b:'Avant de hacher, on ajoute une valeur aléatoire propre à chaque compte : le sel. Deux personnes avec le même mot de passe obtiennent donc des empreintes différentes, ce qui rend inutiles les tables d’empreintes précalculées.'},
+  {h:'Lent exprès', b:'Les algorithmes conçus pour les mots de passe, comme bcrypt ou Argon2, sont volontairement lents. Une connexion prend une fraction de seconde; tester des milliards de mots de passe devient très coûteux pour un attaquant.'},
+  {h:'Ce que ça change pour toi', b:'Quand une base de données est volée, les mots de passe courts, communs ou réutilisés finissent quand même par tomber. D’où trois règles : un mot de passe unique par site, un gestionnaire de mots de passe, et la double authentification.'},
+  {q:'Un site t’envoie ton mot de passe oublié en clair par courriel. Qu’est-ce que ça indique?', o:['Qu’il est très sécuritaire','Qu’il ne hache probablement pas les mots de passe','Qu’il utilise la double authentification'], a:1, w:'Avec un hachage, le site est incapable de retrouver ton mot de passe : il peut seulement te le faire réinitialiser.'},
+  {q:'À quoi sert le sel?', o:['À rendre le hachage plus rapide','À ce que deux mots de passe identiques donnent des empreintes différentes','À chiffrer la connexion au site'], a:1, w:'Le sel rend chaque empreinte unique, même pour des mots de passe identiques.'}
+ ]},
+ {id:'gps', nw:1, cat:'Comment ça marche', t:'Comment ton téléphone sait où tu es', s:'Le GPS, des horloges et Einstein', c:'#2b2d42', k:'#ffffff', a:'#8ecae6', pic:'gps', cards:[
+  {pic:'gps', h:'Ton téléphone n’envoie rien aux satellites', b:'Le GPS fonctionne à sens unique : les satellites diffusent en continu l’heure exacte et leur position. Ton téléphone se contente d’écouter.'},
+  {h:'Une distance calculée avec du temps', b:'Le signal voyage à la vitesse de la lumière. En mesurant le temps qu’il a mis pour arriver, ton téléphone calcule sa distance à chaque satellite.'},
+  {big:'4', b:'Il faut au moins quatre satellites : trois pour situer ta position en trois dimensions, et un quatrième pour corriger l’horloge de ton téléphone, beaucoup moins précise que les horloges atomiques à bord.'},
+  {h:'Einstein dans ta poche', b:'À environ 20 200 km d’altitude, les horloges des satellites avancent d’environ 38 microsecondes par jour par rapport au sol, à cause de la relativité. Sans correction, l’erreur de position grandirait d’une dizaine de kilomètres par jour.'},
+  {h:'Pourquoi ton point saute en ville', b:'Ton téléphone combine le GPS américain avec d’autres constellations, comme Galileo en Europe, et avec le Wi-Fi et les antennes cellulaires. En ville, les édifices réfléchissent les signaux, ce qui fausse le temps mesuré.'},
+  {q:'Combien de satellites faut-il au minimum pour une position fiable en 3D?', o:['2','3','4'], a:2, w:'Trois pour la position, un quatrième pour corriger l’horloge du récepteur.'},
+  {q:'Pourquoi corrige-t-on les horloges des satellites?', o:['À cause des effets de la relativité','Parce que le soleil les réchauffe','Parce qu’elles sont à l’heure de Washington'], a:0, w:'La vitesse et l’altitude des satellites modifient l’écoulement du temps, comme le prédit la relativité.'}
+ ]},
+ {id:'oubli', nw:1, cat:'Cerveau', t:'La courbe de l’oubli', s:'Retenir plus en révisant moins', c:'#a5b4fc', k:'#11143a', a:'#ff5a36', pic:'courbe', cards:[
+  {pic:'courbe', h:'Tu oublies plus vite que tu penses', b:'En 1885, le psychologue allemand Hermann Ebbinghaus mémorise des syllabes sans signification et mesure ce qu’il en oublie avec le temps. L’oubli est rapide au début, puis ralentit.'},
+  {h:'La courbe de l’oubli', b:'Sans révision, une bonne partie de ce qu’on apprend s’efface dans les heures et les jours qui suivent. Ce qui reste après cette chute tient beaucoup mieux.'},
+  {h:'La répétition espacée', b:'Chaque révision fait remonter la courbe, et l’oubli suivant est plus lent. On peut donc espacer de plus en plus : le lendemain, quelques jours plus tard, une semaine, puis un mois.'},
+  {h:'Se tester bat relire', b:'Essayer de te rappeler une réponse, même en te trompant, renforce davantage la mémoire que relire tes notes. Les chercheurs appellent ça l’effet de test. C’est pour ça que chaque leçon finit par un quiz.'},
+  {h:'Le combo avant de dormir', b:'Une leçon courte le soir, un quiz pour forcer le rappel, puis une nuit de sommeil pour consolider. Refais le quiz quelques jours plus tard, et c’est acquis.'},
+  {q:'Qui a décrit la courbe de l’oubli?', o:['Sigmund Freud','Hermann Ebbinghaus','Ivan Pavlov'], a:1, w:'Hermann Ebbinghaus, en 1885, en se prenant lui-même comme sujet.'},
+  {q:'Quelle méthode retient le mieux à long terme?', o:['Relire plusieurs fois d’affilée','Se tester, en espaçant les révisions','Surligner les passages importants'], a:1, w:'L’effet de test combiné à la répétition espacée bat la relecture.'}
+ ]},
+ {id:'disj', nw:1, cat:'Pratique', t:'Réarmer un disjoncteur', s:'Avant d’appeler l’électricien', c:'#e9ecef', k:'#111214', a:'#ff5a36', pic:'panneau', cards:[
+  {pic:'panneau', h:'Plus de courant dans une pièce?', b:'Avant d’appeler un électricien, va voir le panneau électrique. Un disjoncteur s’est probablement déclenché pour protéger le circuit.'},
+  {h:'Trouver le coupable', b:'Un disjoncteur déclenché est souvent coincé entre ON et OFF, ou pas aligné avec les autres. Les étiquettes du panneau indiquent quelle pièce il alimente.'},
+  {h:'Le réarmer correctement', b:'Pousse-le d’abord à fond sur OFF, puis remets-le sur ON. Sans ce passage par OFF, il ne se réenclenche souvent pas.'},
+  {h:'S’il saute encore', b:'S’il se déclenche de nouveau tout de suite, débranche les appareils du circuit et réessaie. Trop d’appareils en même temps, comme une chaufferette, un séchoir et un micro-ondes, c’est une surcharge. S’il saute même sans rien de branché, appelle un électricien.'},
+  {h:'Les prises avec deux boutons', b:'Dans la salle de bain ou la cuisine, certaines prises ont des boutons TEST et RESET. Ce sont des disjoncteurs de fuite à la terre (DDFT) : ils coupent le courant en une fraction de seconde si le courant fuit, par exemple dans l’eau. Prise morte? Appuie sur RESET.'},
+  {q:'Comment réarmer un disjoncteur déclenché?', o:['Le pousser directement sur ON','Le pousser sur OFF, puis sur ON','Le taper doucement'], a:1, w:'Le passage complet par OFF réarme le mécanisme.'},
+  {q:'Un disjoncteur saute même quand rien n’est branché sur le circuit. Que faire?', o:['Le réarmer jusqu’à ce qu’il tienne','Installer un disjoncteur plus gros','Appeler un électricien'], a:2, w:'Ça peut indiquer un court-circuit ou un problème de câblage. Un disjoncteur plus gros est dangereux : c’est le fil qui chaufferait.'}
+ ]},
+ {id:'batterie', cat:'Pratique', t:'Survolter une batterie', s:'L’ordre des pinces, une fois pour toutes', c:'#18191b', k:'#ffffff', a:'#ffd43b', pic:'batt', cards:[
+  {pic:'batt', h:'Batterie à plat? Pas de panique', b:'Avec des câbles de survoltage et une deuxième auto, tu repars en 10 minutes. Ce qui compte, c’est l’ordre des pinces.'},
+  {h:'Avant de brancher', b:'Les deux autos éteintes. Repère les bornes : le + (souvent rouge, avec un capuchon) et le −. Si la batterie est fissurée, gonflée ou qu’elle coule, on n’y touche pas.'},
+  {big:'1-2-3-4', b:'<b>1</b> Rouge sur le + de la batterie à plat. <b>2</b> Rouge sur le + de la bonne. <b>3</b> Noir sur le − de la bonne. <b>4</b> Noir sur une pièce de métal non peinte du moteur en panne, loin de la batterie.'},
+  {h:'Pourquoi pas sur le − de la batterie à plat?', b:'Une batterie peut dégager de l’hydrogène, un gaz inflammable. La dernière pince fait souvent une petite étincelle : on la fait loin de la batterie.'},
+  {h:'Démarrer, puis débrancher', b:'Démarre l’auto qui marche, attends quelques minutes, puis démarre l’autre. Retire les pinces dans l’ordre inverse : 4, 3, 2, 1. Roule ensuite une bonne vingtaine de minutes pour recharger un peu.'},
+  {q:'Quelle est la dernière pince à brancher?', o:['Noir sur le − de la batterie à plat','Noir sur du métal non peint du véhicule en panne','Rouge sur le + de la bonne batterie'], a:1, w:'La dernière connexion peut faire une étincelle : on la fait sur le châssis ou le moteur, loin des gaz de la batterie.'},
+  {q:'Dans quel ordre on débranche?', o:['Le même ordre','L’ordre inverse','Peu importe'], a:1, w:'On défait en sens inverse : la pince sur le métal en premier, la rouge de la batterie à plat en dernier.'}
+ ]},
+ {id:'golf', cat:'Science', t:'Pourquoi une balle de golf a des trous', s:'De l’aérodynamique dans ton sac', c:'#1e7a46', k:'#ffffff', a:'#ffd43b', pic:'balle', cards:[
+  {pic:'balle', h:'Des petits creux qui changent tout', b:'Une balle de golf a généralement entre 300 et 500 alvéoles. C’est pas de la déco : c’est de l’aérodynamique.'},
+  {h:'Au début, les balles étaient lisses', b:'Au 19e siècle, des golfeurs remarquent que leurs vieilles balles, abîmées et pleines de marques, volent plus loin que les neuves. Les fabricants finissent par marquer les balles exprès.'},
+  {h:'Moins de traînée', b:'Les alvéoles créent une mince couche d’air turbulente collée à la balle. L’air reste accroché plus longtemps autour d’elle, le sillage derrière rapetisse, et la résistance baisse.'},
+  {h:'Plus de portance', b:'Avec le backspin, la balle dévie l’air vers le bas derrière elle, ce qui la pousse vers le haut : c’est l’effet Magnus. Les alvéoles le rendent plus efficace.'},
+  {big:'÷ 2', b:'Une balle parfaitement lisse, frappée par un bon joueur, irait à peu près deux fois moins loin, selon les estimations les plus citées.'},
+  {q:'Les alvéoles servent surtout à…', o:['Rendre la balle plus légère','Réduire la traînée et augmenter la portance','Mieux voir la balle dans le gazon'], a:1, w:'Moins de sillage derrière la balle, et un effet Magnus plus efficace.'},
+  {q:'Le backspin qui fait monter la balle, c’est…', o:['l’effet Magnus','l’effet Doppler','l’effet papillon'], a:0, w:'L’effet Magnus : une balle qui tourne dévie l’air et subit une force perpendiculaire à sa trajectoire.'}
+ ]},
+ {id:'verglas', cat:'Histoire', t:'La crise du verglas de 1998', s:'Quand le Québec s’est éteint', c:'#0f5f6e', k:'#ffffff', a:'#bfefff', pic:'verglas', cards:[
+  {pic:'verglas', h:'Janvier 1998 : le Québec dans le noir', b:'Du 5 au 10 janvier 1998, de la pluie verglaçante tombe presque sans arrêt sur le sud du Québec, l’Est de l’Ontario et le nord-est des États-Unis.'},
+  {big:'1,4 M', b:'Au pire de la crise, environ 1,4 million d’abonnés d’Hydro-Québec sont privés d’électricité. Des pylônes à haute tension s’écrasent sous le poids de la glace.'},
+  {h:'Le triangle noir', b:'La région entre Saint-Hyacinthe, Granby et Saint-Jean-sur-Richelieu est la plus touchée. Certains secteurs restent sans courant pendant des semaines, en plein hiver.'},
+  {h:'L’armée débarque', b:'Plus de 15 000 militaires canadiens sont déployés pour aider. Des refuges ouvrent dans les écoles et les arénas, et des voisins s’hébergent les uns les autres.'},
+  {h:'Ce que ça a changé', b:'Hydro-Québec a renforcé ses lignes et ajouté des boucles à son réseau pour qu’une seule panne isole moins facilement une région. Bonne histoire à sortir quand quelqu’un chiale pour une panne de deux heures.'},
+  {q:'Quelle région a été surnommée le « triangle noir »?', o:['La Gaspésie','La Montérégie, autour de Saint-Hyacinthe, Granby et Saint-Jean','L’Abitibi'], a:1, w:'Le triangle noir, c’est le cœur de la Montérégie, la région la plus durement frappée.'},
+  {q:'Combien d’abonnés d’Hydro-Québec ont été privés de courant au pire de la crise?', o:['Environ 140 000','Environ 1,4 million','Environ 4 millions'], a:1, w:'Environ 1,4 million d’abonnés, donc bien plus de personnes, puisqu’un abonné est souvent un foyer.'}
+ ]},
+ {id:'ciel', cat:'Science', t:'Pourquoi le ciel est bleu', s:'Et pourquoi il devient orange le soir', c:'#6ec6ff', k:'#061b2a', a:'#061b2a', pic:'soleil', cards:[
+  {pic:'soleil', h:'La lumière du soleil contient toutes les couleurs', b:'La lumière « blanche » du soleil, c’est un mélange de toutes les couleurs de l’arc-en-ciel, du rouge au violet.'},
+  {h:'L’air fait rebondir le bleu', b:'En traversant l’atmosphère, la lumière frappe les molécules d’air. Les couleurs à courte longueur d’onde, comme le bleu, sont beaucoup plus dispersées dans toutes les directions que le rouge. C’est la diffusion de Rayleigh.'},
+  {h:'Pourquoi pas violet, d’abord?', b:'Le soleil émet moins de violet que de bleu, une partie est absorbée haut dans l’atmosphère, et nos yeux y sont moins sensibles. Résultat : on voit bleu.'},
+  {h:'Et les couchers de soleil?', b:'Le soir, la lumière traverse beaucoup plus d’air avant de t’atteindre. Le bleu a été dispersé en chemin; il reste surtout les orangés et les rouges.'},
+  {big:'Mars', b:'Fun fact : sur Mars, c’est l’inverse. Le ciel est plutôt beige-orangé le jour, à cause de la poussière, et les couchers de soleil y sont bleutés.'},
+  {q:'Pourquoi le coucher de soleil est orangé?', o:['Le soleil refroidit le soir','La lumière traverse plus d’air et perd son bleu en chemin','L’air devient plus humide'], a:1, w:'Plus de chemin dans l’atmosphère, donc plus de bleu dispersé avant d’arriver à tes yeux.'},
+  {q:'Comment s’appelle ce phénomène?', o:['L’effet Doppler','La diffusion de Rayleigh','L’effet Magnus'], a:1, w:'La diffusion de Rayleigh, du nom du physicien britannique Lord Rayleigh.'}
+ ]},
+ {id:'evier', cat:'Pratique', t:'Déboucher un évier', s:'Sans produit chimique ni plombier', c:'#ff86b0', k:'#2a0614', a:'#ffffff', pic:'siphon', cards:[
+  {pic:'siphon', h:'Avant d’acheter un produit chimique', b:'La plupart des éviers bouchés se règlent avec une ventouse ou en vidant le siphon. Moins cher, et plus doux pour tes tuyaux.'},
+  {h:'La ventouse, bien faite', b:'Mets quelques centimètres d’eau dans l’évier pour couvrir la ventouse. Bouche le trop-plein (ou l’autre bassin) avec un linge mouillé, sinon la pression s’échappe par là. Puis pompe fort, une quinzaine de coups.'},
+  {big:'U', b:'Le siphon, c’est le tuyau en U sous l’évier. Il garde un peu d’eau qui bloque les odeurs d’égout… et c’est là que les cochonneries s’accumulent.'},
+  {h:'Vider le siphon', b:'Place une chaudière dessous. Dévisse les deux écrous (souvent en plastique, à la main), vide, nettoie, puis revisse sans trop serrer. Fais couler l’eau pour vérifier qu’il n’y a pas de fuite.'},
+  {h:'Et le bicarbonate avec du vinaigre?', b:'Ça mousse beaucoup, mais ça règle rarement un vrai bouchon. Pour un drain un peu lent, ça peut aider. Pour un vrai blocage : ventouse, siphon, ou un furet de plomberie.'},
+  {q:'Pourquoi boucher le trop-plein avant d’utiliser la ventouse?', o:['Pour éviter les éclaboussures','Pour que la pression pousse sur le bouchon au lieu de s’échapper','Pour garder l’eau chaude'], a:1, w:'Sinon l’air et l’eau ressortent par le trop-plein, et ta ventouse pousse dans le vide.'},
+  {q:'À quoi sert le U sous l’évier?', o:['Il garde de l’eau qui bloque les odeurs d’égout','Il filtre l’eau potable','Il ralentit l’eau pour éviter les débordements'], a:0, w:'L’eau qui reste dans le U fait un bouchon contre les odeurs. C’est aussi là que les déchets s’accrochent.'}
+ ]},
+ {id:'pareto', cat:'Argent', t:'La règle du 80/20', s:'Trouver ce qui compte vraiment', c:'#8b5cf6', k:'#ffffff', a:'#ffd43b', pic:'pareto', cards:[
+  {pic:'pareto', h:'Peu de causes, beaucoup d’effets', b:'Le principe de Pareto dit qu’environ 80 % des résultats viennent souvent de 20 % des causes. C’est une tendance, pas une loi exacte.'},
+  {h:'Un économiste italien', b:'Vers 1900, l’économiste Vilfredo Pareto remarque qu’environ 80 % des terres en Italie appartiennent à 20 % de la population. On raconte qu’il voyait le même déséquilibre dans les pois de son jardin.'},
+  {h:'Dans une business', b:'Une poignée de clients fait souvent la grosse part du chiffre d’affaires. Une poignée de problèmes cause la majorité des plaintes. Trouve ces 20 % et mets ton énergie là.'},
+  {big:'≠ 100', b:'Piège classique : 80 et 20 n’ont pas besoin de faire 100. Ça peut être 90/10 ou 70/30. L’idée, c’est le déséquilibre, pas les chiffres exacts.'},
+  {h:'Le réflexe à garder', b:'Devant une grosse liste de tâches, demande-toi lesquelles vont produire la majorité du résultat. Commence par celles-là.'},
+  {q:'Le principe de Pareto, c’est…', o:['Une loi mathématique exacte','Une tendance où peu de causes produisent beaucoup d’effets','Une règle comptable'], a:1, w:'C’est une observation qui revient souvent, pas une loi. Les proportions varient.'},
+  {q:'Qui a fait l’observation de départ?', o:['Adam Smith','Vilfredo Pareto','John Maynard Keynes'], a:1, w:'Vilfredo Pareto, économiste italien, vers 1900.'}
+ ]},
+ {id:'biais', cat:'Cerveau', t:'Le biais de confirmation', s:'Pourquoi on trouve toujours raison', c:'#ff5a36', k:'#1a0b06', a:'#ffffff', pic:'loupe', cards:[
+  {pic:'loupe', h:'Ton cerveau cherche à avoir raison', b:'Le biais de confirmation, c’est la tendance à remarquer, chercher et retenir surtout ce qui confirme ce qu’on pense déjà.'},
+  {pic:'wason', h:'L’expérience 2-4-6', b:'En 1960, le psychologue Peter Wason dit aux participants : « 2, 4, 6 respecte une règle. Trouvez-la en proposant d’autres suites. »'},
+  {h:'Le piège', b:'La plupart testent 8-10-12, 20-22-24… Toujours « oui ». Ils concluent : « des nombres pairs qui montent de 2 ». Faux. La règle était juste « n’importe quels nombres croissants ».'},
+  {big:'1-2-3', b:'Pour trouver, il fallait proposer une suite qui pourrait <b>briser</b> ton idée. Presque personne ne le fait spontanément.'},
+  {h:'Le réflexe à garder', b:'Avant de te décider, demande-toi : « Qu’est-ce qui me prouverait que j’ai tort? » Puis va chercher ça en premier.'},
+  {q:'Tu penses qu’un nouveau prix va faire fuir tes clients. Quel test est le plus utile?', o:['Demander à 3 clients fâchés s’ils sont fâchés','Regarder si les ventes ont vraiment baissé depuis le changement','Relire les commentaires négatifs en ligne'], a:1, w:'Les ventes peuvent te donner tort. Les deux autres ne font que chercher la confirmation.'},
+  {q:'Dans l’expérience de Wason, quelle était la vraie règle?', o:['Des nombres pairs','Des nombres qui montent de 2','N’importe quels nombres croissants'], a:2, w:'La règle était bien plus large que ce que les gens imaginaient. Ils ne l’ont jamais testée.'}
+ ]},
+ {id:'interets', cat:'Argent', t:'Les intérêts composés', s:'L’argent qui fait des petits', c:'#ffcf2e', k:'#1a1505', a:'#1a1505', pic:'barres', cards:[
+  {pic:'barres', h:'Des intérêts sur tes intérêts', b:'Avec les intérêts composés, ce que ton argent rapporte est réinvesti et se met à rapporter à son tour. La croissance accélère avec le temps.'},
+  {big:'1 000 $', b:'Place 1 000 $ à 7 % par année et n’y touche pas.'},
+  {pic:'double', h:'Ça double, puis ça double encore', b:'Après 10 ans : environ 1 967 $. Après 20 ans : 3 870 $. Après 30 ans : 7 612 $. Les 10 dernières années rapportent plus que les 20 premières.'},
+  {big:'72', b:'La <b>règle de 72</b> : divise 72 par le taux annuel pour savoir en combien d’années ton argent double. À 7 %, 72 ÷ 7 ≈ 10 ans.'},
+  {h:'Ça marche dans les deux sens', b:'Une carte de crédit à 20 % compose contre toi. 72 ÷ 20 ≈ 3,6 : une dette impayée double en moins de 4 ans.'},
+  {q:'Avec la règle de 72, à 6 % par année, ton argent double en environ…', o:['6 ans','12 ans','72 ans'], a:1, w:'72 ÷ 6 = 12 ans.'},
+  {q:'Qu’est-ce qui compte le plus pour profiter des intérêts composés?', o:['Commencer tôt et laisser le temps faire','Placer une grosse somme une seule fois','Changer de placement souvent'], a:0, w:'Le temps est le vrai moteur : chaque année ajoutée gonfle le résultat plus que la précédente.'}
+ ]},
+ {id:'quebec', cat:'Histoire', t:'Pourquoi on parle encore français', s:'De 1763 à la loi 101', c:'#0b4bd6', k:'#ffffff', a:'#ffffff', pic:'fleuve', cards:[
+  {pic:'fleuve', h:'Une colonie au bord du fleuve', b:'Au 18e siècle, la Nouvelle-France vit surtout le long du Saint-Laurent, entre Québec, Trois-Rivières et Montréal.'},
+  {big:'1763', b:'Après la Conquête, le traité de Paris cède la colonie à la Grande-Bretagne. Quelque 70 000 Canadiens francophones et catholiques deviennent sujets britanniques.'},
+  {big:'1774', b:'L’Acte de Québec rétablit le droit civil français et permet la pratique catholique. Londres veut garder la colonie loyale pendant que les Treize colonies s’agitent au sud.'},
+  {h:'Tenir bon pendant deux siècles', b:'Coupés de la France, les Canadiens français tiennent par la paroisse, les familles nombreuses et la terre. La langue survit sans grande aide de l’État.'},
+  {pic:'loi', h:'1977 : la Charte de la langue française', b:'Le gouvernement de René Lévesque adopte la loi 101, portée par Camille Laurin. Le français devient la langue normale du travail, du commerce et de l’école.'},
+  {q:'Quelle loi de 1774 rétablit le droit civil français?', o:['La loi 101','L’Acte de Québec','Le traité de Paris'], a:1, w:'L’Acte de Québec, en 1774. Le traité de Paris (1763) cède la colonie; la loi 101 arrive en 1977.'},
+  {q:'Sous quel premier ministre la loi 101 est-elle adoptée?', o:['Robert Bourassa','Jean Lesage','René Lévesque'], a:2, w:'René Lévesque, en 1977, avec Camille Laurin comme ministre responsable.'}
+ ]},
+ {id:'sommeil', cat:'Cerveau', t:'Le sommeil range ta mémoire', s:'Étudier, puis dormir dessus', c:'#1d1846', k:'#ecebff', a:'#ffcf2e', pic:'lune', cards:[
+  {pic:'lune', h:'Dormir, c’est pas « rien faire »', b:'Pendant la nuit, ton cerveau trie ce que tu as appris dans la journée et consolide ce qui mérite d’être gardé.'},
+  {pic:'hypno', h:'Une nuit, plusieurs cycles', b:'On enchaîne des cycles d’environ 90 minutes. Le sommeil profond domine en début de nuit; le sommeil paradoxal, celui des rêves vifs, s’allonge vers le matin.'},
+  {pic:'boites', h:'De l’hippocampe au cortex', b:'L’hippocampe enregistre vite, comme un brouillon. Pendant le sommeil profond, il « rejoue » la journée et transfère ce qui compte vers le cortex, pour le long terme.'},
+  {h:'Ce que ça veut dire pour un examen', b:'Une nuit blanche avant l’examen coupe la consolidation de ce que tu viens de voir. Étudier la veille puis dormir bat presque toujours étudier toute la nuit.'},
+  {h:'Le réflexe à garder', b:'Revois la matière difficile en fin de journée, et protège la fin de ta nuit : couper ton sommeil trop tôt, c’est couper du sommeil paradoxal.'},
+  {q:'À quel moment de la nuit le sommeil profond est-il le plus présent?', o:['En début de nuit','En fin de nuit','Également toute la nuit'], a:0, w:'Le sommeil profond se concentre dans les premiers cycles; le paradoxal prend le relais vers le matin.'},
+  {q:'Quelle structure sert de « brouillon » pour les nouveaux souvenirs?', o:['Le cervelet','L’hippocampe','La moelle épinière'], a:1, w:'L’hippocampe encode les souvenirs récents avant leur consolidation dans le cortex.'}
+ ]}
+];
+const CATS=['Tout','Cyber','Fraude','Futur','Actualité','Politique','Pratique','Techno','Comment ça marche','Histoire','Science','Argent','Cerveau'];
+const LV=[[0,'Curieux'],[100,'Fouineur'],[250,'Placoteux informé'],[450,'Érudit de taverne'],[700,'Champion des soupers'],[1000,'Encyclopédie ambulante'],[1400,'Prof de cégep'],[2000,'Sage du village']];
+
+const K='declic-v1';
+const FRESH=()=>({done:{},days:[],pts:0,sec:{},goal:5,rem:'19:00',me:null,best:0,qok:{},qn:0,qc:0});
+let S=FRESH();
+try{ S=Object.assign(S,JSON.parse(localStorage.getItem(K))||{}) }catch(e){}
+if(S.me&&S.me.moment==='Avant de dormir'&&S.rem==='19:00') S.rem='21:30';
+S.prof=Object.assign({first:'',last:'',photo:'',bio:'',since:'',show:['streak','pts','lessons','min'],sec:['week','cal','cats','troph']},S.prof||{});
+if(!S.joined) S.joined=new Date().toISOString().slice(0,10);
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const dk=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const today=()=>dk(new Date());
+const streak=()=>{let n=0;const d=new Date();if(!S.days.includes(today()))d.setDate(d.getDate()-1);while(S.days.includes(dk(d))){n++;d.setDate(d.getDate()-1)}return n};
+const level=p=>{let i=0;LV.forEach((l,j)=>{if(p>=l[0])i=j});const nx=LV[i+1];return {i,name:LV[i][1],next:nx?nx[0]:null,pct:nx?Math.round((p-LV[i][0])/(nx[0]-LV[i][0])*100):100}};
+const GOALS=[3,5,10,15,25,30,40];
+const avInner=()=>S.prof.photo?`<img src="${S.prof.photo}" alt="">`:`${esc(((S.prof.first||'N').trim()[0]||'N').toUpperCase())}`;
+const STATS={
+ streak:['jours de suite',()=>streak()], best:['meilleure série',()=>Math.max(S.best,streak())], pts:['points',()=>S.pts],
+ lessons:['leçons terminées',()=>Object.keys(S.done).length], min:['minutes apprises',()=>Math.round(totSec()/60)],
+ days:['jours actifs',()=>Object.keys(S.sec).filter(k=>S.sec[k]>0).length],
+ avg:['min par jour actif',()=>{const n=Object.keys(S.sec).filter(k=>S.sec[k]>0).length;return n?Math.round(totSec()/60/n):0}],
+ rec:['record en un jour (min)',()=>Math.round(Math.max(0,...Object.values(S.sec))/60)],
+ quiz:['réussite aux quiz',()=>S.qn?Math.round(100*S.qc/S.qn)+' %':'–'],
+ good:['bonnes réponses',()=>S.qc||0]
+};
+const SECS={week:'Cette semaine',cal:'Calendrier d’activité',cats:'Par catégorie',troph:'Trophées'};
+const totSec=()=>Object.values(S.sec).reduce((a,b)=>a+b,0);
+const sinceYear=()=>S.prof.since||(S.joined||today()).slice(0,4);
+const MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+function profSections(){
+  const g=S.goal*60, out=[];
+  if(S.prof.sec.includes('week')){
+    const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);return {l:'DLMMJVS'[d.getDay()],s:S.sec[dk(d)]||0,now:i===6}});
+    const mx=Math.max(g,...days.map(x=>x.s),1), tw=days.reduce((a,x)=>a+x.s,0);
+    out.push(`<div class="set"><h3>Cette semaine</h3><p>${Math.round(tw/60)} min en 7 jours · objectif ${S.goal} min par jour</p><div class="wk7">${days.map(x=>`<div class="${x.now?'now':''}"><i><em class="${x.s>=g?'ok':''}" style="height:${Math.max(3,Math.round(x.s/mx*100))}%"></em><u style="bottom:${Math.round(g/mx*100)}%"></u></i><span>${x.l}</span><b>${Math.round(x.s/60)}</b></div>`).join('')}</div></div>`)}
+  if(S.prof.sec.includes('cal')){
+    const cells=[]; const d0=new Date(); d0.setHours(12); const dow=d0.getDay(); const start=new Date(d0); start.setDate(d0.getDate()-dow-77);
+    for(let i=0;i<84;i++){const d=new Date(start); d.setDate(start.getDate()+i); const fut=d>d0; const s=S.sec[dk(d)]||0; const lv=fut?'f':s<=0?0:s<g*.5?1:s<g?2:3; cells.push(`<i class="h${lv}" title="${dk(d)} : ${Math.round(s/60)} min"></i>`)}
+    out.push(`<div class="set"><h3>Calendrier d’activité</h3><p>12 dernières semaines. Plus c’est foncé, plus tu as atteint ton objectif.</p><div class="heat">${cells.join('')}</div></div>`)}
+  if(S.prof.sec.includes('cats')){
+    const m={}; Object.keys(S.done).forEach(id=>{const l=L.find(x=>x.id===id); if(l) m[l.cat]=(m[l.cat]||0)+1});
+    const rows=Object.entries(m).sort((a,b)=>b[1]-a[1]), mx=rows.length?rows[0][1]:1;
+    out.push(`<div class="set"><h3>Par catégorie</h3>${rows.length?`<div class="cbar">${rows.map(([c,n])=>`<div><span>${esc(c)}</span><i><em style="width:${Math.round(n/mx*100)}%"></em></i><b>${n}</b></div>`).join('')}</div>`:'<p>Termine une leçon pour voir ta répartition.</p>'}</div>`)}
+  if(S.prof.sec.includes('troph')){
+    const st=Math.max(S.best,streak()), dn=Object.keys(S.done).length, mn=totSec()/60;
+    const B=[['Première leçon',dn>=1,'1 leçon terminée'],['10 leçons',dn>=10,'10 leçons terminées'],['Toutes les leçons',dn>=L.length&&dn>0,'Terminer toutes les leçons'],['Série de 3',st>=3,'3 jours de suite'],['Série de 7',st>=7,'7 jours de suite'],['Série de 30',st>=30,'30 jours de suite'],['100 points',S.pts>=100,'100 points'],['500 points',S.pts>=500,'500 points'],['1 000 points',S.pts>=1000,'1 000 points'],['1 heure',mn>=60,'1 h apprise'],['10 heures',mn>=600,'10 h apprises'],['Esprit vif',S.qc>=25,'25 bonnes réponses']];
+    out.push(`<div class="set"><h3>Trophées <span class="cnt">${B.filter(b=>b[1]).length}/${B.length}</span></h3><div class="tro">${B.map(b=>`<div class="${b[1]?'on':''}"><i>${b[1]?'★':'☆'}</i><b>${b[0]}</b><span>${b[2]}</span></div>`).join('')}</div></div>`)}
+  return out.join('');
+}
+function openProf(){
+  PD=JSON.parse(JSON.stringify(S.prof));
+  fbox.innerHTML=`<section class="qz" role="dialog" aria-label="Modifier le profil"><div class="in"><div class="qhead"><span></span><button class="x" id="pclose" aria-label="Fermer">×</button></div>
+   <h2>Mon profil</h2>
+   <div class="qq pph"><div class="pav" id="pprev">${PD.photo?`<img src="${PD.photo}" alt="">`:esc((PD.first||'N')[0].toUpperCase())}</div><div class="pbtns"><label class="btn ghost">Choisir une photo<input type="file" id="pfile" accept="image/*" hidden></label><button class="chip" id="prmph">Retirer</button></div></div>
+   <div class="qq"><label for="pf">Prénom</label><input class="tin" id="pf" data-p="first" maxlength="30" value="${esc(PD.first)}" autocomplete="given-name"></div>
+   <div class="qq"><label for="pl">Nom de famille</label><input class="tin" id="pl" data-p="last" maxlength="40" value="${esc(PD.last)}" autocomplete="family-name"></div>
+   <div class="qq"><label for="pb">Phrase d’accroche</label><input class="tin" id="pb" data-p="bio" maxlength="80" placeholder="Ex. : HEC, golf, lave-auto" value="${esc(PD.bio)}"></div>
+   <div class="qq"><label for="ps">Membre depuis (année)</label><input class="tin" id="ps" data-p="since" inputmode="numeric" maxlength="4" placeholder="${(S.joined||today()).slice(0,4)}" value="${esc(PD.since)}"><p class="phint">Laisse vide pour utiliser ta date de départ (${(S.joined||today()).slice(0,4)}).</p></div>
+   <div class="qq"><div class="l">Statistiques sur ma carte</div><div class="chips">${Object.entries(STATS).map(([k,v])=>`<button class="chip ${PD.show.includes(k)?'on':''}" data-ps="${k}">${v[0]}</button>`).join('')}</div></div>
+   <div class="qq"><div class="l">Sections à afficher</div><div class="chips">${Object.entries(SECS).map(([k,v])=>`<button class="chip ${PD.sec.includes(k)?'on':''}" data-pz="${k}">${v}</button>`).join('')}</div></div>
+   <div class="qq"><button class="btn" id="psave">Enregistrer</button></div></div></section>`;
+  document.body.style.overflow='hidden';
+}
+let PD=null;
+
+const THEMES=[['#162127','#f3e9dd','#cf9d78','#22323a'],['#cf9d78','#162127','#4a2e22','#bd8a65'],['#724b39','#f6ece1','#e8c4a2','#85594a']];
+const vars=l=>{const t=THEMES[Math.max(0,L.indexOf(l))%3];return `--c:${t[0]};--k:${t[1]};--a:${t[2]};--in:${t[3]}`};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const secToday=()=>S.sec[today()]||0;
+const pl=n=>n>1?'s':'';
+const MAP={'Histoire':['Histoire'],'Québec':['Histoire','Québec'],'Bouffe':['Cuisine'],'Géo et voyages':['Voyage'],'Culture pop':['Culture'],'Argent et business':['Argent'],'Cerveau et psycho':['Cerveau'],'Sciences':['Science'],'Réparer et se débrouiller':['Pratique'],'Autos':['Pratique','Auto'],'Sport et corps':['Science','Cerveau','Sport','Santé'],'Techno et cybersécurité':['Techno','Comment ça marche','Cyber','Fraude','Futur'],'Politique et actualité':['Politique','Actualité','Monde']};
+function order(){ const likes=new Set(((S.me&&S.me.sujets)||[]).flatMap(s=>MAP[s]||[]));
+  const sc=l=>(l.nw||0)+(likes.has(l.cat)?3:0); return L.slice().sort((a,b)=>(!!S.done[a.id]-!!S.done[b.id])||(sc(b)-sc(a))) }
+
+const home=document.getElementById('home'), box=document.getElementById('lesson'), fbox=document.getElementById('form'), tabs=document.getElementById('tabs');
+fbox.addEventListener('input',e=>{const k=e.target.dataset.p; if(k&&PD){PD[k]=e.target.value; if(k==='first'&&!PD.photo){const v=document.getElementById('pprev'); if(v) v.textContent=(PD.first||'N')[0].toUpperCase()}}});
+fbox.addEventListener('change',e=>{ if(e.target.id!=='pfile'||!PD) return; const f=e.target.files[0]; if(!f) return;
+  const r=new FileReader(); r.onload=()=>{const im=new Image(); im.onload=()=>{const n=320,c=document.createElement('canvas');c.width=c.height=n;const x=c.getContext('2d');const m=Math.min(im.width,im.height);x.drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,n,n);PD.photo=c.toDataURL('image/jpeg',.85);document.getElementById('pprev').innerHTML=`<img src="${PD.photo}" alt="">`}; im.src=r.result}; r.readAsDataURL(f)});
+fbox.addEventListener('click',e=>{ if(!PD) return;
+  if(e.target.closest('#pclose')){PD=null;fbox.innerHTML='';document.body.style.overflow='';return render()}
+  if(e.target.closest('#prmph')){PD.photo='';document.getElementById('pprev').textContent=(PD.first||'N')[0].toUpperCase();return}
+  const a=e.target.closest('[data-ps]'); if(a){const k=a.dataset.ps,i=PD.show.indexOf(k); i<0?PD.show.push(k):PD.show.splice(i,1); return a.classList.toggle('on')}
+  const z=e.target.closest('[data-pz]'); if(z){const k=z.dataset.pz,i=PD.sec.indexOf(k); i<0?PD.sec.push(k):PD.sec.splice(i,1); return z.classList.toggle('on')}
+  if(e.target.closest('#psave')){ PD.first=(PD.first||'').trim(); PD.last=(PD.last||'').trim(); PD.bio=(PD.bio||'').trim(); PD.since=/^\d{4}$/.test((PD.since||'').trim())?PD.since.trim():'';
+    PD.show=Object.keys(STATS).filter(k=>PD.show.includes(k)); PD.sec=Object.keys(SECS).filter(k=>PD.sec.includes(k));
+    S.prof=PD; PD=null; save(); fbox.innerHTML=''; document.body.style.overflow=''; toast('Profil enregistré'); return render() }
+});
+let tab='auj', filt='Tout';
+const tile=l=>`<button class="tile${S.done[l.id]?' done':''}" style="${vars(l)}" data-id="${l.id}">${l.nw&&!S.done[l.id]?`<span class="nwb">${l.nw>=4?'Ce matin':'Nouveau'}</span>`:''}${phot(l,0,'ph tph')||`<div class="pic">${svg(l.pic)}</div>`}<div><small>${l.cat}</small><h3>${l.t}</h3></div></button>`;
+function render(){
+  tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
+  const st=streak(), lv=level(S.pts);
+  const top=`<div class="top"><div class="logo">Déclic<i>.</i></div><div class="stats"><span class="pill" title="Série de jours">${flame}${st}</span><span class="pill" title="Points">${star}${S.pts}</span></div></div>`;
+  if(tab==='auj'){
+    const m=Math.floor(secToday()/60), g=S.goal, p=Math.min(1,secToday()/(g*60)), met=S.days.includes(today()), next=order()[0];
+    const wk=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);return `<span class="${S.days.includes(dk(d))?'on':''} ${i===6?'now':''}">${'DLMMJVS'[d.getDay()]}</span>`}).join('');
+    const NT=46, on=Math.round(p*NT); let tk='';
+    for(let i=0;i<NT;i++){const a=Math.PI*(1-i/(NT-1)), lit=i<on, r1=lit?86:96, r2=lit?124:118, c=Math.cos(a), s=Math.sin(a);
+      tk+=`<line x1="${(150+r1*c).toFixed(1)}" y1="${(140-r1*s).toFixed(1)}" x2="${(150+r2*c).toFixed(1)}" y2="${(140-r2*s).toFixed(1)}" stroke="${lit?'#cf9d78':'rgba(255,255,255,.22)'}" stroke-width="${lit?4.2:3}" stroke-linecap="round" opacity="${lit?(.55+.45*i/Math.max(1,on)).toFixed(2):1}"/>`}
+    const gi=GOALS.indexOf(g), hr=new Date().getHours(), hey=hr<12?'Bon matin':hr<18?'Salut':'Bonsoir';
+    home.innerHTML=`<div class="hi"><button class="av" data-tab2="profil" aria-label="Mon profil">${avInner()}<span>Niv. ${lv.i+1}</span></button><div class="stats"><span class="pill" title="Série de jours">${flame}${st}</span><span class="pill" title="Points">${star}${S.pts}</span></div></div>
+      <h1 class="hello">${hey}, ${esc(S.prof.first||'toi')}</h1><p class="sub">${met?'Objectif du jour atteint. Le reste, c’est du bonus.':`Encore ${Math.max(1,g-m)} min pour ${st?`garder ta série de ${st} jour${pl(st)}`:'lancer ta série'}.`}</p>
+      <section class="dark dialc"><div class="row"><h3>Objectif du jour</h3><span class="tog ${met?'':'off'}" role="img" aria-label="${met?'Atteint':'Pas encore atteint'}"></span></div>
+        <div class="dial"><svg viewBox="0 0 300 150" aria-hidden="true">${tk}<text x="22" y="148" font-family="Outfit" font-size="11" fill="rgba(255,255,255,.5)">0</text><text x="278" y="148" text-anchor="end" font-family="Outfit" font-size="11" fill="rgba(255,255,255,.5)">${g} min</text></svg>
+          <div class="dv"><small>${met?'Atteint':'Aujourd’hui'}</small><b>${Math.min(m,g)}</b><span>minutes</span></div>
+          <button class="rb l" data-gd="-1" aria-label="Baisser l’objectif" ${gi<=0?'disabled':''}>−</button><button class="rb r" data-gd="1" aria-label="Monter l’objectif" ${gi>=GOALS.length-1?'disabled':''}>+</button></div>
+        <p class="dmsg">Objectif : ${g} min par jour</p><div class="week">${wk}</div></section>
+      <div class="duo"><button class="mini" data-tab2="profil"><i>${flame.replace('#cf9d78','#162127').replace('#f5dfc6','#724b39')}</i><div><b>${st} jour${pl(st)}</b><span>série en cours</span></div></button><button class="mini" data-tab2="profil"><i>${star.replace('#c48c63','#162127')}</i><div><b>${S.pts}</b><span>points</span></div></button></div>
+      <div class="lvl"><div><span>Niveau ${lv.i+1} · ${lv.name}</span><span>${lv.next?`${lv.next-S.pts} pts avant le suivant`:'Niveau max'}</span></div><i><em style="width:${lv.pct}%"></em></i></div>
+      <h3 class="sec">Ta prochaine leçon</h3>
+      <button class="hero" style="${vars(next)}" data-id="${next.id}"><div class="hpic">${phot(next,0,'ph hph')||`<div class="pic">${svg(next.pic)}</div>`}<span class="arr">↗</span></div><div class="lab">${next.cat} · 3 min${next.maj?' · à jour déc. 2026':''}</div><h2>${next.t}</h2><p>${next.s}</p><span class="go">${S.done[next.id]?'Revoir':'Commencer'}</span></button>
+      ${S.me?'':`<button class="ask" id="openform"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="var(--hot)"/><text x="24" y="32" text-anchor="middle" font-family="Outfit" font-weight="600" font-size="22" fill="#fff">?</text></svg><div><b>Aide-moi à te connaître</b><span>9 questions, 2 minutes, +30 pts.</span></div></button>`}
+      <h3 class="sec">À découvrir</h3><div class="grid">${order().slice(1,7).map(tile).join('')}</div>`;
+  } else if(tab==='lecons'){
+    const list=L.filter(l=>filt==='Tout'||l.cat===filt);
+    home.innerHTML=top+`<h2 style="font-size:32px;margin-bottom:14px">Leçons</h2><div class="chips">${CATS.map(c=>`<button class="chip ${c===filt?'on':''}" data-f="${c}">${c}</button>`).join('')}</div><div class="grid">${list.map(tile).join('')}</div>
+      <p class="note">${Object.keys(S.done).length} leçon${pl(Object.keys(S.done).length)} terminée${pl(Object.keys(S.done).length)} sur ${L.length}. D’autres s’en viennent.</p>`;
+  } else {
+    const tot=Object.values(S.sec).reduce((a,b)=>a+b,0);
+    home.innerHTML=top+`<section class="pcard"><div class="pc-top"><div class="pav">${avInner()}</div><div class="pid"><h2>${esc((S.prof.first+' '+S.prof.last).trim()||'Mon profil')}</h2><p>Membre depuis ${esc(sinceYear())}</p>${S.prof.bio?`<p class="bio">${esc(S.prof.bio)}</p>`:''}</div><button class="pedit" id="pedit">Modifier</button></div>
+      <div class="lvl"><div><span>Niveau ${lv.i+1} · ${lv.name}</span><span>${lv.next?`${lv.next-S.pts} pts avant ${LV[lv.i+1][1]}`:'Niveau max'}</span></div><i><em style="width:${lv.pct}%"></em></i></div>
+      ${S.prof.show.length?`<div class="pst">${S.prof.show.filter(k=>STATS[k]).map(k=>`<div><b>${STATS[k][1]()}</b><span>${STATS[k][0]}</span></div>`).join('')}</div>`:''}</section>
+      ${profSections()}
+      <div class="set"><h3>Objectif quotidien</h3><p>Le temps passé dans les leçons chaque jour pour garder ta série.</p><div class="chips">${GOALS.map(n=>`<button class="chip ${S.goal===n?'on':''}" data-g="${n}">${n} min</button>`).join('')}</div></div>
+      <div class="set"><h3>Rappel quotidien</h3><p>Choisis ton heure, puis crée le rappel une seule fois dans l’app Raccourcis de ton iPhone. Il t’envoie une vraie notification chaque jour.</p>
+        <input type="time" id="rem" value="${esc(S.rem)}" aria-label="Heure du rappel">
+        <ol><li>Ouvre <b>Raccourcis</b>, onglet <b>Automatisation</b>, puis <b>+</b>.</li><li>Choisis <b>Heure de la journée</b> : <b>${esc(S.rem)}</b>, <b>Quotidiennement</b>, puis <b>Exécuter immédiatement</b>.</li><li>Ajoute l’action <b>Afficher une notification</b> avec : « ${S.goal} min de Déclic pour garder ta série ».</li><li>Optionnel : ajoute <b>Ouvrir les URL</b> avec le lien de Déclic.</li></ol></div>
+      <div class="set"><h3>Mieux te connaître</h3><p>${S.me?'Merci! Tu peux modifier tes réponses quand tu veux.':'9 questions pour que les prochaines leçons te ressemblent.'}</p><button class="btn" id="openform">${S.me?'Modifier mes réponses':'Répondre au questionnaire'}</button></div>
+      <p class="note">Prototype perso. Ta progression reste dans ce navigateur seulement.</p><button class="reset" id="reset">Effacer ma progression</button>`;
+  }
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;render();scrollTo(0,0)}});
+home.addEventListener('click',e=>{
+  const b=e.target.closest('[data-id]'); if(b) return openLesson(b.dataset.id);
+  const f=e.target.closest('[data-f]'); if(f){filt=f.dataset.f;return render()}
+  const g=e.target.closest('[data-g]'); if(g){S.goal=+g.dataset.g;save();return render()}
+  const gd=e.target.closest('[data-gd]'); if(gd){const i=Math.max(0,Math.min(GOALS.length-1,GOALS.indexOf(S.goal)+ +gd.dataset.gd));S.goal=GOALS[i];save();return render()}
+  const t2=e.target.closest('[data-tab2]'); if(t2){tab=t2.dataset.tab2;render();return scrollTo(0,0)}
+  if(e.target.closest('#pedit')) return openProf();
+  if(e.target.closest('#openform')) return openForm();
+  if(e.target.id==='reset'){ if(e.target.dataset.sure){S=Object.assign(FRESH(),{prof:S.prof,joined:S.joined,onboarded:1});save();render()} else {e.target.dataset.sure=1;e.target.textContent='Touche encore pour confirmer'} }
+});
+home.addEventListener('change',e=>{if(e.target.id==='rem'){S.rem=e.target.value||'19:00';save();render()}});
+
+let cur=null, idx=0, timer=null, F={}, Qd=[], loaded=[], sess=0, obs=null;
+const gainOf=()=>F[cur.id].gain;
+function tick(){ if(document.hidden||!cur) return; const t=today(); S.sec[t]=(S.sec[t]||0)+1;
+  if(!S.days.includes(t) && S.sec[t]>=S.goal*60){ S.days.push(t); S.days=S.days.slice(-400); const st=streak(); S.best=Math.max(S.best,st); const bonus=Math.min(50,10*st); S.pts+=bonus; sess+=bonus; gainOf().push([`Objectif du jour (série de ${st})`,bonus]); toast(`Objectif atteint! Série : ${st}`); save() }
+  if(S.sec[t]%5===0) save(); }
+function toast(t){const lp=box.querySelector('.lpts'); if(!lp) return; lp.textContent=t; lp.classList.remove('pop'); void lp.offsetWidth; lp.classList.add('pop'); setTimeout(()=>{if(cur)lp.textContent='+'+sess+' pts'},2600)}
+function openLesson(id){
+  Qd=[id,...order().map(l=>l.id).filter(x=>x!==id)]; loaded=[]; F={}; sess=0;
+  cur=L.find(l=>l.id===id); idx=0;
+  box.innerHTML=`<section class="ls" role="dialog" aria-label="Leçons">
+    <div class="bar" id="bar"><div class="bmid"><div class="lt" id="lt"></div><div class="segs" id="segs"></div></div><span class="lpts">+0 pts</span><button class="x" id="close" aria-label="Fermer">×</button></div>
+    <div class="sc" id="sc" tabindex="0"></div></section>`;
+  document.body.style.overflow='hidden'; tabs.style.display='none';
+  const sc=document.getElementById('sc');
+  obs=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting) seen(en.target) }),{root:sc,threshold:.55});
+  appendLesson(); appendLesson();
+  sc.focus({preventScroll:true}); clearInterval(timer); timer=setInterval(tick,1000); updateBar();
+}
+function appendLesson(){
+  const sc=document.getElementById('sc'); const id=Qd[loaded.length];
+  if(!id){ if(!sc.querySelector('.fin')){ sc.insertAdjacentHTML('beforeend',`<article class="card fin" style="--c:#162127;--k:#f3e9dd;--a:#cf9d78" data-l="" data-i="0"><div class="big">${L.length}/${L.length}</div><h2>T’as fait le tour de toutes les leçons.</h2><p>D’autres s’en viennent. En attendant, tu peux refaire les quiz pour consolider.</p><button class="go" id="close2" style="margin:8px 0 0">Retour à l’accueil</button></article>`); obs.observe(sc.lastElementChild) } return }
+  const l=L.find(x=>x.id===id); loaded.push(id); F[id]={ans:{},gain:[],fin:false};
+  const nx=L.find(x=>x.id===Qd[loaded.length]);
+  const html=l.cards.concat([{end:1}]).map((c,i)=>cardHTML(l,c,i,nx)).join('');
+  sc.insertAdjacentHTML('beforeend',html);
+  sc.querySelectorAll(`.card[data-l="${id}"]`).forEach(c=>obs.observe(c));
+}
+function seen(el){
+  const lid=el.dataset.l; if(!lid){return}
+  if(lid!==cur.id){cur=L.find(l=>l.id===lid);}
+  idx=+el.dataset.i; updateBar();
+  if(idx===cur.cards.length && !F[lid].fin) finish(lid);
+  if(lid===loaded[loaded.length-1] && idx>=cur.cards.length-2) appendLesson();
+}
+function updateBar(){
+  const b=document.getElementById('bar'); if(!b) return; b.setAttribute('style',vars(cur));
+  document.getElementById('lt').textContent=`${cur.cat} · ${cur.t}`;
+  document.getElementById('segs').innerHTML=cur.cards.concat([0]).map((_,i)=>`<span class="${i<=idx?'on':''}"></span>`).join('');
+}
+function cardHTML(l,c,i,nx){
+  const A=`<article class="card" data-l="${l.id}" data-i="${i}" style="${vars(l)}">`;
+  if(c.end) return A+`<div class="k">Leçon terminée · ${esc(l.t)}</div><div class="score" id="score-${l.id}">0/0</div><div class="tally" id="tally-${l.id}"></div><p id="endmsg-${l.id}"></p>${Array.isArray(l.src)&&l.src.length?`<p class="srcs">Sources : ${l.src.slice(0,4).map(u=>{let h='';try{h=new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(h)}</a>`}).join(' · ')}</p>`:''}${nx?`<div class="nextup"><small>Ensuite</small><b>${nx.t}</b><span>Continue de glisser ↑</span></div>`:''}</article>`;
+  if(c.q!==undefined) return A+`<div class="k">Quiz · +10 pts par bonne réponse</div><h2 style="font-size:clamp(23px,6.4vw,32px)">${c.q}</h2>
+    <div class="opts">${c.o.map((o,j)=>`<button class="opt" data-l="${l.id}" data-q="${i}" data-j="${j}">${o}</button>`).join('')}</div><p class="why" id="w-${l.id}-${i}">${c.w}</p></article>`;
+  const first=i===0, lead=first&&!loaded.slice(0,-1).length;
+  return A+`${first?`<div class="k">${l.cat} · ${l.t}${l.maj?` · ${l.maj}`:''}</div>`:''}${c.pic&&!(i===0&&(l.ph||PH[l.id]||[]).length)?`<div class="pic">${svg(c.pic)}</div>`:(!c.big&&(i===0||!c.pic))?phot(l,i):''}${c.big?`<div class="big">${c.big}</div>`:''}${c.h?`<h2>${c.h}</h2>`:''}<p>${c.b}</p>${lead?'<div class="hint">Glisse vers le haut ↑</div>':''}</article>`;
+}
+function finish(lid){
+  const l=L.find(x=>x.id===lid), st0=F[lid]; st0.fin=true;
+  const qs=l.cards.map((c,i)=>c.q!==undefined?i:-1).filter(i=>i>=0), ok=qs.filter(i=>st0.ans[i]===l.cards[i].a).length;
+  const first=!S.done[lid], lp=first?50:10; S.pts+=lp; sess+=lp; st0.gain.unshift([first?'Nouvelle leçon':'Révision',lp]);
+  if(qs.length&&ok===qs.length){S.pts+=20;sess+=20;st0.gain.push(['Quiz parfait',20])}
+  S.done[lid]=Math.max(S.done[lid]||0,ok,1); save();
+  const sc=document.getElementById('score-'+lid); sc.textContent=`${ok}/${qs.length}`; sc.classList.add('pop');
+  const tot=st0.gain.reduce((a,g)=>a+g[1],0);
+  document.getElementById('tally-'+lid).innerHTML=st0.gain.map(g=>`<div><span>${esc(g[0])}</span><b>+${g[1]}</b></div>`).join('')+`<div class="tot"><span>Total</span><span>+${tot} pts</span></div>`;
+  const m=Math.floor(secToday()/60), met=S.days.includes(today()), st=streak();
+  document.getElementById('endmsg-'+lid).textContent= met?`Objectif du jour réglé. Série : ${st} jour${pl(st)}.`:`Encore environ ${Math.max(1,S.goal-m)} min aujourd’hui pour ta série.`;
+  box.querySelector('.lpts').textContent='+'+sess+' pts';
+  confetti();
+}
+function confetti(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const cv=document.createElement('canvas'); cv.className='cf'; document.body.appendChild(cv);
+  const r=devicePixelRatio||1, W=cv.width=innerWidth*r, H=cv.height=innerHeight*r, x=cv.getContext('2d');
+  const cols=['#cf9d78','#cf9d78','#f3e9dd','#162127','#e8c4a2'];
+  const ps=[...Array(90)].map(()=>({x:W/2,y:H*.4,vx:(Math.random()-.5)*W*.035,vy:-Math.random()*H*.025-H*.008,s:(Math.random()*5+4)*r,c:cols[Math.floor(Math.random()*cols.length)],a:Math.random()*6}));
+  let f=0; const step=()=>{x.clearRect(0,0,W,H); ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=H*.0009;p.a+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.s,-p.s/2,p.s*2,p.s);x.restore()}); if(++f<110)requestAnimationFrame(step);else cv.remove()}; step();
+}
+function closeLesson(){clearInterval(timer);if(obs)obs.disconnect();save();box.innerHTML='';cur=null;document.body.style.overflow='';tabs.style.display='';render()}
+function go(i){const sc=document.getElementById('sc'); const el=sc.querySelectorAll('.card')[i]; if(el){sc.scrollTo({top:el.offsetTop});seen(el)}}
+box.addEventListener('click',e=>{
+  if(e.target.closest('#close')||e.target.closest('#close2')) return closeLesson();
+  const o=e.target.closest('.opt'); if(!o) return;
+  const lid=o.dataset.l, qi=+o.dataset.q, j=+o.dataset.j, l=L.find(x=>x.id===lid), c=l.cards[qi], st0=F[lid]; if(st0.ans[qi]!==undefined) return;
+  st0.ans[qi]=j;
+  o.closest('.opts').querySelectorAll('.opt').forEach((b,k)=>{ if(k===c.a){b.classList.add('ok');b.textContent='✓ '+b.textContent} else if(k===j){b.classList.add('no');b.textContent='✗ '+b.textContent} });
+  S.qn=(S.qn||0)+1; if(j===c.a) S.qc=(S.qc||0)+1;
+  const key=lid+':'+qi; if(j===c.a && !S.qok[key]){S.qok[key]=1;S.pts+=10;sess+=10;st0.gain.push(['Bonne réponse',10]);toast('+10 pts')}
+  document.getElementById(`w-${lid}-${qi}`).classList.add('on'); save();
+});
+document.addEventListener('keydown',e=>{ if(!cur) return; const sc=document.getElementById('sc'); if(!sc) return;
+  if(e.key==='ArrowDown'||e.key==='PageDown'||e.key===' '){e.preventDefault(); sc.scrollBy({top:sc.clientHeight})}
+  if(e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault(); sc.scrollBy({top:-sc.clientHeight})}
+  if(e.key==='Escape') closeLesson();
+});
+
+const Q=[
+ {id:'temps',l:'Combien de temps veux-tu y mettre par jour?',o:['3 min','5 min','10 min','15 min','25 min','30 min','40 min'],one:1},
+ {id:'moment',l:'À quel moment tu vas le plus l’ouvrir?',o:['Le matin','Le midi','Entre deux cours','Le soir','Avant de dormir'],one:1},
+ {id:'sujets',l:'Quels sujets t’allument? (plusieurs choix)',o:['Histoire','Québec','Argent et business','Cerveau et psycho','Sciences','Réparer et se débrouiller','Sport et corps','Techno et cybersécurité','Politique et actualité','Bouffe','Géo et voyages','Culture pop','Autos']},
+ {id:'pourquoi',l:'Tu veux apprendre surtout pour…',o:['Avoir des choses à dire dans les discussions','Me débrouiller tout seul','Être meilleur en business','Mieux comprendre le monde','Juste par curiosité']},
+ {id:'ton',l:'Le ton que tu préfères?',o:['Direct et punché','Drôle','Sérieux et précis'],one:1},
+ {id:'format',l:'Tu veux plus de…',o:['Quiz','Histoires vraies','Trucs pratiques','Fun facts','Chiffres et stats']},
+ {id:'reparer',l:'Qu’est-ce que t’aimerais être capable de réparer ou faire toi-même?',t:1},
+ {id:'jaser',l:'Un sujet sur lequel t’aimerais pouvoir jaser 10 minutes sans être perdu?',t:1},
+ {id:'deteste',l:'Qu’est-ce qui te fait lâcher une app d’apprentissage d’habitude?',t:1}
+];
+let A={};
+function openForm(){
+  A=JSON.parse(JSON.stringify(S.me||{}));
+  fbox.innerHTML=`<section class="qz" role="dialog" aria-label="Questionnaire"><div class="in"><div class="qhead"><span class="pill">${star}+30 pts</span><button class="x" id="fclose" aria-label="Fermer">×</button></div>
+    <h2>Apprends-moi qui tu es</h2><p class="lead">Rien n’est obligatoire. Tes réponses guident les prochaines leçons.</p>
+    ${Q.map(q=>`<div class="qq">${q.t?`<label for="t_${q.id}">${q.l}</label><textarea id="t_${q.id}" data-t="${q.id}">${esc(A[q.id]||'')}</textarea>`:`<div class="l">${q.l}</div><div class="chips">${q.o.map(o=>`<button class="chip ${[].concat(A[q.id]||[]).includes(o)?'on':''}" data-q="${q.id}" data-o="${esc(o)}">${o}</button>`).join('')}</div>`}</div>`).join('')}
+    <div class="qq"><button class="btn" id="fsave">Enregistrer</button></div><div id="fout"></div></div></section>`;
+  document.body.style.overflow='hidden';
+}
+fbox.addEventListener('input',e=>{const t=e.target.dataset.t; if(t) A[t]=e.target.value});
+fbox.addEventListener('click',e=>{
+  if(e.target.closest('#fclose')){fbox.innerHTML='';document.body.style.overflow='';return render()}
+  const c=e.target.closest('[data-o]');
+  if(c){const q=Q.find(x=>x.id===c.dataset.q), o=c.dataset.o;
+    if(q.one){A[q.id]=A[q.id]===o?'':o; c.parentNode.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.o===A[q.id]))}
+    else{const s=new Set(A[q.id]||[]); s.has(o)?s.delete(o):s.add(o); A[q.id]=[...s]; c.classList.toggle('on')}
+    return}
+  if(e.target.closest('#fsave')){
+    const first=!S.me; S.me=A; if(A.temps) S.goal=parseInt(A.temps); if(A.moment==='Avant de dormir'&&S.rem==='19:00') S.rem='21:30'; if(first) S.pts+=30; save();
+    document.getElementById('fout').innerHTML=`<p style="margin-top:10px"><b>C’est enregistré.</b> Tes leçons sont maintenant triées selon tes réponses.</p><button class="btn" id="fclose">Fermer</button>`;
+    document.getElementById('fout').scrollIntoView({behavior:'smooth'});
+    return}
+  if(e.target.closest('#fcopy')){const ta=document.getElementById('ftxt'), b=e.target.closest('#fcopy');
+    const ok=()=>{b.textContent='Copié!'}; const bad=()=>{ta.focus();ta.select();b.textContent='Sélectionné : fais Copier'};
+    try{navigator.clipboard.writeText(ta.value).then(ok,bad)}catch(err){bad()}}
+});
+render();
+function openOnb(){
+  const D={first:'',temps:'10 min',sujets:[]}; const subj=Q.find(q=>q.id==='sujets').o;
+  fbox.innerHTML=`<section class="qz" role="dialog" aria-label="Bienvenue"><div class="in">
+   <h2>Bienvenue dans Déclic<span class="dot">.</span></h2><p class="lead">Des leçons courtes, chaque jour, sur ce qui t’intéresse. 30 secondes pour te configurer.</p>
+   <div class="qq"><label for="ob_n">Ton prénom</label><input class="tin" id="ob_n" maxlength="30" autocomplete="given-name" placeholder="Prénom"></div>
+   <div class="qq"><div class="l">Combien de temps par jour?</div><div class="chips">${GOALS.map(n=>`<button class="chip ${D.temps===n+' min'?'on':''}" data-ot="${n}">${n} min</button>`).join('')}</div></div>
+   <div class="qq"><div class="l">Quels sujets t’allument? (plusieurs choix)</div><div class="chips">${subj.map(o=>`<button class="chip" data-os="${esc(o)}">${o}</button>`).join('')}</div></div>
+   <div class="qq"><button class="btn" id="ob_go">C’est parti</button></div></div></section>`;
+  document.body.style.overflow='hidden';
+  const f=fbox; const h=e=>{
+    const t=e.target.closest('[data-ot]'); if(t){D.temps=t.dataset.ot+' min'; f.querySelectorAll('[data-ot]').forEach(b=>b.classList.toggle('on',b===t)); return}
+    const o=e.target.closest('[data-os]'); if(o){const v=o.dataset.os,i=D.sujets.indexOf(v); i<0?D.sujets.push(v):D.sujets.splice(i,1); o.classList.toggle('on'); return}
+    if(e.target.closest('#ob_go')){ S.prof.first=(document.getElementById('ob_n').value||'').trim().slice(0,30); S.me={temps:D.temps,sujets:D.sujets}; S.goal=parseInt(D.temps); S.onboarded=1; S.pts+=30; save(); f.removeEventListener('click',h); f.innerHTML=''; document.body.style.overflow=''; render(); scrollTo(0,0) } };
+  f.addEventListener('click',h);
+}
+if(!S.onboarded){ if(S.me||S.pts>0||Object.keys(S.done).length){ S.onboarded=1; save() } else openOnb() }
+if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+fetch('photos.json').then(r=>r.ok?r.json():{}).then(j=>{PH=j||{};if(!cur)render()}).catch(()=>{});
+fetch('daily.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{
+  if(!j||!Array.isArray(j.lessons)) return; const t=today();
+  j.lessons.forEach(d=>{ if(!d||!d.id||L.some(x=>x.id===d.id)||!Array.isArray(d.cards)) return;
+    const age=Math.round((new Date(t)-new Date(d.date))/864e5);
+    d.nw = d.date===t ? 4 : (!S.done[d.id] && (d.prio||1)>=2 && age<=3) ? 3 : 0;
+    if(age>14 && !S.done[d.id]) return;
+    d.c=d.c||'#162127'; d.k=d.k||'#f3e9dd'; d.a=d.a||'#cf9d78'; L.push(d);
+    if(d.cat && !CATS.includes(d.cat)) CATS.splice(1,0,d.cat);
+  });
+  if(!cur) render();
+}).catch(()=>{});
+}
+</script>
+</body>
+</html>

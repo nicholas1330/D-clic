@@ -1,0 +1,277 @@
+{
+ "updated": "2026-12-09",
+ "lessons": [
+  {
+   "id": "d-20261209-munichre",
+   "date": "2026-12-09",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Munich Re coupe tout Internet",
+   "s": "Le géant de la réassurance victime d’une cyberattaque",
+   "maj": "À jour : 9 décembre 2026",
+   "pic": "cadenas",
+   "src": [
+    "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html"
+   ],
+   "cards": [
+    {
+     "h": "Un assureur d’assureurs touché",
+     "b": "Munich Re, l’un des plus grands réassureurs du monde, a annoncé que plusieurs entités du groupe ont subi des attaques. Par prudence, tous ses systèmes exposés à Internet ont été coupés à l’échelle mondiale."
+    },
+    {
+     "h": "ERGO et MEAG aussi",
+     "b": "La coupure a touché les filiales ERGO (assurance de personnes et de dommages) et MEAG (gestion d’actifs). Un redémarrage contrôlé a commencé le 7 décembre."
+    },
+    {
+     "h": "Pourquoi tout couper?",
+     "b": "Isoler les systèmes empêche l’attaquant de se déplacer d’un serveur à l’autre. Le prix : des services hors ligne pour les clients. C’est un arbitrage classique de gestion d’incident : mieux vaut une panne choisie qu’une intrusion qui s’étend."
+    },
+    {
+     "h": "Une ironie qui en dit long",
+     "b": "Munich Re est aussi un acteur majeur de l’assurance contre les cyberrisques. Si même un expert du risque numérique se fait frapper, personne n’est à l’abri. Les communiqués consultés ne précisent pas la nature de l’attaque."
+    },
+    {
+     "q": "Pourquoi un groupe coupe-t-il ses systèmes exposés à Internet après une attaque?",
+     "o": [
+      "Pour économiser de l’énergie",
+      "Pour empêcher l’attaquant de progresser dans le réseau",
+      "Pour effacer ses journaux"
+     ],
+     "a": 1,
+     "w": "L’isolement limite la propagation. C’est le réflexe de confinement, première étape d’une réponse à incident."
+    },
+    {
+     "q": "Que signifie « redémarrage contrôlé »?",
+     "o": [
+      "Tout rallumer d’un coup",
+      "Remettre les systèmes en ligne par étapes, après vérification",
+      "Remplacer tous les serveurs"
+     ],
+     "a": 1,
+     "w": "On rétablit les services graduellement, en vérifiant qu’ils sont propres, pour ne pas réintroduire l’attaque."
+    }
+   ]
+  },
+  {
+   "id": "d-20261209-afd",
+   "date": "2026-12-09",
+   "prio": 3,
+   "cat": "Politique",
+   "t": "Un premier ministre d’extrême droite en Allemagne",
+   "s": "L’AfD prend la Saxe-Anhalt",
+   "maj": "À jour : 9 décembre 2026",
+   "pic": "votes",
+   "src": [
+    "https://www.stuttgarter-zeitung.de/politik/wahl-sachsen-anhalt-ministerpraesident-liveticker-ulrich-siegmund-magdeburg-79828089.html",
+    "https://www.deutschland.de/en/news/afd-wins-state-election-in-saxony-anhalt"
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261209-afd.jpg",
+     "c": "Photo : Gerhard Kemme · CC BY 2.0"
+    }
+   ],
+   "cards": [
+    {
+     "h": "Ce qui s’est passé",
+     "b": "Le 8 décembre 2026, Ulrich Siegmund, de l’AfD, a été élu ministre-président de la Saxe-Anhalt, un Land de l’est de l’Allemagne. C’est la première fois qu’un parti d’extrême droite dirige un État fédéré depuis la Seconde Guerre mondiale."
+    },
+    {
+     "h": "Un vote en deux tours",
+     "b": "Aucun candidat n’a obtenu la majorité au premier tour. Au deuxième, Siegmund a recueilli 44 voix, deux de plus que les 42 requises. Ses rivaux : Tamara Zieschang (CDU) et Eva von Angern (Linke)."
+    },
+    {
+     "big": "6 sept.",
+     "b": "L’AfD avait remporté les élections du Land à cette date. Il a fallu trois mois pour que le parti arrive à former un gouvernement, et le cabinet a prêté serment le jour même de l’élection."
+    },
+    {
+     "h": "Pourquoi c’est important",
+     "b": "Les autres partis avaient longtemps refusé toute coopération avec l’AfD (le « cordon sanitaire »). Cette élection montre que ce mur tient moins bien. Le chancelier Merz a parlé d’un tournant profond."
+    },
+    {
+     "q": "Quel est le statut de la Saxe-Anhalt?",
+     "o": [
+      "Un pays indépendant",
+      "Un Land, c’est-à-dire un État fédéré allemand",
+      "Une ville-État"
+     ],
+     "a": 1,
+     "w": "L’Allemagne est une fédération de 16 Länder, chacun avec son propre gouvernement."
+    },
+    {
+     "q": "Qu’appelle-t-on le « cordon sanitaire » en politique?",
+     "o": [
+      "Une loi électorale",
+      "Le refus des autres partis de s’allier à un parti jugé extrême",
+      "Une zone de quarantaine"
+     ],
+     "a": 1,
+     "w": "C’est un engagement informel de ne pas gouverner ni voter avec un parti donné."
+    }
+   ]
+  },
+  {
+   "id": "d-20261209-seva",
+   "date": "2026-12-09",
+   "prio": 2,
+   "cat": "Fraude",
+   "t": "SEVA : la blanchisserie des rançongiciels",
+   "s": "Plus de 270 M€ gelés",
+   "maj": "À jour : 9 décembre 2026",
+   "pic": "hash",
+   "src": [
+    "https://helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down"
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261209-seva.jpg",
+     "c": "Photo : antanacoins · CC BY-SA 2.0"
+    }
+   ],
+   "cards": [
+    {
+     "h": "Blanchiment en libre-service",
+     "b": "SEVA offrait du « blanchiment en tant que service », surtout à des clients russophones recrutés sur des forums clandestins : échange de cryptomonnaies, virements, retraits d’argent comptant. Le service existait depuis au moins 2015."
+    },
+    {
+     "h": "Des clients bien connus",
+     "b": "La police fédérale allemande (BKA) compte parmi ses utilisateurs les groupes de rançongiciels Conti, Rhysida et Trickbot. Le groupe d’adresses Bitcoin liées à SEVA a brassé plus de 620 M$."
+    },
+    {
+     "big": "270 M€",
+     "b": "gelés lors de l’opération des 1er et 2 décembre. Les enquêteurs ont aussi saisi 30 téléphones, plus de 150 cartes bancaires et 12 millions de messages. Des arrestations ont eu lieu à Belgrade, en Allemagne et à Prague."
+    },
+    {
+     "h": "Ce que ça t’apprend",
+     "b": "Voler de l’argent est la moitié du travail. L’autre moitié, c’est le rendre utilisable. Cibler les blanchisseurs frappe toute la chaîne criminelle d’un coup, d’où l’intérêt des polices pour ces services."
+    },
+    {
+     "q": "À quoi sert un service de blanchiment de cryptomonnaies?",
+     "o": [
+      "À miner des bitcoins",
+      "À rendre l’origine des fonds difficile à retracer",
+      "À sécuriser un portefeuille"
+     ],
+     "a": 1,
+     "w": "Il brouille la trace entre le crime et l’argent propre, puis le convertit en espèces ou en monnaie ordinaire."
+    },
+    {
+     "q": "Quels groupes figurent parmi les utilisateurs de SEVA, selon le BKA?",
+     "o": [
+      "Conti, Rhysida, Trickbot",
+      "Visa, Mastercard",
+      "Aucun, le service était légal"
+     ],
+     "a": 0,
+     "w": "Ce sont des groupes de rançongiciels et de maliciels bancaires."
+    }
+   ]
+  },
+  {
+   "id": "d-20261209-variole",
+   "date": "2026-12-09",
+   "prio": 2,
+   "cat": "Histoire",
+   "t": "9 décembre 1979 : la variole est éradiquée",
+   "s": "Une maladie vieille de milliers d’années, vaincue",
+   "maj": "Ce jour-là, 9 décembre",
+   "pic": "courbe",
+   "src": [
+    "https://www.who.int/health-topics/smallpox"
+   ],
+   "cards": [
+    {
+     "h": "Le jour où une maladie a disparu",
+     "b": "Le 9 décembre 1979, la Commission mondiale de l’OMS a certifié l’éradication de la variole. L’Assemblée mondiale de la santé l’a proclamée officiellement en mai 1980. C’est la seule maladie humaine éradiquée à ce jour."
+    },
+    {
+     "h": "Une tueuse géante",
+     "b": "On estime que la variole a fait environ 300 millions de morts au XXe siècle seulement. Le premier vaccin de l’histoire, mis au point par Edward Jenner en 1796, venait de cette maladie."
+    },
+    {
+     "h": "La stratégie gagnante",
+     "b": "Le programme intensif lancé en 1967 n’a pas vacciné tout le monde. Il a repéré chaque cas et vacciné son entourage proche : la « vaccination en anneau ». Cela coupait la chaîne de transmission."
+    },
+    {
+     "big": "1977",
+     "b": "Dernier cas naturel connu : Ali Maow Maalin, en Somalie. En 1978, un accident de laboratoire à Birmingham a causé le dernier décès connu, ce qui a mené à resserrer la garde des échantillons du virus restants."
+    },
+    {
+     "q": "Comment appelle-t-on la stratégie qui consiste à vacciner l’entourage d’un cas?",
+     "o": [
+      "La vaccination en anneau",
+      "L’immunité de troupeau",
+      "La quarantaine"
+     ],
+     "a": 0,
+     "w": "On encercle le cas avec des personnes vaccinées pour empêcher le virus de se propager."
+    },
+    {
+     "q": "Quelle est la seule maladie humaine éradiquée à ce jour?",
+     "o": [
+      "La polio",
+      "La variole",
+      "La rougeole"
+     ],
+     "a": 1,
+     "w": "La polio n’est pas éradiquée, elle persiste dans quelques pays."
+    }
+   ]
+  },
+  {
+   "id": "d-20261209-nfc",
+   "date": "2026-12-09",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne le paiement sans contact",
+   "s": "Ce qui se passe en une fraction de seconde",
+   "maj": "Explication de fond",
+   "pic": "cle",
+   "src": [],
+   "ph": [
+    {
+     "f": "img/d-20261209-nfc.jpg",
+     "c": "Photo : Ungry Young Man · CC BY 2.0"
+    }
+   ],
+   "cards": [
+    {
+     "h": "Une puce, pas de pile",
+     "b": "Ta carte contient une puce et une petite antenne. Le terminal émet un champ électromagnétique. Au contact, ce champ alimente la puce, qui répond. Il faut être à environ 4 cm, d’où le nom « communication en champ proche » (NFC)."
+    },
+    {
+     "h": "Un code différent chaque fois",
+     "b": "La puce ne se contente pas d’envoyer ton numéro. Elle produit un cryptogramme unique pour cette transaction, calculé avec une clé secrète qui ne quitte jamais la puce. Copier la transmission ne sert donc à rien."
+    },
+    {
+     "h": "Ton téléphone, un cran plus loin",
+     "b": "Avec Apple Pay ou Google Pay, le commerçant ne reçoit pas le vrai numéro de ta carte, mais un jeton (token) lié à ton appareil. Si le jeton fuit, il est inutile ailleurs."
+    },
+    {
+     "h": "Les vraies failles",
+     "b": "Le vol par « lecture à distance » est rare, car la portée est minuscule. Le vrai risque reste la carte perdue ou volée, d’où les plafonds de paiement sans NIP et la possibilité de bloquer la carte tout de suite."
+    },
+    {
+     "q": "Qu’est-ce qui rend inutile une transmission interceptée?",
+     "o": [
+      "Elle est chiffrée avec ton NIP",
+      "Le cryptogramme est valide pour une seule transaction",
+      "Elle passe par Internet"
+     ],
+     "a": 1,
+     "w": "Chaque paiement génère un code unique, qui ne peut pas être rejoué."
+    },
+    {
+     "q": "Que reçoit le commerçant quand tu paies avec ton téléphone?",
+     "o": [
+      "Ton vrai numéro de carte",
+      "Un jeton lié à ton appareil",
+      "Ton mot de passe"
+     ],
+     "a": 1,
+     "w": "La tokenisation remplace le numéro réel par un substitut."
+    }
+   ]
+  }
+ ]
+}
