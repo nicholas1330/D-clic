@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -826,6 +826,572 @@
     {
      "f": "img/d-20261210-cine24.jpg",
      "c": "Photo : Archives New Zealand · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-majeco2",
+   "date": "2026-12-11",
+   "prio": 3,
+   "cat": "Politique",
+   "t": "Mise à jour économique : ce que Québec a annoncé",
+   "s": "Déficit zéro repoussé à 2029-2030",
+   "maj": "À jour : 11 décembre 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.quebec.ca/nouvelles/actualites/details/le-point-sur-la-situation-economique-et-financiere-du-quebec-1-73465",
+    "https://www.finance-investissement.com/actualites/mise-a-jour-economique-du-quebec-2026-survol-pour-les-conseillers/"
+   ],
+   "cards": [
+    {
+     "h": "Le retour à l’équilibre glisse d’un an",
+     "b": "Présentée le 10 décembre par le ministre des Finances Nicolas Marceau, la mise à jour prévoit le déficit zéro en 2029-2030, un an après la promesse du Parti québécois. Sans l’harmonisation avec la Mégadéduction fédérale, l’équilibre aurait été atteint en 2028-2029."
+    },
+    {
+     "big": "+0,6 %",
+     "b": "C’est la croissance prévue du PIB réel en 2026, suivie de +1,2 % en 2027. Les deux chiffres sont revus à la baisse par rapport au dernier budget. Les sources consultées ne donnent pas le montant du déficit prévu."
+    },
+    {
+     "h": "Ce qui touche ton portefeuille",
+     "b": "La taxe sur l’essence et le diesel baisse de 7 ¢ le litre du 21 décembre 2026 au 31 décembre 2027. Le régime fiscal et les prestations sociales sont indexés à 3,15 %. L’indexation des tarifs de garde est plafonnée à 3 % en 2027."
+    },
+    {
+     "h": "Entreprises et autos électriques",
+     "b": "Le taux général d’impôt des sociétés baissera de 11,5 % à 9,5 %, selon un plan à venir au budget 2027-2028. Roulez vert : dès le 1er janvier 2027, le plafond de revenu d’admissibilité passe de 65 000 $ à 50 000 $."
+    },
+    {
+     "h": "Ce qui est reporté",
+     "b": "L’abolition de la TVQ sur les biens et véhicules usagés est renvoyée au prochain budget, avec un plan attendu dès janvier 2027. Le gouvernement prévoit aussi près de 4,5 G$ d’initiatives et plus de 7 G$ d’économies sur cinq ans."
+    },
+    {
+     "q": "En quelle année le déficit zéro est-il prévu?",
+     "o": [
+      "2028-2029",
+      "2029-2030",
+      "2031-2032"
+     ],
+     "a": 1,
+     "w": "Un an après la promesse du PQ, en raison de l’harmonisation avec la Mégadéduction fédérale."
+    },
+    {
+     "q": "De combien baisse la taxe sur l’essence à partir du 21 décembre 2026?",
+     "o": [
+      "3 cents le litre",
+      "7 cents le litre",
+      "15 cents le litre"
+     ],
+     "a": 1,
+     "w": "La baisse est de 7 ¢ le litre, jusqu’au 31 décembre 2027."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261211-majeco2.jpg",
+     "c": "Photo : elPadawan · CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-madpot",
+   "date": "2026-12-11",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Les systèmes d’IA, cible n° 1 des pirates",
+   "s": "Les données du réseau de leurres d’AWS",
+   "maj": "À jour : 11 décembre 2026",
+   "pic": "cle",
+   "src": [
+    "https://aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+    "https://www.bankinfosecurity.com/breach-roundup-madpot-finds-attacks-on-ai-systems-grew-800-a-33599"
+   ],
+   "cards": [
+    {
+     "h": "Un piège pour attirer les attaques",
+     "b": "MadPot est le réseau de leurres (honeypots) d’Amazon Web Services : de faux serveurs qui enregistrent ce que font les attaquants. Le 3 décembre 2026, AWS a publié son analyse sur 12 mois, centrée sur les systèmes d’IA."
+    },
+    {
+     "big": "×9",
+     "b": "Les tentatives d’exploitation de failles connues visant des systèmes d’IA sont passées d’environ 680 000 au premier trimestre 2026 à 6,2 millions au troisième, soit environ +800 %. Pour les autres technologies suivies : environ +80 %."
+    },
+    {
+     "h": "De plus en plus vite",
+     "b": "Le délai médian avant qu’une exploitation visant l’IA atteigne un nouveau capteur est passé de 19,5 heures en 2024 à 107 minutes en 2026. Record : 87 secondes. Plus de 70 % des exploits observés n’apparaissaient pas auparavant dans les données d’AWS."
+    },
+    {
+     "h": "Une attaque d’un nouveau genre",
+     "b": "AWS rapporte du vol d’identifiants cloud, du détournement de puissance de calcul et des essais d’empoisonnement de serveurs MCP (outils d’agents IA piégés avec des instructions cachées). Une intrusion autonome attribuée, avec confiance modérée, à un agent IA : 94 actions en 12,7 minutes."
+    },
+    {
+     "h": "Ce qu’AWS recommande",
+     "b": "Sécuriser un service d’IA avant sa mise en production, authentifier chaque accès, traiter les outils d’agents comme du code non fiable et ne pas exposer à Internet les serveurs de modèles auto-hébergés. Les chiffres viennent d’AWS et n’ont pas été vérifiés par un tiers."
+    },
+    {
+     "q": "Qu’est-ce que MadPot?",
+     "o": [
+      "Un antivirus",
+      "Un réseau de faux serveurs qui piègent les attaquants",
+      "Un logiciel de sauvegarde"
+     ],
+     "a": 1,
+     "w": "Un honeypot enregistre les attaques pour les étudier."
+    },
+    {
+     "q": "Quel était le délai médian d’exploitation visant l’IA en 2026?",
+     "o": [
+      "19,5 heures",
+      "107 minutes",
+      "87 secondes"
+     ],
+     "a": 1,
+     "w": "19,5 heures était le chiffre de 2024. 87 secondes est le record."
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-elnino",
+   "date": "2026-12-11",
+   "prio": 2,
+   "cat": "Actualité",
+   "t": "2027, la prochaine année record?",
+   "s": "Un El Niño de tous les records",
+   "maj": "À jour : 11 décembre 2026",
+   "pic": "soleil",
+   "src": [
+    "https://www.iflscience.com/2026-virtually-certain-to-be-warmest-or-second-warmest-year-on-record-with-2027-expected-to-be-even-hotter-85153",
+    "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/new-report-suggests-more-global-temperature-records-ahead"
+   ],
+   "cards": [
+    {
+     "h": "2026 est déjà dans le haut du classement",
+     "b": "Selon la compilation d’IFLScience, 2026 est « quasi certaine » d’être la plus chaude ou la deuxième plus chaude jamais mesurée. Berkeley Earth donne environ 95 % de chances qu’elle batte 2024, Copernicus environ 20 %. L’année 2024 a atteint 1,55 °C au-dessus du niveau préindustriel."
+    },
+    {
+     "h": "Un El Niño exceptionnel",
+     "b": "En septembre 2026, l’indice Niño 3.4, qui mesure la chaleur de l’océan Pacifique équatorial, a dépassé le record de 2,72 °C de novembre 2015. Le pic est attendu en novembre ou décembre."
+    },
+    {
+     "big": "96 %",
+     "b": "C’est la probabilité, selon Carbon Brief, que 2027 soit plus chaude que toute année précédente, 2026 incluse. Sa projection : 1,74 °C au-dessus du préindustriel (intervalle à 90 % : 1,54 à 1,95 °C)."
+    },
+    {
+     "h": "Pourquoi 2027 et pas 2026",
+     "b": "Les températures mondiales suivent El Niño avec environ trois mois de retard. L’effet se fait donc sentir surtout l’an prochain. Les émissions de gaz à effet de serre restent la cause principale du réchauffement à long terme. En mai, le Met Office estimait à 86 % la probabilité qu’une année de 2026 à 2030 dépasse 2024."
+    },
+    {
+     "q": "Combien de temps après le pic d’El Niño les températures mondiales réagissent-elles?",
+     "o": [
+      "Environ trois mois",
+      "Le jour même",
+      "Environ cinq ans"
+     ],
+     "a": 0,
+     "w": "Les températures suivent avec un retard d’environ trois mois, d’où l’effet sur 2027."
+    },
+    {
+     "q": "Quelle est la cause principale du réchauffement à long terme, selon l’article?",
+     "o": [
+      "El Niño",
+      "Les gaz à effet de serre",
+      "Le Soleil"
+     ],
+     "a": 1,
+     "w": "El Niño amplifie une année, mais les émissions de gaz à effet de serre expliquent la tendance."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261211-elnino.jpg",
+     "c": "Photo : Wonderlane · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-unicef",
+   "date": "2026-12-11",
+   "prio": 2,
+   "cat": "Histoire",
+   "t": "11 décembre 1946 : naissance de l’UNICEF",
+   "s": "Un fonds d’urgence pour les enfants de l’après-guerre",
+   "maj": "Ce jour-là, 11 décembre",
+   "pic": "hemi",
+   "src": [
+    "https://www.history.com/this-day-in-history/december-11/unicef-founded",
+    "https://www.unicef.org/documents/un-resolution-establishing-unicef"
+   ],
+   "cards": [
+    {
+     "h": "Une décision de l’Assemblée générale",
+     "b": "Le 11 décembre 1946, l’Assemblée générale des Nations unies vote la création d’un fonds pour venir en aide aux enfants des pays dévastés par la Seconde Guerre mondiale."
+    },
+    {
+     "h": "Un nom qui disait tout",
+     "b": "À l’origine, il s’appelle United Nations International Children’s Emergency Fund : un fonds d’urgence. Le mot « urgence » était dans le titre, parce que la mission devait répondre à une crise précise."
+    },
+    {
+     "h": "Le sigle est resté",
+     "b": "Le nom a ensuite été raccourci en United Nations Children’s Fund, mais le sigle UNICEF, tiré du nom d’origine, est resté."
+    },
+    {
+     "h": "Pourquoi ça compte",
+     "b": "L’UNICEF montre qu’une organisation créée pour une crise peut durer bien après elle. Le sigle garde la trace de cette origine, comme un fossile dans le langage."
+    },
+    {
+     "q": "Qui a créé l’UNICEF?",
+     "o": [
+      "L’Assemblée générale des Nations unies",
+      "La Croix-Rouge",
+      "L’UNESCO"
+     ],
+     "a": 0,
+     "w": "Le vote de l’Assemblée générale date du 11 décembre 1946."
+    },
+    {
+     "q": "Que signifiait le « E » du nom d’origine?",
+     "o": [
+      "Education",
+      "Emergency",
+      "Europe"
+     ],
+     "a": 1,
+     "w": "« Emergency » : le fonds était d’abord un fonds d’urgence."
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-thermopompe",
+   "date": "2026-12-11",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne une thermopompe",
+   "s": "Chauffer en déplaçant la chaleur, pas en la fabriquant",
+   "maj": "Explication de fond",
+   "pic": "jauge",
+   "src": [
+    "https://www.canada.ca/fr/environnement-changement-climatique/services/efficacite-energetique/thermopompes/principes-base-thermopompe.html"
+   ],
+   "cards": [
+    {
+     "h": "Déplacer plutôt que produire",
+     "b": "Même par temps froid, l’air extérieur contient de la chaleur. La thermopompe l’extrait, utilise de l’électricité pour élever sa température, puis la transfère à l’intérieur. Elle transfère la chaleur plutôt que d’en produire."
+    },
+    {
+     "h": "Pourquoi c’est efficace",
+     "b": "Selon Ressources naturelles Canada, une thermopompe à air est jusqu’à 2,5 fois plus efficace qu’un générateur au mazout ou au gaz, et deux fois plus qu’une résistance électrique. Ce sont des moyennes hivernales : la performance réelle varie."
+    },
+    {
+     "big": "−30 °C",
+     "b": "Les thermopompes à air pour climats froids peuvent fonctionner jusqu’à cette température. Elles sont jusqu’à 3 fois plus efficaces qu’un système au mazout ou au gaz, et 2,5 fois plus qu’une résistance électrique."
+    },
+    {
+     "h": "Et la géothermie?",
+     "b": "Les thermopompes géothermiques tirent leur chaleur de la terre ou de l’eau souterraine, dont la température varie moins que l’air. Elles peuvent fournir plus de chaleur en hiver qu’une thermopompe à air, jusqu’à 3,5 fois plus efficaces que le mazout, le gaz ou la résistance électrique."
+    },
+    {
+     "q": "Que fait une thermopompe?",
+     "o": [
+      "Elle brûle de l’électricité pour produire de la chaleur",
+      "Elle transfère la chaleur de l’extérieur vers l’intérieur",
+      "Elle fabrique de la chaleur avec un fluide inflammable"
+     ],
+     "a": 1,
+     "w": "Elle déplace la chaleur, en utilisant de l’électricité pour en élever la température."
+    },
+    {
+     "q": "Jusqu’à quelle température une thermopompe pour climats froids peut-elle fonctionner?",
+     "o": [
+      "0 °C",
+      "−15 °C",
+      "−30 °C"
+     ],
+     "a": 2,
+     "w": "Ressources naturelles Canada indique jusqu’à −30 °C."
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-pneus",
+   "date": "2026-12-11",
+   "prio": 1,
+   "cat": "Auto",
+   "t": "Pneus d’hiver : ce que dit vraiment la loi",
+   "s": "Du 1er décembre au 15 mars",
+   "maj": "Explication de fond",
+   "pic": "verglas",
+   "src": [
+    "https://www.quebec.ca/transports/circulation-securite-routiere/periode-hivernale/pneus-hiver",
+    "https://www.caaquebec.com/fr/conseils/entretenir-un-vehicule/pneus-d-hiver-obligatoires-des-precisions-importantes"
+   ],
+   "cards": [
+    {
+     "h": "Les dates",
+     "b": "Du 1er décembre au 15 mars, les véhicules de promenade et les taxis immatriculés au Québec doivent avoir des pneus conçus pour l’hiver. Après le 15 mars, il est recommandé d’attendre quelques semaines avant de reposer des pneus quatre-saisons ou d’été."
+    },
+    {
+     "big": "200 à 300 $",
+     "b": "C’est l’amende pour un pneu non conforme. Aucun point d’inaptitude n’est associé à cette infraction."
+    },
+    {
+     "h": "Pourquoi ce n’est pas un caprice",
+     "b": "Selon CAA-Québec, sous 7 °C, les pneus quatre-saisons perdent de leur élasticité, ce qui réduit la traction, la tenue de route et le freinage. Les systèmes comme l’ABS et l’ESP ont aussi besoin d’une bonne adhérence."
+    },
+    {
+     "h": "Exceptions et clous",
+     "b": "Les pneus à crampons sont permis du 15 octobre au 1er mai. Parmi les exceptions : véhicules immatriculés hors Québec, plaque X, habitations motorisées. Un certificat d’exemption de 7 jours existe, par exemple à l’achat d’un véhicule chez un concessionnaire."
+    },
+    {
+     "q": "À partir de quelle température les pneus quatre-saisons perdent-ils de leur élasticité?",
+     "o": [
+      "Sous 7 °C",
+      "Sous −10 °C",
+      "Sous 15 °C"
+     ],
+     "a": 0,
+     "w": "Selon CAA-Québec, sous 7 °C."
+    },
+    {
+     "q": "Quand les pneus à crampons sont-ils permis?",
+     "o": [
+      "Toute l’année",
+      "Du 15 octobre au 1er mai",
+      "Du 1er décembre au 15 mars seulement"
+     ],
+     "a": 1,
+     "w": "Les crampons sont permis du 15 octobre au 1er mai."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261211-pneus.jpg",
+     "c": "Photo : Uncle Ariel · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-r72",
+   "date": "2026-12-11",
+   "prio": 1,
+   "cat": "Argent",
+   "t": "La règle de 72",
+   "s": "En combien d’années ton argent double",
+   "maj": "Explication de fond",
+   "pic": "pareto",
+   "src": [
+    "https://nbc.ca/personal/advice/savings-investment/the-rule-of-72-and-the-magic-of-compound-interest.html"
+   ],
+   "cards": [
+    {
+     "h": "Un calcul de tête",
+     "b": "Pour estimer le nombre d’années qu’il faut pour doubler un placement, divise 72 par le taux de rendement annuel, en pourcentage. C’est une approximation, pas un calcul exact."
+    },
+    {
+     "big": "7 %",
+     "b": "À 7 %, il faut environ 10 ans pour doubler (72 ÷ 7). À 2 %, environ 36 ans. À 1 %, environ 72 ans. Pour doubler en 12 ans, il faut un taux d’environ 6 %."
+    },
+    {
+     "h": "Elle marche dans les deux sens",
+     "b": "Pour trouver le taux nécessaire, divise 72 par le nombre d’années souhaité. Pour doubler en 12 ans : 72 ÷ 12 = 6 % environ."
+    },
+    {
+     "h": "Ses limites",
+     "b": "La précision baisse quand le taux est très élevé ou la période très courte. À 72 % de rendement, un an ne suffit pas pour doubler : il faudrait environ 100 %. Pour des taux réalistes, elle sert surtout à comparer vite deux taux : un point d’écart pèse lourd à long terme."
+    },
+    {
+     "q": "Combien d’années faut-il pour doubler un placement à 6 %?",
+     "o": [
+      "6 ans",
+      "12 ans",
+      "36 ans"
+     ],
+     "a": 1,
+     "w": "72 ÷ 6 = 12 ans, environ."
+    },
+    {
+     "q": "La règle de 72 est…",
+     "o": [
+      "Un calcul exact",
+      "Une approximation",
+      "Une loi fiscale"
+     ],
+     "a": 1,
+     "w": "Elle donne une estimation rapide, moins précise aux taux extrêmes."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261211-r72.jpg",
+     "c": "Photo : aag_photos · CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-hydro",
+   "date": "2026-12-11",
+   "prio": 1,
+   "cat": "Québec",
+   "t": "Pourquoi ton électricité est quasi 100 % renouvelable",
+   "s": "L’eau fait presque tout le travail",
+   "maj": "Données de 2023",
+   "pic": "jauge",
+   "src": [
+    "https://cer-rec.gc.ca/fr/donnees-analyse/marches-energetiques/energie-renouvelable-canada/provinces/electricite-renouvelable-canada-quebec.html",
+    "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/energie/sources-energie/hydroelectricite"
+   ],
+   "cards": [
+    {
+     "big": "94 %",
+     "b": "C’est la part de l’hydroélectricité dans la production d’électricité du Québec en 2023, selon la Régie de l’énergie du Canada. La production totale était de 195,5 TWh."
+    },
+    {
+     "h": "Renouvelable à 99,6 %",
+     "b": "En ajoutant les autres sources renouvelables, 194,8 TWh sur 195,5 étaient d’origine renouvelable en 2023, soit 99,6 %. Ce chiffre était de 97,6 % en 2010."
+    },
+    {
+     "h": "Une centaine de centrales",
+     "b": "Selon le gouvernement du Québec, l’hydroélectricité fournit la quasi-totalité de l’électricité de la province, avec plus d’une centaine de centrales publiques et privées."
+    },
+    {
+     "h": "Un exportateur",
+     "b": "Le Québec est le plus grand exportateur d’électricité du Canada. Il alimente l’Ontario, les provinces maritimes, l’État de New York et la Nouvelle-Angleterre. Sa capacité installée était de 46 343 MW en 2023."
+    },
+    {
+     "q": "Quelle part de l’électricité québécoise provenait de l’hydroélectricité en 2023?",
+     "o": [
+      "94 %",
+      "60 %",
+      "30 %"
+     ],
+     "a": 0,
+     "w": "94,0 % de la production totale, selon la Régie de l’énergie du Canada."
+    },
+    {
+     "q": "Le Québec est…",
+     "o": [
+      "Importateur net d’électricité",
+      "Le plus grand exportateur d’électricité du Canada",
+      "Dépendant du charbon"
+     ],
+     "a": 1,
+     "w": "Il exporte vers l’Ontario, les Maritimes et le nord-est des États-Unis."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261211-hydro.jpg",
+     "c": "Photo : archer10 (Dennis) · CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-aurores",
+   "date": "2026-12-11",
+   "prio": 1,
+   "cat": "Science",
+   "t": "Comment se forment les aurores boréales",
+   "s": "Du vent solaire au spectacle de lumière",
+   "maj": "Explication de fond",
+   "pic": "hemi",
+   "src": [
+    "https://asc-csa.gc.ca/eng/astronomy/auroramax/sun-aurora.asp"
+   ],
+   "cards": [
+    {
+     "h": "Le vent solaire",
+     "b": "Le Soleil envoie dans l’espace des particules chargées, des électrons et des protons : le vent solaire."
+    },
+    {
+     "h": "Le bouclier magnétique",
+     "b": "Le champ magnétique de la Terre dévie le vent solaire autour de la planète. Ses lignes de champ sont étirées, puis claquent comme un élastique et projettent des particules chargées vers la Terre, le long de ces lignes."
+    },
+    {
+     "h": "Des éclairs minuscules",
+     "b": "En heurtant les gaz de la haute atmosphère, les particules produisent de minuscules éclairs de lumière, comme dans une lampe au néon. Des milliards d’éclairs à la suite donnent l’impression d’un mouvement qui danse."
+    },
+    {
+     "h": "Quand regarder",
+     "b": "Les aurores forment deux ovales autour des pôles. Elles sont plus fréquentes autour des équinoxes et plus faciles à voir en hiver. Plus l’activité solaire est forte, plus elles sont intenses et plus l’ovale descend vers le sud."
+    },
+    {
+     "q": "Qu’est-ce qui dévie le vent solaire autour de la Terre?",
+     "o": [
+      "L’atmosphère",
+      "Le champ magnétique",
+      "La Lune"
+     ],
+     "a": 1,
+     "w": "Le champ magnétique agit comme un bouclier invisible."
+    },
+    {
+     "q": "Quand les aurores sont-elles plus faciles à voir?",
+     "o": [
+      "En été",
+      "En hiver",
+      "À midi"
+     ],
+     "a": 1,
+     "w": "Elles sont plus communes autour des équinoxes et plus faciles à observer en hiver, car les nuits sont longues."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261211-aurores.jpg",
+     "c": "Photo : Billy Idle · CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261211-onu",
+   "date": "2026-12-11",
+   "prio": 1,
+   "cat": "Monde",
+   "t": "Qui siège au Conseil de sécurité de l’ONU?",
+   "s": "5 permanents, 10 élus",
+   "maj": "À jour : décembre 2026",
+   "pic": "votes",
+   "src": [
+    "https://main.un.org/securitycouncil/en/content/current-members"
+   ],
+   "cards": [
+    {
+     "h": "15 membres",
+     "b": "Le Conseil de sécurité compte 15 membres : 5 permanents et 10 non permanents."
+    },
+    {
+     "h": "Les cinq permanents",
+     "b": "La Chine, la France, la Fédération de Russie, le Royaume-Uni et les États-Unis. Ils sont membres en permanence, sans élection."
+    },
+    {
+     "h": "Les dix élus",
+     "b": "Les membres non permanents sont élus par l’Assemblée générale pour un mandat de deux ans. Mandats qui se terminent en 2026 : Danemark, Grèce, Pakistan, Panama et Somalie. En 2027 : Bahreïn, Colombie, République démocratique du Congo, Lettonie et Libéria."
+    },
+    {
+     "h": "Ce qu’il faut retenir",
+     "b": "Chaque année, cinq sièges non permanents sont renouvelés. La composition change donc sans cesse, mais le noyau des cinq permanents reste fixe."
+    },
+    {
+     "q": "Combien de membres non permanents siègent au Conseil de sécurité?",
+     "o": [
+      "5",
+      "10",
+      "15"
+     ],
+     "a": 1,
+     "w": "Dix, élus pour deux ans par l’Assemblée générale."
+    },
+    {
+     "q": "Lequel de ces pays est un membre permanent?",
+     "o": [
+      "L’Allemagne",
+      "La France",
+      "L’Inde"
+     ],
+     "a": 1,
+     "w": "La France fait partie des cinq membres permanents."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261211-onu.jpg",
+     "c": "Photo : JasonParis · CC BY 2.0"
     }
    ]
   }
