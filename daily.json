@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -1392,6 +1392,565 @@
     {
      "f": "img/d-20261211-onu.jpg",
      "c": "Photo : JasonParis · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-eisenkot",
+   "date": "2026-12-12",
+   "prio": 3,
+   "cat": "Actualité",
+   "t": "Israël : Gadi Eisenkot devient premier ministre",
+   "s": "58 voix contre 50 à la Knesset",
+   "maj": "À jour : 12 déc. 2026",
+   "pic": "votes",
+   "src": [
+    "https://ynetnews.com/article/sy9fswug7e",
+    "https://www.ctvnews.ca/world/article/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
+   ],
+   "cards": [
+    {
+     "big": "58–50",
+     "b": "Jeudi soir (10 déc.), la Knesset a voté la confiance au gouvernement de Gadi Eisenkot, son parti s’appelle Yashar. Il devient le 15e premier ministre d’Israël."
+    },
+    {
+     "h": "La fin d’une ère",
+     "b": "Le vote met fin au dernier mandat de Benjamin Netanyahu, commencé à la fin de 2022. C’est le 38e gouvernement du pays."
+    },
+    {
+     "h": "Ses engagements",
+     "b": "Eisenkot promet une loi sur le service militaire, une commission d’enquête d’État sur l’attaque du 7 octobre et un gouvernement d’unité nationale."
+    },
+    {
+     "h": "La critique",
+     "b": "Netanyahu affirme que le nouveau gouvernement dépend des votes de partis arabes. C’est son affirmation, pas un fait établi par les sources consultées."
+    },
+    {
+     "h": "À surveiller",
+     "b": "La composition précise de la coalition et la suite de la politique envers Gaza et l’Iran. Les sources lues ne détaillent pas encore ces points."
+    },
+    {
+     "q": "Quel a été le résultat du vote de confiance à la Knesset?",
+     "o": [
+      "58 contre 50",
+      "61 contre 59",
+      "70 contre 30"
+     ],
+     "a": 0,
+     "w": "58 voix pour, 50 contre, jeudi 10 décembre."
+    },
+    {
+     "q": "Quel engagement Eisenkot a-t-il pris?",
+     "o": [
+      "Dissoudre l’armée",
+      "Une commission d’enquête d’État sur le 7 octobre",
+      "Quitter l’ONU"
+     ],
+     "a": 1,
+     "w": "Il promet une commission d’enquête d’État sur l’attaque du 7 octobre."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261212-eisenkot.jpg",
+     "c": "Photo : ChrisYunker · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-nvidia",
+   "date": "2026-12-12",
+   "prio": 3,
+   "cat": "Techno",
+   "t": "Nvidia change sa façon de vendre ses puces à l’étranger",
+   "s": "Fin des ventes aux fournisseurs infonuagiques régionaux",
+   "maj": "À jour : 12 déc. 2026",
+   "pic": "hash",
+   "src": [
+    "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 10 décembre, le PDG Jensen Huang a dit à un comité du Congrès (à huis clos) que Nvidia cessera de vendre des puces aux fournisseurs infonuagiques régionaux hors des États-Unis."
+    },
+    {
+     "h": "Le nouveau modèle",
+     "b": "Nvidia fournira plutôt des systèmes complets, et elle en restera propriétaire pendant toute leur vie utile. L’objectif affiché : empêcher le détournement des puces."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Mardi, la justice américaine a accusé un homme d’affaires chinois, Shuwei Shao, d’avoir fait passer des serveurs Nvidia en Chine via Megaspeed, à Singapour. Megaspeed elle-même n’est pas accusée."
+    },
+    {
+     "h": "Pourquoi c’est important",
+     "b": "Les États-Unis limitent l’export de puces d’IA avancées vers la Chine. Contrôler le matériel jusqu’au bout, c’est fermer la porte à la contrebande, mais ça change aussi le modèle d’affaires de Nvidia."
+    },
+    {
+     "q": "Que fera Nvidia au lieu de vendre des puces à ces fournisseurs?",
+     "o": [
+      "Les louer à la minute seulement",
+      "Fournir des systèmes complets dont elle reste propriétaire",
+      "Arrêter de vendre à l’étranger"
+     ],
+     "a": 1,
+     "w": "Des systèmes intégrés qu’elle garde en propriété pendant leur vie utile."
+    },
+    {
+     "q": "Pourquoi ce changement?",
+     "o": [
+      "Pour baisser les prix",
+      "Pour empêcher le détournement des puces",
+      "Pour réduire la consommation d’énergie"
+     ],
+     "a": 1,
+     "w": "L’objectif affiché est d’arrêter le détournement vers des pays visés par les restrictions."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261212-nvidia.jpg",
+     "c": "Photo : FritzchensFritz · CC0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-hokkaido",
+   "date": "2026-12-12",
+   "prio": 2,
+   "cat": "Monde",
+   "t": "Le Japon déploie un missile hypersonique près des îles Kouriles",
+   "s": "Russie et Chine protestent",
+   "maj": "À jour : 12 déc. 2026",
+   "pic": "hemi",
+   "src": [
+    "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands",
+    "https://www.nationthailand.com/news/40074461"
+   ],
+   "cards": [
+    {
+     "h": "Le déploiement",
+     "b": "Le Japon a déployé son missile Type 25 (projectile planeur à hypervitesse) au camp Kamifurano, au centre de Hokkaido. Une nouvelle unité de 90 personnes le soutient."
+    },
+    {
+     "h": "Pourquoi ça irrite Moscou",
+     "b": "Le site est à environ 200 km de Kounachir, une île contrôlée par la Russie et revendiquée par le Japon. Moscou parle d’une menace directe et promet des « contre-mesures »."
+    },
+    {
+     "h": "Le point de vue japonais",
+     "b": "Tokyo parle d’une capacité de contre-frappe, un minimum de légitime défense, dans une politique « exclusivement défensive »."
+    },
+    {
+     "h": "La suite",
+     "b": "C’est le deuxième déploiement, après le camp Fuji en mars 2026. Un troisième est prévu à Ebino d’ici mars 2027. La Chine critique aussi."
+    },
+    {
+     "q": "Où le missile a-t-il été déployé?",
+     "o": [
+      "Okinawa",
+      "Hokkaido",
+      "Kyushu"
+     ],
+     "a": 1,
+     "w": "Au camp Kamifurano, dans le centre de Hokkaido."
+    },
+    {
+     "q": "Pourquoi la Russie proteste-t-elle?",
+     "o": [
+      "Le site est tout près d’une île qu’elle contrôle",
+      "Le Japon a testé une bombe nucléaire",
+      "Le missile a survolé son territoire"
+     ],
+     "a": 0,
+     "w": "Le site est à environ 200 km de Kounachir, île contrôlée par la Russie."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261212-hokkaido.jpg",
+     "c": "Photo : Chalky Lives · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-marconi",
+   "date": "2026-12-12",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "12 décembre 1901 : Marconi capte un « S » à travers l’Atlantique",
+   "s": "Trois points en morse, 3 500 km",
+   "maj": "Anniversaire, 12 décembre",
+   "pic": "soleil",
+   "src": [
+    "https://thecanadianencyclopedia.ca/en/article/guglielmo-marconi",
+    "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission"
+   ],
+   "cards": [
+    {
+     "big": "S",
+     "b": "Le 12 décembre 1901, à Signal Hill (Terre-Neuve), Guglielmo Marconi dit avoir reçu la lettre S en morse, trois points, envoyée de Poldhu, en Cornouailles, à environ 3 500 km."
+    },
+    {
+     "h": "Un cerf-volant comme antenne",
+     "b": "Son antenne, longue d’environ 150 m, est soulevée par un cerf-volant."
+    },
+    {
+     "h": "Les sceptiques",
+     "b": "Plusieurs disaient que la courbure de la Terre limiterait les ondes à environ 200 milles. Selon History.com, le signal aurait rebondi sur l’ionosphère."
+    },
+    {
+     "h": "Un doute persiste",
+     "b": "Certains physiciens doutent qu’il ait vraiment reçu le signal : ce type d’onde porte surtout la nuit, et il parlait d’une réception de jour."
+    },
+    {
+     "h": "La suite",
+     "b": "Marconi est devenu célèbre mondialement, a partagé le prix Nobel de physique 1909 avec Ferdinand Braun et est mort en 1937."
+    },
+    {
+     "q": "Quelle lettre Marconi a-t-il dit avoir reçue?",
+     "o": [
+      "A",
+      "S",
+      "M"
+     ],
+     "a": 1,
+     "w": "La lettre S, trois points en morse."
+    },
+    {
+     "q": "Qu’utilisait-il comme support d’antenne?",
+     "o": [
+      "Un cerf-volant",
+      "Un ballon dirigeable",
+      "Une tour en acier"
+     ],
+     "a": 0,
+     "w": "Un cerf-volant soulevait l’antenne d’environ 150 m."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261212-marconi.jpg",
+     "c": "Photo : BiblioArchives / LibraryArchives · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-mfa",
+   "date": "2026-12-12",
+   "prio": 1,
+   "cat": "Comment ça marche",
+   "t": "Authentification multifacteur : pourquoi un mot de passe seul ne suffit plus",
+   "s": "Quelque chose que tu sais, as ou es",
+   "maj": "Explication de fond",
+   "pic": "cadenas",
+   "src": [
+    "https://www.cisa.gov/MFA"
+   ],
+   "cards": [
+    {
+     "h": "Le principe",
+     "b": "On te demande au moins deux preuves de nature différente : quelque chose que tu sais (mot de passe), que tu as (téléphone, clé) ou que tu es (empreinte). Même si ton mot de passe fuite, l’attaquant bloque à la deuxième."
+    },
+    {
+     "h": "Tous les facteurs ne se valent pas",
+     "b": "Selon la CISA, tout MFA vaut mieux que rien. Mais le standard à viser est le MFA résistant à l’hameçonnage, comme FIDO/WebAuthn (clés de sécurité, clés d’accès)."
+    },
+    {
+     "h": "Pourquoi FIDO résiste",
+     "b": "La clé vérifie le site avant de répondre. Sur un faux site, la connexion échoue, même si tu te fais piéger par un courriel convaincant."
+    },
+    {
+     "h": "Le piège des notifications",
+     "b": "Les alertes « Approuver? » peuvent être spammées jusqu’à ce que tu cèdes. La CISA recommande la comparaison de numéros comme étape minimale."
+    },
+    {
+     "q": "Selon la CISA, quel MFA vise-t-on idéalement?",
+     "o": [
+      "Par SMS",
+      "Résistant à l’hameçonnage (FIDO/WebAuthn)",
+      "Une question secrète"
+     ],
+     "a": 1,
+     "w": "FIDO bloque les connexions sur de faux sites."
+    },
+    {
+     "q": "Pourquoi la comparaison de numéros aide-t-elle?",
+     "o": [
+      "Elle chiffre le mot de passe",
+      "Elle bloque les approbations à répétition faites par réflexe",
+      "Elle remplace le MFA"
+     ],
+     "a": 1,
+     "w": "Elle empêche d’approuver une alerte à l’aveugle."
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-rondelle",
+   "date": "2026-12-12",
+   "prio": 1,
+   "cat": "Sport",
+   "t": "La rondelle de la LNH est congelée avant le match",
+   "s": "7,6 cm de diamètre, 6 onces",
+   "maj": "Fun fact",
+   "pic": "jauge",
+   "src": [
+    "https://www.nhl.com/news/professor-of-the-puck/c-308491498"
+   ],
+   "cards": [
+    {
+     "h": "Les mesures",
+     "b": "Une rondelle réglementaire mesure 3 pouces de diamètre (environ 7,6 cm), 1 pouce d’épaisseur, et pèse 6 onces (environ 170 g)."
+    },
+    {
+     "h": "Matière",
+     "b": "Du caoutchouc vulcanisé, durci pour résister à l’usure. Elle est noire pour qu’on la voie sur la glace blanche."
+    },
+    {
+     "h": "Pourquoi on la congèle",
+     "b": "Froide, elle glisse mieux et rebondit beaucoup moins, donc elle est plus facile à contrôler."
+    },
+    {
+     "h": "Température",
+     "b": "La LNH les garde entre 14 et 20 °F (environ -10 à -7 °C). L’équipe locale doit les congeler et les fournir."
+    },
+    {
+     "q": "Pourquoi congèle-t-on les rondelles?",
+     "o": [
+      "Pour qu’elles pèsent plus",
+      "Moins de friction et moins de rebonds",
+      "Pour qu’elles soient plus visibles"
+     ],
+     "a": 1,
+     "w": "Elles glissent mieux et rebondissent moins."
+    },
+    {
+     "q": "Combien pèse une rondelle?",
+     "o": [
+      "6 onces",
+      "1 livre",
+      "3 onces"
+     ],
+     "a": 0,
+     "w": "Six onces, environ 170 g."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261212-rondelle.jpg",
+     "c": "Photo : DVIDSHUB · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-mains",
+   "date": "2026-12-12",
+   "prio": 1,
+   "cat": "Santé",
+   "t": "Se laver les mains : eau chaude ou froide, 20 secondes",
+   "s": "Ce qui compte vraiment",
+   "maj": "Selon les CDC",
+   "pic": "loupe",
+   "src": [
+    "https://www.cdc.gov/clean-hands/faq",
+    "https://kqed.org/science/1960866/why-washing-your-hands-works-so-well-and-how-to-do-it-right"
+   ],
+   "cards": [
+    {
+     "big": "20 s",
+     "b": "Frotte tes mains avec du savon pendant 20 secondes : paumes, dos des mains, entre les doigts, sous les ongles. Moins de temps enlève moins de microbes."
+    },
+    {
+     "h": "La température ne change rien",
+     "b": "Selon les CDC, l’eau chaude et l’eau froide enlèvent autant de microbes. L’eau ne tue presque rien à moins d’être assez chaude pour te brûler."
+    },
+    {
+     "h": "Comment le savon agit",
+     "b": "Une extrémité de la molécule s’accroche à la membrane grasse des virus à enveloppe, l’autre à l’eau. En frottant, la membrane se défait."
+    },
+    {
+     "h": "Et le gel?",
+     "b": "Au moins 60 % d’alcool, et seulement s’il n’y a ni savon ni eau, et que les mains ne sont pas visiblement sales."
+    },
+    {
+     "q": "Quelle durée de lavage recommandent les CDC?",
+     "o": [
+      "5 secondes",
+      "20 secondes",
+      "2 minutes"
+     ],
+     "a": 1,
+     "w": "Vingt secondes avec du savon."
+    },
+    {
+     "q": "Eau chaude ou froide?",
+     "o": [
+      "Chaude tue plus de microbes",
+      "Froide est inefficace",
+      "Pas de différence"
+     ],
+     "a": 2,
+     "w": "Selon les CDC, même nombre de microbes enlevés."
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-poulet",
+   "date": "2026-12-12",
+   "prio": 1,
+   "cat": "Cuisine",
+   "t": "Ne lave pas ton poulet cru",
+   "s": "Santé Canada est formel",
+   "maj": "Selon Santé Canada",
+   "pic": "cle",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/salubrite-viandes-volailles-poissons-et-fruits-mer/conseils-salubrite-volaille.html"
+   ],
+   "cards": [
+    {
+     "h": "Le conseil",
+     "b": "Santé Canada dit de ne jamais rincer la volaille avant la cuisson."
+    },
+    {
+     "h": "Pourquoi",
+     "b": "L’eau qui gicle peut transporter des bactéries vers les aliments, les surfaces et les ustensiles autour de l’évier."
+    },
+    {
+     "h": "Les températures",
+     "b": "Volaille entière : 82 °C (180 °F) dans la partie la plus épaisse de la poitrine. Morceaux : 74 °C (165 °F). Farce cuite à part : 74 °C aussi."
+    },
+    {
+     "h": "L’outil",
+     "b": "Un thermomètre numérique, qui ne touche pas l’os."
+    },
+    {
+     "q": "Que dit Santé Canada sur le rinçage de la volaille crue?",
+     "o": [
+      "Rincer à l’eau froide",
+      "Ne jamais rincer",
+      "Rincer avec du vinaigre"
+     ],
+     "a": 1,
+     "w": "Le rinçage peut propager les bactéries."
+    },
+    {
+     "q": "Température à atteindre pour des morceaux de poulet?",
+     "o": [
+      "60 °C",
+      "74 °C",
+      "95 °C"
+     ],
+     "a": 1,
+     "w": "74 °C (165 °F)."
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-terreneuve",
+   "date": "2026-12-12",
+   "prio": 1,
+   "cat": "Voyage",
+   "t": "Pourquoi Terre-Neuve a une demi-heure de décalage",
+   "s": "UTC−3:30",
+   "maj": "Fun fact",
+   "pic": "courbe",
+   "src": [
+    "https://www.cbc.ca/news/canada/newfoundland-labrador/newfoundland-half-hour-time-zone-1.7001193"
+   ],
+   "cards": [
+    {
+     "big": "3 h 30",
+     "b": "Terre-Neuve retarde de 3 heures et demie sur le temps de Greenwich (UTC−3:30), soit une demi-heure d’avance sur l’heure de l’Atlantique."
+    },
+    {
+     "h": "L’héritage de St. John’s",
+     "b": "St. John’s est le point le plus à l’est de l’île. À la fin du 19e siècle, son heure solaire locale servait d’heure officielle (en 1899 : 3 h 30 min 49,5 s derrière Greenwich)."
+    },
+    {
+     "h": "Une loi de 1935",
+     "b": "La Commission de gouvernement a adopté la loi sur l’heure normale, pour être le plus proche possible de l’heure solaire de St. John’s."
+    },
+    {
+     "h": "Tentatives de changement",
+     "b": "Des propositions de passer à l’heure de l’Atlantique ont échoué en 1951 et 1963, à cause de l’opposition du public."
+    },
+    {
+     "q": "Quel est le décalage horaire de Terre-Neuve par rapport à Greenwich?",
+     "o": [
+      "UTC−4",
+      "UTC−3:30",
+      "UTC−3"
+     ],
+     "a": 1,
+     "w": "Trois heures et demie de retard."
+    },
+    {
+     "q": "Sur quoi se base cette heure?",
+     "o": [
+      "Un vote populaire",
+      "L’heure solaire de St. John’s",
+      "L’heure de Halifax"
+     ],
+     "a": 1,
+     "w": "La loi de 1935 colle à l’heure solaire de St. John’s."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261212-terreneuve.jpg",
+     "c": "Photo : manumilou · CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261212-norad",
+   "date": "2026-12-12",
+   "prio": 1,
+   "cat": "Culture",
+   "t": "NORAD suit le Père Noël à cause d’une faute d’impression",
+   "s": "Depuis 1955",
+   "maj": "Fun fact",
+   "pic": "courriel",
+   "src": [
+    "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
+    "https://www.smithsonianmag.com/smart-news/how-the-north-american-aerospace-defense-command-got-into-the-business-of-tracking-santa-180948196/"
+   ],
+   "cards": [
+    {
+     "big": "1955",
+     "b": "Une annonce de Sears dans un journal de Colorado Springs imprime un mauvais numéro pour joindre le Père Noël. C’était la ligne rouge secrète du colonel Harry Shoup, du commandement de la défense aérienne."
+    },
+    {
+     "h": "L’appel",
+     "b": "En décembre, une petite voix demande : « Est-ce le Père Noël? » Shoup croit à une blague, mais le garçon pleure. Il joue le jeu."
+    },
+    {
+     "h": "Ça continue",
+     "b": "Les enfants rappellent. Shoup demande à ses militaires de répondre au téléphone et de jouer le Père Noël."
+    },
+    {
+     "h": "Aujourd’hui",
+     "b": "Chaque décembre, NORAD suit le Père Noël. En 2009, ses bénévoles avaient traité plus de 70 000 appels de plus de 200 pays et territoires. Shoup est mort en 2009."
+    },
+    {
+     "q": "Comment tout a commencé?",
+     "o": [
+      "Un concours à la radio",
+      "Un numéro mal imprimé dans une annonce de Sears",
+      "Une mission de l’ONU"
+     ],
+     "a": 1,
+     "w": "Le numéro de l’annonce menait à la ligne rouge de Shoup."
+    },
+    {
+     "q": "Qui a répondu au premier appel?",
+     "o": [
+      "Le colonel Harry Shoup",
+      "Le président Eisenhower",
+      "Un employé de Sears"
+     ],
+     "a": 0,
+     "w": "Le colonel Harry Shoup."
     }
    ]
   }
