@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -1951,6 +1951,570 @@
      ],
      "a": 0,
      "w": "Le colonel Harry Shoup."
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-taux",
+   "date": "2026-12-13",
+   "prio": 3,
+   "cat": "Argent",
+   "t": "La Banque du Canada hausse son taux directeur à 2,75 %",
+   "s": "Une hausse de 0,25 point, le 9 décembre",
+   "maj": "À jour : 13 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+    "https://www.bnnbloomberg.ca/business/economics/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/"
+   ],
+   "cards": [
+    {
+     "big": "2,75 %",
+     "b": "Le 9 décembre, la Banque du Canada a relevé son taux cible du financement à un jour de 25 points de base, à 2,75 %. Le taux d’escompte est à 3 %. BNN Bloomberg parle d’une deuxième hausse cette année."
+    },
+    {
+     "h": "Pourquoi",
+     "b": "La banque dit que « l’inflation est trop élevée » et que les pressions sur les coûts restent fortes. La hausse retire un stimulus dont l’économie n’a plus besoin."
+    },
+    {
+     "h": "Les chiffres cités",
+     "b": "Inflation à 3,1 % en octobre (2,2 % sans l’essence). Croissance de 2,2 % au troisième trimestre, 2,4 % sur les trois premiers trimestres de 2026. Chômage autour de 6,5 %."
+    },
+    {
+     "h": "La suite",
+     "b": "La croissance devrait ralentir au quatrième trimestre à cause des nouveaux tarifs américains, puis reprendre début 2027. Prochaine décision : le 27 janvier 2027."
+    },
+    {
+     "h": "Ce que ça change pour toi",
+     "b": "Un taux directeur plus haut fait monter, avec un certain délai, les taux des prêts à taux variable et les marges de crédit. Les nouveaux emprunts coûtent plus cher."
+    },
+    {
+     "q": "Quel est le nouveau taux cible de la Banque du Canada?",
+     "o": [
+      "2,25 %",
+      "2,75 %",
+      "3,50 %"
+     ],
+     "a": 1,
+     "w": "Hausse de 0,25 point à 2,75 %, le 9 décembre."
+    },
+    {
+     "q": "Selon la banque, pourquoi hausser le taux?",
+     "o": [
+      "L’inflation est trop élevée",
+      "Le chômage a chuté à zéro",
+      "Le dollar est trop faible"
+     ],
+     "a": 0,
+     "w": "Elle juge l’inflation trop élevée et les coûts encore sous pression."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261213-taux.jpg",
+     "c": "Photo : BiblioArchives / LibraryArchives · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-lges",
+   "date": "2026-12-13",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "LG Energy Solution : une cyberattaque arrête ses 15 usines",
+   "s": "Production relancée par étapes",
+   "maj": "À jour : 13 déc. 2026",
+   "pic": "cadenas",
+   "src": [
+    "https://www.aljazeera.com/amp/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+    "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui s’est passé",
+     "b": "Le 6 décembre, LG Energy Solution (LGES), plus grand fabricant coréen de batteries, a détecté une attaque externe. Elle a arrêté la production dans le monde et coupé ses réseaux par précaution."
+    },
+    {
+     "big": "10 sur 15",
+     "b": "Le 7 décembre à 22 h (heure de Séoul), 10 des 15 usines avaient repris leur production. Les autres devaient suivre par étapes, après des vérifications."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "L’entreprise n’a pas dit quel type d’attaque c’était, ni comment les pirates sont entrés. Aucun groupe n’a revendiqué l’attaque. Elle juge une fuite de données peu probable."
+    },
+    {
+     "h": "Un incident lié?",
+     "b": "LG CNS, son fournisseur informatique, a détecté une intrusion présumée dans ses systèmes infonuagiques et les a coupés. Rien ne confirme un lien entre les deux incidents."
+    },
+    {
+     "h": "Pourquoi c’est important",
+     "b": "LGES fournit notamment Tesla, Hyundai et GM. Une seule intrusion peut arrêter une chaîne d’approvisionnement mondiale : c’est le risque de concentration."
+    },
+    {
+     "q": "Combien d’usines LGES exploite-t-elle?",
+     "o": [
+      "8",
+      "15",
+      "30"
+     ],
+     "a": 1,
+     "w": "Quinze installations de production, dans six pays."
+    },
+    {
+     "q": "Qu’est-ce qui est confirmé sur les pirates?",
+     "o": [
+      "Rien : aucun groupe n’a revendiqué l’attaque",
+      "Ils viennent de Russie",
+      "Ils ont réclamé 10 M$"
+     ],
+     "a": 0,
+     "w": "Aucun responsable n’a été nommé et le point d’entrée est inconnu."
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-fitzgibbon",
+   "date": "2026-12-13",
+   "prio": 2,
+   "cat": "Québec",
+   "t": "Septième enquête de la commissaire à l’éthique visant Pierre Fitzgibbon",
+   "s": "Un emploi chez Domtar après la politique?",
+   "maj": "À jour : 13 déc. 2026",
+   "pic": "loi",
+   "src": [
+    "https://www.noovo.info/nouvelles/politique/article/la-commissaire-a-lethique-ouvre-une-septieme-enquete-visant-pierre-fitzgibbon/",
+    "https://ctvnews.ca/montreal/article/quebec-ethics-watchdog-opens-new-investigation-into-former-minister-pierre-fitzgibbon"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 10 décembre, la commissaire à l’éthique et à la déontologie de l’Assemblée nationale, Ariane Mignolet, a ouvert une septième enquête visant l’ex-ministre de l’Économie Pierre Fitzgibbon."
+    },
+    {
+     "h": "Ce qu’on vérifie",
+     "b": "L’article 60(1) du Code d’éthique interdit à un ancien membre du Conseil exécutif de travailler, pendant deux ans, pour une entreprise avec qui il a eu des rapports « officiels, directs et importants » dans l’année précédant son départ."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Selon Noovo, Radio-Canada (Enquête) a rapporté en novembre que M. Fitzgibbon était devenu conseiller externe du propriétaire de Domtar, Jackson Wijaya. M. Fitzgibbon nie avoir enfreint des règles."
+    },
+    {
+     "h": "La suite",
+     "b": "L’enquête se tient à huis clos et la commissaire ne commente pas pendant le processus. M. Fitzgibbon a quitté la politique en septembre 2024. Rien n’est encore établi."
+    },
+    {
+     "q": "Qui mène l’enquête?",
+     "o": [
+      "Le Vérificateur général",
+      "La commissaire à l’éthique de l’Assemblée nationale",
+      "La Sûreté du Québec"
+     ],
+     "a": 1,
+     "w": "Ariane Mignolet, commissaire à l’éthique et à la déontologie."
+    },
+    {
+     "q": "Combien de temps l’article 60(1) restreint-il un ancien ministre?",
+     "o": [
+      "Six mois",
+      "Deux ans",
+      "Dix ans"
+     ],
+     "a": 1,
+     "w": "Pendant deux ans après son départ."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261213-fitzgibbon.jpg",
+     "c": "Photo : Me in ME · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-tasman",
+   "date": "2026-12-13",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "13 décembre 1642 : Abel Tasman aperçoit la Nouvelle-Zélande",
+   "s": "Premier Européen à la voir",
+   "maj": "Anniversaire, 13 décembre",
+   "pic": "pareto",
+   "src": [
+    "https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz",
+    "https://www.yahoo.com/news/blogs/compass/dec-13-1642-abel-tasman-becomes-first-european-195110071.html"
+   ],
+   "cards": [
+    {
+     "big": "1642",
+     "b": "Le 13 décembre 1642, vers midi, le navigateur néerlandais Abel Tasman aperçoit « une grande terre, très haute ». Il est le premier Européen à voir la Nouvelle-Zélande."
+    },
+    {
+     "h": "Une expédition de la Compagnie",
+     "b": "Il travaillait pour la Compagnie néerlandaise des Indes orientales. Parti de Batavia le 14 août 1642 avec deux navires, le Heemskerck et le Zeehaen, et 110 hommes."
+    },
+    {
+     "h": "Une rencontre qui tourne mal",
+     "b": "Dans une baie où il cherchait de l’eau douce, des Māori attaquent. Plusieurs hommes sont tués de chaque côté. L’équipage la baptise « baie des Meurtriers », aujourd’hui Golden Bay."
+    },
+    {
+     "h": "Un voyage jugé raté",
+     "b": "Tasman repart. Il n’avait trouvé ni partenaires commerciaux ni ressources à exploiter pour la Compagnie. En novembre, il avait aperçu la Tasmanie."
+    },
+    {
+     "q": "Que cherchait la Compagnie des Indes orientales?",
+     "o": [
+      "Des partenaires commerciaux et des ressources",
+      "Des terres à coloniser",
+      "Un passage vers l’Arctique"
+     ],
+     "a": 0,
+     "w": "Le voyage fut jugé un échec : rien d’exploitable trouvé."
+    },
+    {
+     "q": "Comment l’équipage a-t-il nommé la baie de la rencontre violente?",
+     "o": [
+      "Baie des Meurtriers",
+      "Baie de l’Espoir",
+      "Baie du Vent"
+     ],
+     "a": 0,
+     "w": "Aujourd’hui Golden Bay."
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-https",
+   "date": "2026-12-13",
+   "prio": 1,
+   "cat": "Comment ça marche",
+   "t": "Le cadenas dans ton navigateur : comment fonctionne HTTPS",
+   "s": "Chiffrer, identifier, protéger l’intégrité",
+   "maj": "Explication de fond",
+   "pic": "cadenas",
+   "src": [
+    "https://support.dnsimple.com/articles/how-https-works/",
+    "https://www.digicert.com/how-tls-ssl-certificates-work"
+   ],
+   "cards": [
+    {
+     "h": "Trois garanties",
+     "b": "HTTPS, c’est HTTP enveloppé dans TLS. Ça donne trois choses : le chiffrement (personne ne lit en chemin), l’authentification du serveur et l’intégrité (personne ne modifie les données)."
+    },
+    {
+     "h": "La poignée de main",
+     "b": "Avant tout échange de données, ton navigateur et le serveur s’entendent sur la version de TLS et le chiffrement. Le serveur présente son certificat, puis ils produisent ensemble une clé secrète de session. Ça prend environ une seconde."
+    },
+    {
+     "h": "Le rôle de l’autorité",
+     "b": "Une autorité de certification signe le certificat. Ton navigateur vérifie qu’elle est de confiance, que le certificat n’est ni expiré ni révoqué et qu’il couvre bien le nom du site."
+    },
+    {
+     "h": "Ce que le cadenas ne dit pas",
+     "b": "Il confirme que la connexion est chiffrée et que le site est bien celui du certificat. Il ne dit pas que le site est honnête : un faux site d’hameçonnage peut aussi avoir un cadenas."
+    },
+    {
+     "q": "Que confirme le cadenas?",
+     "o": [
+      "Que le site est sûr et honnête",
+      "Que la connexion est chiffrée et le serveur identifié",
+      "Que ton mot de passe est fort"
+     ],
+     "a": 1,
+     "w": "Pas que le site est digne de confiance."
+    },
+    {
+     "q": "Qui signe un certificat?",
+     "o": [
+      "Ton navigateur",
+      "Une autorité de certification",
+      "Ton fournisseur Internet"
+     ],
+     "a": 1,
+     "w": "Une autorité de certification, reconnue par ton navigateur."
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-ralenti",
+   "date": "2026-12-13",
+   "prio": 1,
+   "cat": "Auto",
+   "t": "Réchauffer son auto en hiver : combien de temps, vraiment?",
+   "s": "Ressources naturelles Canada",
+   "maj": "Selon RNCan",
+   "pic": "verglas",
+   "src": [
+    "https://ressources-naturelles.canada.ca/sites/nrcan/files/oee/files/pdf/winter_driving_tips_f.pdf",
+    "https://ressources-naturelles.canada.ca/efficacite-energetique/efficacite-energetique-transports-carburants-remplacement/vehicules-personnels/techniques-de-conduite-ecoenergetique/21039"
+   ],
+   "cards": [
+    {
+     "big": "2-3 min",
+     "b": "Selon Ressources naturelles Canada, même à −20 °C, 2 ou 3 minutes de ralenti suffisent dans la plupart des cas."
+    },
+    {
+     "h": "Mieux vaut rouler",
+     "b": "Roulements de roues, direction, suspension, transmission et pneus se réchauffent mieux en conduisant. RNCan conseille de ne pas laisser tourner pour réchauffer, et de rouler à vitesse modérée."
+    },
+    {
+     "h": "Ce que ça coûte",
+     "b": "Un ralenti d’environ 10 minutes pour réchauffer l’habitacle gaspille de 0,25 à 0,50 litre d’essence. Pour un moteur de 3 litres, environ 300 ml par 10 minutes."
+    },
+    {
+     "h": "Le truc du bloc chauffant",
+     "b": "Branche-le environ 2 heures avant de démarrer, de préférence avec une minuterie. Ça raccourcit la période de forte consommation au départ. Hors circulation, coupe le moteur après 60 secondes d’arrêt."
+    },
+    {
+     "q": "Combien de ralenti suffit, même à −20 °C?",
+     "o": [
+      "2 ou 3 minutes",
+      "15 minutes",
+      "30 secondes"
+     ],
+     "a": 0,
+     "w": "Selon RNCan, 2 ou 3 minutes dans la plupart des cas."
+    },
+    {
+     "q": "Combien de temps avant le départ brancher le bloc chauffant?",
+     "o": [
+      "10 minutes",
+      "Environ 2 heures",
+      "12 heures"
+     ],
+     "a": 1,
+     "w": "Environ 2 heures, de préférence avec une minuterie."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261213-ralenti.jpg",
+     "c": "Photo : The City of Toronto · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-lacs",
+   "date": "2026-12-13",
+   "prio": 1,
+   "cat": "Science",
+   "t": "Pourquoi les lacs gèlent par le haut",
+   "s": "L’eau est la plus dense à 4 °C",
+   "maj": "Explication de fond",
+   "pic": "hemi",
+   "src": [
+    "https://wtamu.edu/~cbaird/sq/2013/12/05/why-does-ice-form-on-the-top-of-a-lake/",
+    "https://www.worldatlas.com/lakes/why-lakes-freeze-from-the-top-down.html"
+   ],
+   "cards": [
+    {
+     "big": "4 °C",
+     "b": "L’eau liquide est la plus dense à 4 °C. En automne, l’eau de surface refroidit, coule et brasse le lac jusqu’à ce qu’il atteigne environ 4 °C."
+    },
+    {
+     "h": "Plus froid que 4 °C : plus léger",
+     "b": "En dessous de 4 °C, l’eau devient moins dense. L’eau la plus froide reste donc en surface, où elle gèle à 0 °C."
+    },
+    {
+     "h": "La glace flotte",
+     "b": "En gelant, les molécules forment un réseau hexagonal ouvert qui prend environ 9 % plus de place. La glace est donc moins dense que l’eau et flotte."
+    },
+    {
+     "h": "Un toit qui protège",
+     "b": "La couche de glace ralentit le gel en profondeur. L’eau du fond reste près de 4 °C tout l’hiver, ce qui garde poissons, tortues et plantes en vie."
+    },
+    {
+     "q": "À quelle température l’eau est-elle la plus dense?",
+     "o": [
+      "0 °C",
+      "4 °C",
+      "10 °C"
+     ],
+     "a": 1,
+     "w": "Environ 4 °C."
+    },
+    {
+     "q": "Pourquoi la glace flotte-t-elle?",
+     "o": [
+      "Elle contient de l’air",
+      "Elle est environ 9 % moins dense que l’eau",
+      "Elle est plus froide"
+     ],
+     "a": 1,
+     "w": "Son réseau hexagonal prend plus de place."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261213-lacs.jpg",
+     "c": "Photo : Bonnie Moreland (free images) · Domaine public"
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-reer",
+   "date": "2026-12-13",
+   "prio": 1,
+   "cat": "Argent",
+   "t": "REER et CELI : les chiffres officiels à connaître",
+   "s": "Date limite : 1er mars 2027",
+   "maj": "Selon l’ARC",
+   "pic": "courbe",
+   "src": [
+    "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/dates-importantes-reer-reei-reep.html",
+    "https://www.canada.ca/fr/agence-revenu/services/impot/administrateurs-regimes-enregistres/fesp/plafonds-cd-reer-rpdb-celi-mgap.html"
+   ],
+   "cards": [
+    {
+     "big": "1er mars 2027",
+     "b": "C’est la date limite pour cotiser à ton REER pour l’année d’imposition 2026, selon l’Agence du revenu du Canada."
+    },
+    {
+     "h": "Plafond du REER",
+     "b": "Plafond en dollars : 33 810 $ pour 2026 et 35 390 $ pour 2027. Ton propre plafond dépend de tes revenus et de tes droits inutilisés : il est inscrit sur ton avis de cotisation."
+    },
+    {
+     "h": "Plafond du CELI",
+     "b": "Le plafond annuel est de 7 000 $ en 2026 et de 7 500 $ en 2027. Contrairement au REER, la cotisation ne réduit pas ton impôt, mais les retraits ne sont pas imposés."
+    },
+    {
+     "h": "Où trouver ton chiffre",
+     "b": "Dans Mon dossier de l’ARC, ou sur ton dernier avis de cotisation."
+    },
+    {
+     "q": "Quelle est la date limite de cotisation REER pour 2026?",
+     "o": [
+      "31 décembre 2026",
+      "1er mars 2027",
+      "30 avril 2027"
+     ],
+     "a": 1,
+     "w": "Le 1er mars 2027, selon l’ARC."
+    },
+    {
+     "q": "Quel est le plafond du CELI en 2027?",
+     "o": [
+      "7 000 $",
+      "7 500 $",
+      "10 000 $"
+     ],
+     "a": 1,
+     "w": "7 500 $ en 2027 (7 000 $ en 2026)."
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-carnaval",
+   "date": "2026-12-13",
+   "prio": 1,
+   "cat": "Québec",
+   "t": "Carnaval de Québec 2027 : 5 au 14 février",
+   "s": "Près de 2 M$ d’aide gouvernementale",
+   "maj": "À jour : 13 déc. 2026",
+   "pic": "soleil",
+   "src": [
+    "https://www.quebec.ca/nouvelles/actualites/details/festivals-et-evenements-de-la-saison-hiver-printemps-2026-2027-le-gouvernement-du-appuie-le-carnaval-de-quebec-73470",
+    "https://carnaval.qc.ca/en/"
+   ],
+   "cards": [
+    {
+     "big": "5 au 14 fév.",
+     "b": "Le Carnaval de Québec 2027 aura lieu du 5 au 14 février 2027, selon le site officiel du Carnaval et le gouvernement du Québec."
+    },
+    {
+     "h": "L’aide de l’État",
+     "b": "Le gouvernement annonce 1 990 000 $ : 1 250 000 $ du ministère du Développement économique et 740 000 $ du Secrétariat à la Capitale-Nationale."
+    },
+    {
+     "h": "Au programme",
+     "b": "Des nouveautés et les classiques : soirées musicales, course en canot, défilés. Les ministres le présentent comme le plus grand carnaval d’hiver du monde."
+    },
+    {
+     "h": "Les retombées",
+     "b": "Selon les ministres, l’édition de 2024, la 70e, a généré plus de 420 000 jours-participation et près de 130 000 nuitées. Plus de 35 % des visiteurs étaient des touristes."
+    },
+    {
+     "q": "Quand a lieu le Carnaval de Québec 2027?",
+     "o": [
+      "Du 5 au 14 février",
+      "Du 20 au 29 janvier",
+      "Du 1er au 10 mars"
+     ],
+     "a": 0,
+     "w": "Du 5 au 14 février 2027."
+    },
+    {
+     "q": "Combien d’aide gouvernementale a été annoncée?",
+     "o": [
+      "Environ 2 millions $",
+      "200 000 $",
+      "20 millions $"
+     ],
+     "a": 0,
+     "w": "1 990 000 $, soit près de 2 M$."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261213-carnaval.jpg",
+     "c": "Photo : US Embassy Canada · Domaine public"
+    }
+   ]
+  },
+  {
+   "id": "d-20261213-pop",
+   "date": "2026-12-13",
+   "prio": 1,
+   "cat": "Monde",
+   "t": "La population mondiale atteindra un sommet vers 2080",
+   "s": "Selon l’ONU : 10,3 milliards",
+   "maj": "Données ONU 2024",
+   "pic": "hemi",
+   "src": [
+    "https://news.un.org/en/story/2024/07/1151971",
+    "https://www.npr.org/2024/07/12/nx-s1-5037684/united-nations-world-population-report"
+   ],
+   "cards": [
+    {
+     "big": "8,2 G",
+     "b": "À la mi-2024, la Terre comptait près de 8,2 milliards d’humains, selon les Perspectives démographiques de l’ONU (révision 2024)."
+    },
+    {
+     "h": "Un sommet puis un recul",
+     "b": "L’ONU prévoit un sommet d’environ 10,3 milliards au milieu des années 2080, puis un recul vers 10,2 milliards en 2100, soit 700 millions de moins que dans la projection d’il y a dix ans."
+    },
+    {
+     "h": "Moins d’enfants",
+     "b": "L’indice de fécondité mondial est de 2,3 enfants par femme, contre 3,3 en 1990. Il en faut 2,1 pour maintenir une population stable. Plus de la moitié des pays sont sous ce seuil."
+    },
+    {
+     "h": "Déjà en déclin",
+     "b": "En 2024, 63 pays et territoires avaient passé leur sommet, dont la Chine, l’Allemagne, le Japon et la Russie. Leur population devrait baisser de 14 % d’ici 30 ans."
+    },
+    {
+     "q": "Quel sommet l’ONU prévoit-elle?",
+     "o": [
+      "Environ 10,3 milliards",
+      "12 milliards",
+      "8,2 milliards"
+     ],
+     "a": 0,
+     "w": "Vers le milieu des années 2080."
+    },
+    {
+     "q": "Combien d’enfants par femme faut-il pour maintenir une population stable?",
+     "o": [
+      "1,4",
+      "2,1",
+      "3,3"
+     ],
+     "a": 1,
+     "w": "2,1 enfants par femme."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261213-pop.jpg",
+     "c": "Photo : James Cridland · CC BY 2.0"
     }
    ]
   }
