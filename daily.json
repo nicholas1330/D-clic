@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -2515,6 +2515,567 @@
     {
      "f": "img/d-20261213-pop.jpg",
      "c": "Photo : James Cridland · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-exchange",
+   "date": "2026-12-14",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Exchange : une faille zero-day exploitée dans Outlook Web",
+   "s": "Microsoft confirme l’exploitation active",
+   "maj": "À jour : 14 déc. 2026",
+   "pic": "courriel",
+   "src": [
+    "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "https://www.esecurityplanet.com/weekly-roundup/exchange-zero-day-ai-attacks-and-mega-breaches-define-the-week/"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui est confirmé",
+     "b": "Microsoft confirme l’exploitation active d’une vulnérabilité qui touche Outlook Web Access (OWA) sur les serveurs Exchange gérés par les entreprises elles-mêmes."
+    },
+    {
+     "h": "Comment l’attaque fonctionne",
+     "b": "Selon The Hacker News, un attaquant non authentifié envoie un courriel spécialement conçu. Quand l’utilisateur l’ouvre dans Outlook sur le web, un script s’exécute dans sa session : l’attaquant peut lire et envoyer des courriels à sa place."
+    },
+    {
+     "h": "Qui est exposé",
+     "b": "Exchange Online n’est pas touché. Les serveurs sur site et les environnements hybrides le sont. Au 11 décembre, il n’existait pas de correctif définitif."
+    },
+    {
+     "h": "Que faire",
+     "b": "Appliquer les mesures d’atténuation temporaires de Microsoft, surveiller l’activité d’OWA et se préparer à installer le correctif dès sa sortie."
+    },
+    {
+     "h": "Zero-day, ça veut dire quoi?",
+     "b": "Une faille que les attaquants exploitent avant qu’un correctif existe : le fournisseur a eu « zéro jour » pour réagir."
+    },
+    {
+     "q": "Quels serveurs sont exposés à cette faille?",
+     "o": [
+      "Exchange Online",
+      "Exchange gérés sur site ou en hybride",
+      "Tous les iPhone"
+     ],
+     "a": 1,
+     "w": "Exchange Online n’est pas touché."
+    },
+    {
+     "q": "Pourquoi parle-t-on de zero-day?",
+     "o": [
+      "Elle date d’aujourd’hui",
+      "Exploitée avant qu’un correctif existe",
+      "Elle efface les données en zéro jour"
+     ],
+     "a": 1,
+     "w": "Le fournisseur n’a eu aucun jour pour corriger avant l’exploitation."
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-partielles",
+   "date": "2026-12-14",
+   "prio": 2,
+   "cat": "Politique",
+   "t": "Élections partielles fédérales : les libéraux gagnent un siège net",
+   "s": "Le 7 décembre, six circonscriptions",
+   "maj": "À jour : 14 déc. 2026",
+   "pic": "votes",
+   "src": [
+    "https://www.wcax.com/2026/12/08/carneys-liberals-expand-majority-canadian-special-elections-face-setback-left/",
+    "https://www.narcity.com/five-things-to-know-about-monday-s-byelections"
+   ],
+   "cards": [
+    {
+     "big": "3 sur 6",
+     "b": "Lors des six élections partielles du 7 décembre, les libéraux ont gagné trois circonscriptions, pour un gain net d’un siège."
+    },
+    {
+     "h": "Les gains libéraux",
+     "b": "Ils ont pris Brantford—Brant South aux conservateurs, Saint-Hyacinthe—Bagot—Acton au Bloc québécois, et ont conservé Scarborough-Nord."
+    },
+    {
+     "h": "Le revers",
+     "b": "Le NPD a pris Laurier—Sainte-Marie aux libéraux (Nima Machouf) et gardé Rosemont—La Petite-Patrie. C’est la première défaite libérale en partielle depuis l’arrivée de Mark Carney."
+    },
+    {
+     "h": "Le nouveau décompte",
+     "b": "Libéraux 176, conservateurs 137, NPD 7. La majorité en exige 172. Les conservateurs ont gardé une circonscription en Saskatchewan."
+    },
+    {
+     "h": "Ce qu’on en retient",
+     "b": "Carney dit accepter les résultats « avec gratitude et une certaine humilité ». Un politologue de McGill y voit des électeurs progressistes de Montréal frustrés par des politiques plus à droite."
+    },
+    {
+     "q": "Combien de sièges faut-il pour une majorité?",
+     "o": [
+      "155",
+      "172",
+      "200"
+     ],
+     "a": 1,
+     "w": "172, et les libéraux en ont maintenant 176."
+    },
+    {
+     "q": "Quel parti a pris Laurier—Sainte-Marie?",
+     "o": [
+      "Le NPD",
+      "Le Bloc",
+      "Les conservateurs"
+     ],
+     "a": 0,
+     "w": "Le NPD, aux dépens des libéraux."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261214-partielles.jpg",
+     "c": "Photo : archer10 (Dennis) · CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-peq",
+   "date": "2026-12-14",
+   "prio": 3,
+   "cat": "Québec",
+   "t": "Immigration : pas de deuxième phase pour le PEQ, plan reporté au 2 février",
+   "s": "Environ 31 000 demandes reçues",
+   "maj": "À jour : 14 déc. 2026",
+   "pic": "loi",
+   "src": [
+    "https://www.noovo.info/nouvelles/politique/article/immigration-pas-de-phase-2-au-peq-annonce-la-ministre-gentilcore/",
+    "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 10 décembre, la ministre de l’Immigration, Catherine Gentilcore, a annoncé qu’il n’y aurait pas de deuxième phase pour le Programme de l’expérience québécoise (PEQ). Les dossiers seront traités sur plusieurs années, en priorisant les besoins des régions."
+    },
+    {
+     "big": "31 000",
+     "b": "La période de dépôt a duré du 2 juillet au 31 octobre 2026. Le gouvernement attendait entre 8 000 et 12 000 demandes, selon Noovo. Il en a reçu environ 31 000."
+    },
+    {
+     "h": "Les cibles restent",
+     "b": "Environ 35 000 résidents permanents par an, et une réduction de moitié du nombre de résidents non permanents d’ici 2030."
+    },
+    {
+     "h": "Le plan 2027 est reporté",
+     "b": "Le plan d’immigration sera déposé le 2 février, plutôt qu’à la fin de l’année. La ministre dit avoir besoin de temps sur l’immigration temporaire."
+    },
+    {
+     "h": "Les réactions",
+     "b": "Le premier ministre parle d’une « explosion » de demandes. Les libéraux dénoncent le retard. Québec solidaire demande de traiter hors seuils les « orphelins du PEQ »."
+    },
+    {
+     "q": "Combien de demandes le PEQ a-t-il reçues?",
+     "o": [
+      "Environ 31 000",
+      "Environ 8 000",
+      "Environ 100 000"
+     ],
+     "a": 0,
+     "w": "Environ 31 000, contre 8 000 à 12 000 attendues."
+    },
+    {
+     "q": "Quand le plan d’immigration 2027 sera-t-il déposé?",
+     "o": [
+      "31 décembre",
+      "2 février",
+      "1er avril"
+     ],
+     "a": 1,
+     "w": "Le 2 février (2027)."
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-amundsen",
+   "date": "2026-12-14",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "14 décembre 1911 : Amundsen atteint le pôle Sud",
+   "s": "Cinq hommes, des chiens et la victoire sur Scott",
+   "maj": "Anniversaire, 14 décembre",
+   "pic": "hemi",
+   "src": [
+    "https://www.history.com/this-day-in-history/december-14/amundsen-reaches-south-pole",
+    "https://www.livescience.com/human-behavior/science-history-norwegian-explorer-wins-the-treacherous-race-to-the-south-pole-while-british-rival-perishes-along-with-his-crew-dec-14-1911",
+    "https://amnh.org/explore/ology/earth/race-to-the-south-pole/to-the-pole-who-won"
+   ],
+   "cards": [
+    {
+     "big": "14 déc. 1911",
+     "b": "Le Norvégien Roald Amundsen atteint le pôle Sud avec quatre compagnons : Hanssen, Hassel, Wisting et Bjaaland. Ils ont devancé de plus d’un mois le Britannique Robert Falcon Scott."
+    },
+    {
+     "h": "Les chiens, d’abord",
+     "b": "Amundsen voyageait avec quatre traîneaux tirés par des chiens (13 par traîneau). Scott misait sur des traîneaux à moteur, des poneys de Sibérie et des chiens."
+    },
+    {
+     "h": "Un avantage de départ",
+     "b": "Sa base, Framheim, était à environ 100 km plus près du pôle que celle de Scott. Son équipe portait des vêtements de style inuit, plutôt que de la laine."
+    },
+    {
+     "h": "La tragédie de Scott",
+     "b": "Scott arrive 35 jours plus tard, le 18 janvier 1912, et trouve la tente norvégienne. Lui et ses compagnons meurent au retour. Leurs corps sont retrouvés en novembre 1912."
+    },
+    {
+     "q": "Combien d’hommes composaient l’équipe d’Amundsen au pôle?",
+     "o": [
+      "Cinq",
+      "Douze",
+      "Trois"
+     ],
+     "a": 0,
+     "w": "Amundsen et quatre compagnons."
+    },
+    {
+     "q": "Qu’est-il arrivé à Scott?",
+     "o": [
+      "Il est arrivé le premier",
+      "Il est arrivé 35 jours plus tard et a péri au retour",
+      "Il a abandonné avant le pôle"
+     ],
+     "a": 1,
+     "w": "Arrivé le 18 janvier 1912, il est mort au retour."
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-qr",
+   "date": "2026-12-14",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne un code QR (et pourquoi se méfier)",
+   "s": "Inventé chez Denso en 1994",
+   "maj": "Explication de fond",
+   "pic": "hash",
+   "src": [
+    "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code",
+    "https://epo.org/learning-events/european-inventor/finalists/2014/hara.html"
+   ],
+   "cards": [
+    {
+     "h": "Né pour les pièces d’auto",
+     "b": "Le code QR est lancé en 1994 par Denso, au Japon, pour suivre les pièces d’automobile en usine. Masahiro Hara dirigeait l’équipe."
+    },
+    {
+     "h": "Un code en deux dimensions",
+     "b": "Un code-barres classique encode l’information dans la largeur de ses barres. Un code QR l’encode dans la disposition de carrés sombres et clairs, en lignes et en colonnes."
+    },
+    {
+     "h": "Lisible sous tous les angles",
+     "b": "Des motifs de repérage aux coins permettent au lecteur de s’orienter. Chaque motif suit un rapport 1:1:3:1:1 de noir et de blanc. L’idée est venue à Hara en voyant un grand immeuble depuis un train."
+    },
+    {
+     "h": "Costaud",
+     "b": "Un QR peut contenir jusqu’à environ 7 000 chiffres. Selon IEEE Spectrum, on peut encore le lire si 30 % de sa surface est abîmée, grâce à la correction d’erreurs."
+    },
+    {
+     "h": "Le piège",
+     "b": "Un QR est opaque : on ne voit pas le lien qu’il contient avant de le scanner. Un faux QR collé sur un parcomètre ou un menu peut mener vers un faux site. Vérifie l’adresse avant de saisir quoi que ce soit."
+    },
+    {
+     "q": "En quelle année le code QR a-t-il été lancé?",
+     "o": [
+      "1974",
+      "1994",
+      "2004"
+     ],
+     "a": 1,
+     "w": "En 1994, chez Denso."
+    },
+    {
+     "q": "Pourquoi se méfier d’un QR collé sur un parcomètre?",
+     "o": [
+      "Il est trop petit",
+      "On ne voit pas le lien avant de scanner",
+      "Il ne fonctionne qu’une fois"
+     ],
+     "a": 1,
+     "w": "Le lien est caché : il peut mener à un faux site."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261214-qr.jpg",
+     "c": "Photo : EEPaul · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-golf",
+   "date": "2026-12-14",
+   "prio": 1,
+   "cat": "Sport",
+   "t": "Pourquoi un parcours de golf compte 18 trous",
+   "s": "Le hasard de St Andrews, 1764",
+   "maj": "Fun fact",
+   "pic": "jauge",
+   "src": [
+    "https://www.golfdigest.com/story/did-you-know-why-does-a-golf-course-have-18-holes",
+    "https://www.scottishgolfhistory.org/origin-of-golf-terms/18-hole-round/"
+   ],
+   "cards": [
+    {
+     "h": "22 trous, d’abord",
+     "b": "Le Old Course de St Andrews, en Écosse, comptait 12 trous alignés. Dix étaient joués deux fois, à l’aller et au retour : une partie de 22 trous."
+    },
+    {
+     "big": "1764",
+     "b": "Les golfeurs ont fusionné les quatre premiers trous courts en deux. Le parcours est passé à 18 trous. Scottish Golf History parle d’un changement plutôt arbitraire."
+    },
+    {
+     "h": "Pas de norme immédiate",
+     "b": "Prestwick a ouvert en 1851 avec 12 trous. C’est le prestige de St Andrews, siège du Royal and Ancient, qui a fini par imposer le 18."
+    },
+    {
+     "h": "Le mythe du whisky",
+     "b": "Non, 18 trous ne correspondent pas aux 18 gorgées d’une bouteille de scotch. Selon Golf Digest, qui cite Snopes, c’est faux."
+    },
+    {
+     "q": "Combien de trous comptait une partie à St Andrews avant 1764?",
+     "o": [
+      "12",
+      "22",
+      "9"
+     ],
+     "a": 1,
+     "w": "Dix trous joués deux fois, plus deux : 22."
+    },
+    {
+     "q": "L’histoire du whisky expliquant les 18 trous est…",
+     "o": [
+      "Vraie",
+      "Un mythe",
+      "Prouvée par le R&A"
+     ],
+     "a": 1,
+     "w": "Aucun lien avec le nombre de trous."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261214-golf.jpg",
+     "c": "Photo : danperry.com · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-vitd",
+   "date": "2026-12-14",
+   "prio": 1,
+   "cat": "Santé",
+   "t": "Vitamine D : ce que recommande Santé Canada",
+   "s": "400 UI, par aliments ou supplément",
+   "maj": "Selon Santé Canada",
+   "pic": "soleil",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/nutriments/vitamine-d.html",
+    "https://www.canada.ca/fr/sante-canada/services/guide-alimentaire/explorez/lignes-directrices-matieres-alimentation/application/conseils-supplements-vitamines-mineraux.html"
+   ],
+   "cards": [
+    {
+     "big": "400 UI",
+     "b": "Santé Canada recommande un supplément quotidien de 400 UI (10 µg) pour les adultes de 51 ans et plus."
+    },
+    {
+     "h": "De 2 à 50 ans",
+     "b": "On peut obtenir sa vitamine D des aliments, tous les jours. Sinon, un supplément quotidien de 400 UI est approprié."
+    },
+    {
+     "h": "Peu d’aliments en contiennent",
+     "b": "Les aliments enrichis sont la principale source : lait, boissons végétales enrichies, margarine molle. Mais aussi le jaune d’œuf et les poissons gras (saumon, omble chevalier, truite arc-en-ciel)."
+    },
+    {
+     "h": "Et le soleil?",
+     "b": "La peau en fabrique au soleil, mais la saison, les nuages, le smog, l’écran solaire et l’âge réduisent la production. Santé Canada recommande une source quotidienne parce que ces facteurs touchent beaucoup de gens au pays."
+    },
+    {
+     "q": "Quel supplément quotidien est recommandé aux 51 ans et plus?",
+     "o": [
+      "100 UI",
+      "400 UI",
+      "4 000 UI"
+     ],
+     "a": 1,
+     "w": "400 UI (10 µg)."
+    },
+    {
+     "q": "Qu’est-ce qui réduit la production de vitamine D par la peau?",
+     "o": [
+      "La saison et les nuages",
+      "Boire de l’eau",
+      "Faire du sport"
+     ],
+     "a": 0,
+     "w": "Saison, nuages, smog, écran solaire, âge."
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-danger",
+   "date": "2026-12-14",
+   "prio": 1,
+   "cat": "Cuisine",
+   "t": "La zone de danger : entre 4 °C et 60 °C",
+   "s": "Où les bactéries se multiplient",
+   "maj": "Selon Santé Canada",
+   "pic": "loupe",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/conseils-generaux-salubrite/conseils-salubrite-restes-alimentaires.html",
+    "https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/conservation-aliments/temperatures-conservation"
+   ],
+   "cards": [
+    {
+     "big": "4–60 °C",
+     "b": "Entre 4 °C et 60 °C, les bactéries nocives se multiplient rapidement et peuvent produire des toxines. Garde le froid à 4 °C ou moins, et le chaud à 60 °C ou plus."
+    },
+    {
+     "h": "La règle des deux heures",
+     "b": "Santé Canada dit de jeter les aliments cuits laissés plus de deux heures à la température ambiante."
+    },
+    {
+     "h": "Les restes",
+     "b": "Mets-les au frigo sans tarder, dans des contenants peu profonds pour qu’ils refroidissent vite. Mange-les en deux ou trois jours, ou congèle-les."
+    },
+    {
+     "h": "Réchauffer, pas risquer",
+     "b": "Chauffe les restes à 74 °C à cœur, vérifié au thermomètre numérique. Attention : la cuisson n’élimine pas toujours toutes les bactéries ou leurs toxines."
+    },
+    {
+     "q": "Quelle est la zone de danger?",
+     "o": [
+      "0 à 10 °C",
+      "4 à 60 °C",
+      "60 à 100 °C"
+     ],
+     "a": 1,
+     "w": "Entre 4 et 60 °C, les bactéries se multiplient vite."
+    },
+    {
+     "q": "Combien de temps peut rester un plat cuit à la température ambiante?",
+     "o": [
+      "Une nuit",
+      "Pas plus de deux heures",
+      "Quatre heures"
+     ],
+     "a": 1,
+     "w": "Au-delà de deux heures, Santé Canada dit de le jeter."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261214-danger.jpg",
+     "c": "Photo : armigeress · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-passeport",
+   "date": "2026-12-14",
+   "prio": 1,
+   "cat": "Voyage",
+   "t": "Passeport : le piège de la date d’expiration",
+   "s": "Valide combien de temps après ton retour?",
+   "maj": "Selon CAA-Québec et Canada.ca",
+   "pic": "cle",
+   "src": [
+    "https://www.caaquebec.com/fr/conseils/preparer-un-voyage/renouvellement-passeport-devez-savoir",
+    "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/passeports-canadiens/centre-aide/informations-voyages.html"
+   ],
+   "cards": [
+    {
+     "h": "5 ou 10 ans",
+     "b": "Un passeport canadien d’adulte est valide 5 ou 10 ans, selon la version choisie."
+    },
+    {
+     "big": "6 mois",
+     "b": "Beaucoup de pays exigent que ton passeport soit valide au moins six mois après la date de ton retour. Chaque pays a ses règles : vérifie sur voyage.gc.ca."
+    },
+    {
+     "h": "Le conseil officiel",
+     "b": "Le gouvernement du Canada déconseille de voyager avec un passeport qui expire pendant le voyage ou peu après le retour. Certains pays refusent l’entrée dans ce cas."
+    },
+    {
+     "h": "Prévois du temps",
+     "b": "Par la poste, compte 20 jours ouvrables ou plus pour un renouvellement. En personne, environ 10 jours ouvrables. Vérifie les délais actuels avant de demander."
+    },
+    {
+     "q": "Selon CAA-Québec, quelle règle appliquent beaucoup de pays?",
+     "o": [
+      "Passeport valide 6 mois après le retour",
+      "Passeport neuf obligatoire",
+      "Visa de 6 mois"
+     ],
+     "a": 0,
+     "w": "Valide au moins six mois après le retour."
+    },
+    {
+     "q": "Où vérifier les règles d’entrée de ton pays de destination?",
+     "o": [
+      "voyage.gc.ca",
+      "Sur les réseaux sociaux",
+      "À l’aéroport seulement"
+     ],
+     "a": 0,
+     "w": "Le site officiel voyage.gc.ca."
+    }
+   ]
+  },
+  {
+   "id": "d-20261214-casse",
+   "date": "2026-12-14",
+   "prio": 1,
+   "cat": "Culture",
+   "t": "Casse-Noisette : un flop devenu la tradition de Noël",
+   "s": "Décembre 1892, Saint-Pétersbourg",
+   "maj": "Fun fact",
+   "pic": "lune",
+   "src": [
+    "https://www.history.com/articles/nutcracker-ballet-origins-tchaikovsky-christmas",
+    "https://ebsco.com/research-starters/history/first-performance-tchaikovskys-nutcracker"
+   ],
+   "cards": [
+    {
+     "h": "Une première fraîchement accueillie",
+     "b": "Le ballet est créé en décembre 1892 au théâtre Mariinsky de Saint-Pétersbourg. Les critiques sont surtout défavorables : Tchaikovsky écrit que les journaux l’ont « injurié cruellement »."
+    },
+    {
+     "h": "Une équipe en coulisses",
+     "b": "Tchaikovsky signe la musique. Marius Petipa, malade, cède la chorégraphie à son assistant Lev Ivanov. L’histoire vient du conte d’E.T.A. Hoffmann (1816), adapté par Alexandre Dumas."
+    },
+    {
+     "h": "Le virage américain",
+     "b": "En 1944, le San Francisco Ballet monte la première production complète aux États-Unis et lance une tradition annuelle. En 1954, la version de George Balanchine la popularise."
+    },
+    {
+     "h": "Un succès télévisé",
+     "b": "Une version abrégée de Balanchine passe à la télé en 1957. Aujourd’hui, le ballet est un incontournable de la période des Fêtes."
+    },
+    {
+     "q": "Comment la première de 1892 a-t-elle été accueillie?",
+     "o": [
+      "Triomphe immédiat",
+      "Plutôt mal par la critique",
+      "Interdite par le tsar"
+     ],
+     "a": 1,
+     "w": "Critiques surtout défavorables."
+    },
+    {
+     "q": "Quelle troupe a lancé la tradition américaine en 1944?",
+     "o": [
+      "San Francisco Ballet",
+      "Royal Ballet",
+      "Bolchoï"
+     ],
+     "a": 0,
+     "w": "La première production complète aux États-Unis."
     }
    ]
   }
