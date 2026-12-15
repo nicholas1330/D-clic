@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -3076,6 +3076,586 @@
      ],
      "a": 0,
      "w": "La première production complète aux États-Unis."
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-auspost",
+   "date": "2026-12-15",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Australia Post : 5,3 millions de personnes touchées par un piratage",
+   "s": "Clients et employés, sans données bancaires",
+   "maj": "À jour : 15 déc. 2026",
+   "pic": "courriel",
+   "src": [
+    "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/amp/",
+    "https://www.securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html"
+   ],
+   "cards": [
+    {
+     "big": "5,3 M",
+     "b": "Australia Post a confirmé un accès non autorisé à des données : environ 5 millions de clients et 335 000 employés actuels et anciens. L’incident a été repéré le 4 décembre, selon SecurityWeek."
+    },
+    {
+     "h": "Les données des clients",
+     "b": "Nom, adresse et courriel. C’est peu, mais suffisant pour alimenter l’hameçonnage ciblé, surtout en pleine période des colis de Noël."
+    },
+    {
+     "h": "Les données des employés",
+     "b": "Nom, adresse, courriel, téléphone et date de naissance, et dans certains cas le salaire et le nom de la caisse de retraite."
+    },
+    {
+     "h": "Ce qui n’a pas fuité",
+     "b": "Selon l’entreprise, ni coordonnées bancaires ou de carte de crédit, ni pièces d’identité comme les numéros fiscaux, passeports ou permis de conduire."
+    },
+    {
+     "h": "Ce qu’on ne sait pas",
+     "b": "Les articles lus ne disent pas comment les pirates sont entrés ni qui est responsable. L’entreprise affirme que l’incident est maîtrisé et que ses 4 000 bureaux de poste fonctionnent normalement."
+    },
+    {
+     "q": "Combien de personnes sont touchées au total?",
+     "o": [
+      "Environ 5,3 millions",
+      "Environ 335 000",
+      "Environ 50 millions"
+     ],
+     "a": 0,
+     "w": "Environ 5 millions de clients et 335 000 employés."
+    },
+    {
+     "q": "Quelle donnée n’est PAS touchée, selon l’entreprise?",
+     "o": [
+      "Le courriel des clients",
+      "Les coordonnées bancaires",
+      "L’adresse des clients"
+     ],
+     "a": 1,
+     "w": "Aucune coordonnée bancaire ou de carte de crédit."
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-adoption",
+   "date": "2026-12-15",
+   "prio": 2,
+   "cat": "Actualité",
+   "t": "Assurance-emploi : une nouvelle prestation de 15 semaines pour l’adoption",
+   "s": "En vigueur depuis le 13 décembre",
+   "maj": "À jour : 15 déc. 2026",
+   "pic": "double",
+   "src": [
+    "https://www.cp24.com/news/canada/2026/12/10/federal-government-expanding-ei-benefits-for-parents-choosing-adoption-or-surrogacy/",
+    "https://www.hrreporter.com/focus-areas/payroll/new-ei-adoption-benefit-takes-effect-dec-13/395280"
+   ],
+   "cards": [
+    {
+     "big": "15 sem.",
+     "b": "Depuis le 13 décembre, les parents qui adoptent ou ont recours à une mère porteuse ont droit à 15 semaines de prestations d’assurance-emploi. Une seule personne peut les prendre, ou deux peuvent se les partager."
+    },
+    {
+     "h": "Combien ça paie",
+     "b": "55 % de la rémunération hebdomadaire moyenne assurable, jusqu’au maximum hebdomadaire. Selon HR Reporter, qui ne donne pas le montant du maximum."
+    },
+    {
+     "h": "Qui y a droit",
+     "b": "Les employés, les travailleurs autonomes inscrits aux prestations spéciales de l’assurance-emploi et les pêcheurs autonomes. La prestation couvre les adoptions et arrivées par mère porteuse à partir du 13 décembre."
+    },
+    {
+     "h": "Au Québec",
+     "b": "Les résidents du Québec reçoivent des prestations d’adoption par le Régime québécois d’assurance parentale (RQAP), pas par l’assurance-emploi."
+    },
+    {
+     "h": "L’ampleur",
+     "b": "Environ 1 700 familles canadiennes devraient en bénéficier chaque année, selon le gouvernement fédéral. Les parents qui adoptent ou ont recours à une mère porteuse obtiennent ainsi autant de semaines que ceux qui donnent naissance."
+    },
+    {
+     "q": "Combien de semaines la nouvelle prestation offre-t-elle?",
+     "o": [
+      "8",
+      "15",
+      "35"
+     ],
+     "a": 1,
+     "w": "Quinze semaines, partageables entre deux parents."
+    },
+    {
+     "q": "Qui reçoit les prestations d’adoption au Québec?",
+     "o": [
+      "L’assurance-emploi",
+      "Le RQAP",
+      "L’ARC"
+     ],
+     "a": 1,
+     "w": "Les résidents du Québec relèvent du RQAP."
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-louisiane",
+   "date": "2026-12-15",
+   "prio": 2,
+   "cat": "Politique",
+   "t": "Louisiane : les républicains gagnent les deux dernières courses du Congrès",
+   "s": "Fin des élections américaines de mi-mandat",
+   "maj": "À jour : 15 déc. 2026",
+   "pic": "hemi",
+   "src": [
+    "https://hurriyetdailynews.com/republicans-win-final-runoffs-to-cap-us-midterms-results-230474",
+    "https://wafb.com/2026/12/13/louisiana-runoff-election-results-6th-congressional-district-central-mayor/"
+   ],
+   "cards": [
+    {
+     "h": "Le contexte",
+     "b": "Le 12 décembre, deux seconds tours pour la Chambre des représentants avaient lieu en Louisiane. C’étaient les dernières courses du Congrès des élections de mi-mandat américaines de 2026."
+    },
+    {
+     "h": "6e district",
+     "b": "Le sénateur d’État républicain Blake Miguez l’emporte sur la démocrate Chauna Banks, selon les projections. Il succède au démocrate Cleo Fields, qui n’a pas brigué un mandat dans le district redessiné."
+    },
+    {
+     "h": "5e district",
+     "b": "Le républicain Gabe Firment bat le démocrate Pat Moore. Il remplace Julia Letlow, élue au Sénat américain."
+    },
+    {
+     "h": "Le bilan",
+     "b": "Les républicains gagnent les deux sièges, soit un gain net d’un siège pour eux en Louisiane. Ce sont des projections et non des résultats certifiés."
+    },
+    {
+     "h": "Ce qu’on ne sait pas encore",
+     "b": "Les articles lus ne donnent ni le total final de la Chambre, ni les marges de victoire. Pour les résultats officiels, il faut attendre la certification par le Secrétaire d’État de la Louisiane."
+    },
+    {
+     "q": "Combien de courses du Congrès se sont jouées le 12 décembre?",
+     "o": [
+      "Deux",
+      "Cinq",
+      "Cent"
+     ],
+     "a": 0,
+     "w": "Deux seconds tours pour la Chambre."
+    },
+    {
+     "q": "Qui a gagné le 6e district, selon les projections?",
+     "o": [
+      "Blake Miguez (républicain)",
+      "Chauna Banks (démocrate)",
+      "Gabe Firment (républicain)"
+     ],
+     "a": 0,
+     "w": "Blake Miguez a battu Chauna Banks."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261215-louisiane.jpg",
+     "c": "Photo : colros · CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-venera",
+   "date": "2026-12-15",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "15 décembre 1970 : Venera 7 se pose sur Vénus",
+   "s": "Premier atterrissage en douceur sur une autre planète",
+   "maj": "Anniversaire, 15 décembre",
+   "pic": "lune",
+   "src": [
+    "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-15-1970-venera-7-lands-on-venus/",
+    "https://blog.sciencemuseum.org.uk/how-to-land-on-venus/"
+   ],
+   "cards": [
+    {
+     "big": "1970",
+     "b": "Le 15 décembre 1970, la sonde soviétique Venera 7 se pose sur Vénus. C’est le premier atterrissage en douceur d’un engin sur une autre planète."
+    },
+    {
+     "h": "Un atterrissage qui tourne mal",
+     "b": "Son parachute a lâché pendant la descente. La sonde a touché le sol en chute libre et a basculé sur le côté."
+    },
+    {
+     "h": "Un signal faible mais réel",
+     "b": "Venera 7 a transmis pendant 23 minutes à la surface avant l’épuisement de ses batteries. Les ingénieurs ne l’ont réalisé qu’après avoir réanalysé les enregistrements."
+    },
+    {
+     "h": "Un enfer",
+     "b": "Ses instruments ont mesuré environ 465 °C au sol. La pression en surface est d’environ 90 fois celle de la Terre, selon les données des missions vers Vénus."
+    },
+    {
+     "h": "Les précurseurs",
+     "b": "Venera 3 avait atteint la surface avant, mais s’était détruite à l’impact. Venera 7 a été lancée le 17 août 1970."
+    },
+    {
+     "q": "Quelle température Venera 7 a-t-elle mesurée au sol?",
+     "o": [
+      "Environ 465 °C",
+      "Environ 50 °C",
+      "Environ −100 °C"
+     ],
+     "a": 0,
+     "w": "Environ 465 °C."
+    },
+    {
+     "q": "Pourquoi l’atterrissage a-t-il mal tourné?",
+     "o": [
+      "Le parachute a lâché",
+      "Le carburant s’est épuisé",
+      "Un orage de poussière"
+     ],
+     "a": 0,
+     "w": "Le parachute a failli pendant la descente."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261215-venera.jpg",
+     "c": "Photo : NASA Goddard Photo and Video · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-micro",
+   "date": "2026-12-15",
+   "prio": 1,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne un four à micro-ondes",
+   "s": "Pas de radioactivité, mais des brûlures",
+   "maj": "Explication de fond",
+   "pic": "cle",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/securite-et-risque-pour-sante/radiation/sources-rayonnements-quotidien/fours-micro-ondes.html",
+    "https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens"
+   ],
+   "cards": [
+    {
+     "h": "Le principe",
+     "b": "Un four à micro-ondes produit de l’énergie électromagnétique de radiofréquence. Elle fait tourner les molécules d’eau dans les aliments, et la friction produit de la chaleur."
+    },
+    {
+     "h": "Pas radioactif",
+     "b": "Les micro-ondes ne sont pas des rayons X. Elles ne rendent ni les aliments ni le four radioactifs, et disparaissent dès que l’appareil s’éteint."
+    },
+    {
+     "h": "Un système de sécurité",
+     "b": "Des verrous de sécurité arrêtent le four quand la porte s’ouvre. Si la porte est brisée ou modifiée, l’appareil peut laisser fuir des micro-ondes que l’on ne voit ni ne sent."
+    },
+    {
+     "h": "Le vrai danger",
+     "b": "Selon l’EPA, la plupart des blessures viennent de brûlures causées par des aliments ou liquides surchauffés."
+    },
+    {
+     "h": "Les bons réflexes",
+     "b": "N’utilise pas un four dont la porte est tordue ou ne ferme pas. Ne désactive jamais le verrou. Garde la porte et les joints propres."
+    },
+    {
+     "q": "Comment un four à micro-ondes chauffe-t-il les aliments?",
+     "o": [
+      "En faisant tourner les molécules d’eau",
+      "Avec des flammes cachées",
+      "En rendant la nourriture radioactive"
+     ],
+     "a": 0,
+     "w": "La friction des molécules d’eau produit la chaleur."
+    },
+    {
+     "q": "Que faire si la porte est tordue?",
+     "o": [
+      "L’utiliser quand même",
+      "Ne pas utiliser le four",
+      "La frapper"
+     ],
+     "a": 1,
+     "w": "Ne pas l’utiliser et le faire inspecter."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261215-micro.jpg",
+     "c": "Photo : williamskitchenbath · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-derapage",
+   "date": "2026-12-15",
+   "prio": 1,
+   "cat": "Auto",
+   "t": "Voiture qui dérape : les bons réflexes",
+   "s": "Regarde où tu veux aller",
+   "maj": "Selon CAA-Québec et CCHST",
+   "pic": "verglas",
+   "src": [
+    "https://www.caaquebec.com/fr/conseils/se-deplacer-sur-les-routes/conduire-sur-des-routes-glacees-un-art-a-maitriser",
+    "https://www.cchst.ca/oshanswers/safety_haz/drive/icesnow.pdf"
+   ],
+   "cards": [
+    {
+     "h": "Reste calme",
+     "b": "En cas de dérapage, ne panique pas. Lève le pied de l’accélérateur et fais des gestes doux, au volant comme aux freins."
+    },
+    {
+     "h": "Regarde la sortie",
+     "b": "Regarde et braque là où tu veux aller, pas l’obstacle à éviter. Si tu perds le contrôle, dirige-toi vers l’accotement, sans finir dans le fossé."
+    },
+    {
+     "h": "La distance",
+     "b": "Selon le CCHST, à 60 km/h il faut environ 45 m pour s’arrêter sur chaussée sèche, contre environ 80 m sur la glace. CAA-Québec conseille de 3 à 6 secondes entre toi et le véhicule devant."
+    },
+    {
+     "h": "Éteins le régulateur",
+     "b": "Désactive le régulateur de vitesse sur chaussée glissante : il peut empêcher l’auto de ralentir pendant un dérapage."
+    },
+    {
+     "h": "La 4 roues motrices",
+     "b": "Elle aide à repérer et corriger une perte d’adhérence à l’accélération, mais elle n’empêche pas les dérapages et ne raccourcit pas le freinage."
+    },
+    {
+     "q": "Où faut-il regarder pendant un dérapage?",
+     "o": [
+      "L’obstacle",
+      "Là où l’on veut aller",
+      "Le tableau de bord"
+     ],
+     "a": 1,
+     "w": "On regarde et on dirige vers là où l’on veut aller."
+    },
+    {
+     "q": "Que fait la 4 roues motrices au freinage?",
+     "o": [
+      "Le raccourcit beaucoup",
+      "Ne le raccourcit pas",
+      "L’annule"
+     ],
+     "a": 1,
+     "w": "Elle ne raccourcit pas la distance de freinage."
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-solstice",
+   "date": "2026-12-15",
+   "prio": 1,
+   "cat": "Science",
+   "t": "Solstice d’hiver : pourquoi le coucher le plus tôt vient avant",
+   "s": "Le jour le plus court n’est pas le plus sombre le soir",
+   "maj": "Explication de fond",
+   "pic": "soleil",
+   "src": [
+    "https://calendriersolaire.com/a/jour-plus-court-coucher-plus-tot-lever-plus-tard",
+    "https://www.meteomedia.com/fr/nouvelles/meteo/saisons/voici-pourquoi-le-solstice-dhiver-est-toujours-une-bonne-nouvelle?cref=brand"
+   ],
+   "cards": [
+    {
+     "h": "Un détail étonnant",
+     "b": "Le solstice d’hiver (vers le 21 décembre) est le jour le plus court de l’année. Mais le coucher de soleil le plus tôt a lieu avant, et le lever le plus tard après."
+    },
+    {
+     "h": "Pourquoi",
+     "b": "L’inclinaison de l’axe de la Terre (23,5°) et son orbite elliptique décalent un peu chaque jour l’heure du midi solaire. C’est l’équation du temps, qui varie jusqu’à environ 16 minutes dans l’année."
+    },
+    {
+     "h": "Deux effets qui se battent",
+     "b": "En décembre, le midi solaire arrive de plus en plus tard, alors que les jours raccourcissent. Les deux effets s’annulent à peu près avant le solstice : c’est là que le coucher est le plus tôt."
+    },
+    {
+     "h": "Chez nous",
+     "b": "À Montréal, selon MétéoMédia, le coucher le plus tôt tombe vers le 9 décembre et le lever le plus tard vers le 5 janvier. Les jours gagnent environ 4 minutes d’ici la fin décembre, et environ une heure à la fin janvier."
+    },
+    {
+     "q": "Quand tombe le coucher de soleil le plus tôt?",
+     "o": [
+      "Avant le solstice",
+      "Le jour du solstice",
+      "Après le solstice"
+     ],
+     "a": 0,
+     "w": "Avant, car le midi solaire se décale."
+    },
+    {
+     "q": "Quelle inclinaison a l’axe de la Terre?",
+     "o": [
+      "10°",
+      "23,5°",
+      "45°"
+     ],
+     "a": 1,
+     "w": "23,5°, ce qui explique les saisons."
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-carte",
+   "date": "2026-12-15",
+   "prio": 1,
+   "cat": "Argent",
+   "t": "Carte de crédit : la période de grâce de 21 jours",
+   "s": "Payer le solde au complet évite les intérêts",
+   "maj": "Selon l’ACFC",
+   "pic": "courbe",
+   "src": [
+    "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/fonctionne-carte-credit.html",
+    "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/regler-carte-credit.html"
+   ],
+   "cards": [
+    {
+     "big": "21 jours",
+     "b": "Les institutions sous réglementation fédérale doivent accorder au moins 21 jours de période de grâce, qui commence le dernier jour de ta période de facturation."
+    },
+    {
+     "h": "Payer au complet",
+     "b": "Si tu paies le solde complet avant la date d’échéance, tu ne paies pas d’intérêts sur tes achats. Sinon, les intérêts courent depuis la date de l’achat."
+    },
+    {
+     "h": "Les avances de fonds",
+     "b": "Aucune période de grâce : les intérêts s’appliquent dès la date de l’opération. Exemple de l’ACFC : environ 19 % pour les achats et 22 % pour les avances."
+    },
+    {
+     "h": "Le piège du minimum",
+     "b": "Un solde de 2 000 $ à 18 % payé au minimum prend 3 ans et 11 mois à rembourser et coûte 793 $ d’intérêts, selon l’exemple de l’ACFC."
+    },
+    {
+     "h": "Et si tu es en retard?",
+     "b": "Ton taux peut monter, ton dossier de crédit en souffrir, tu peux perdre un taux promotionnel, et l’émetteur peut annuler la carte."
+    },
+    {
+     "q": "Combien de jours de période de grâce minimum au fédéral?",
+     "o": [
+      "7",
+      "21",
+      "60"
+     ],
+     "a": 1,
+     "w": "Au moins 21 jours."
+    },
+    {
+     "q": "Une avance de fonds a-t-elle une période de grâce?",
+     "o": [
+      "Oui, 21 jours",
+      "Non : intérêts dès l’opération",
+      "Oui, 60 jours"
+     ],
+     "a": 1,
+     "w": "Les intérêts courent dès la date de l’opération."
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-loger",
+   "date": "2026-12-15",
+   "prio": 1,
+   "cat": "Québec",
+   "t": "Évictions : le moratoire sur les « rénovictions » prolongé de deux ans",
+   "s": "Projet de loi 2, adopté à l’unanimité",
+   "maj": "À jour : 15 déc. 2026",
+   "pic": "loi",
+   "src": [
+    "https://www.noovo.info/fils-de-presse/article/le-projet-de-loi-qui-prolonge-le-moratoire-sur-les-evictions-est-adopte-a-lunanimite/",
+    "https://www.quebec.ca/nouvelles/actualites/details/habitation-quebec-depose-un-projet-de-loi-pour-prolonger-le-moratoire-sur-les-evictions-73351"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui a été adopté",
+     "b": "Le 11 décembre, l’Assemblée nationale a adopté à l’unanimité le projet de loi 2, présenté par la ministre de l’Habitation, Elsie Lefebvre. Il prolonge de deux ans le moratoire sur certaines évictions."
+    },
+    {
+     "h": "Ce qui est interdit",
+     "b": "Un propriétaire ne peut pas évincer un locataire pour subdiviser le logement, l’agrandir substantiellement ou en changer l’affectation. Les avis reçus dans les jours avant l’adoption sont sans effet, selon Noovo."
+    },
+    {
+     "h": "Jusqu’à quand",
+     "b": "Jusqu’en 2029. Le moratoire existe depuis juin 2024 et devait prendre fin à l’été 2027, ou plus tôt si le taux d’inoccupation atteignait 3 % dans les grands centres."
+    },
+    {
+     "h": "Le taux d’inoccupation",
+     "b": "Celui publié en décembre 2026 ne peut pas y mettre fin sans décret. Le mécanisme habituel s’appliquera aux taux publiés en 2027 et 2028."
+    },
+    {
+     "h": "Le débat",
+     "b": "Québec solidaire avait déposé son propre projet de loi la veille, avec une interdiction des évictions en hiver, absente de la version du gouvernement. La protection permanente des locataires aînés dans le Code civil reste inchangée."
+    },
+    {
+     "q": "Que prolonge le projet de loi 2?",
+     "o": [
+      "Un moratoire sur certaines évictions",
+      "Le gel des loyers",
+      "La durée des baux"
+     ],
+     "a": 0,
+     "w": "Le moratoire sur certaines évictions."
+    },
+    {
+     "q": "Comment le projet de loi a-t-il été adopté?",
+     "o": [
+      "À l’unanimité",
+      "De justesse",
+      "Sous bâillon"
+     ],
+     "a": 0,
+     "w": "À l’unanimité, le 11 décembre."
+    }
+   ]
+  },
+  {
+   "id": "d-20261215-antarctique",
+   "date": "2026-12-15",
+   "prio": 1,
+   "cat": "Monde",
+   "t": "Le traité qui protège l’Antarctique, signé en 1959",
+   "s": "12 pays, 57 aujourd’hui",
+   "maj": "Explication de fond",
+   "pic": "hemi",
+   "src": [
+    "https://ebsco.com/research-starters/military-history-and-science/antarctic-treaty-1959",
+    "https://www.nti.org/learn/treaties-and-regimes/antarctic-treaty/"
+   ],
+   "cards": [
+    {
+     "big": "1959",
+     "b": "Le Traité sur l’Antarctique est ouvert à la signature le 1er décembre 1959. Douze pays le signent à l’origine, dont l’Argentine, l’Australie, le Chili, la France, le Japon, la Norvège, l’URSS, le Royaume-Uni et les États-Unis."
+    },
+    {
+     "h": "Usage pacifique",
+     "b": "Le continent ne doit servir qu’à des fins pacifiques. Bases militaires et essais d’armes sont interdits, sauf soutien militaire à la recherche scientifique. Les explosions nucléaires et le dépôt de déchets radioactifs aussi."
+    },
+    {
+     "h": "La science d’abord",
+     "b": "La liberté de recherche scientifique et l’échange d’information et de chercheurs sont garantis. Des observateurs désignés peuvent inspecter toute station ou tout navire."
+    },
+    {
+     "h": "Les revendications gelées",
+     "b": "Selon NTI, les revendications territoriales existantes sont gelées : le traité ne les renie pas, mais en interdit de nouvelles. Il couvre la zone au sud du 60e parallèle sud."
+    },
+    {
+     "h": "Aujourd’hui",
+     "b": "Le traité est entré en vigueur le 23 juin 1961. On compte 57 parties, dont 29 « parties consultatives » qui votent."
+    },
+    {
+     "q": "Au sud de quelle latitude s’applique le traité?",
+     "o": [
+      "60° S",
+      "30° S",
+      "90° S"
+     ],
+     "a": 0,
+     "w": "Au sud du 60e parallèle sud."
+    },
+    {
+     "q": "Que dit le traité des nouvelles revendications territoriales?",
+     "o": [
+      "Elles sont permises",
+      "Elles sont interdites",
+      "Elles sont obligatoires"
+     ],
+     "a": 1,
+     "w": "Les anciennes sont gelées, les nouvelles interdites."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261215-antarctique.jpg",
+     "c": "Photo : NASA Goddard Photo and Video · CC BY 2.0"
     }
    ]
   }
