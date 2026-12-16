@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -3656,6 +3656,596 @@
     {
      "f": "img/d-20261215-antarctique.jpg",
      "c": "Photo : NASA Goddard Photo and Video · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-ipc",
+   "date": "2026-12-16",
+   "prio": 3,
+   "cat": "Argent",
+   "t": "Inflation au Canada : 2,4 % en novembre, contre 3,1 % en octobre",
+   "s": "L’essence tire les prix vers le bas",
+   "maj": "À jour : 16 déc. 2026",
+   "pic": "courbe",
+   "src": [
+    "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+    "https://economics.td.com/ca-cpi"
+   ],
+   "cards": [
+    {
+     "big": "2,4 %",
+     "b": "Selon Statistique Canada, l’indice des prix à la consommation a augmenté de 2,4 % en novembre sur un an, contre 3,1 % en octobre. Les prix ont reculé de 0,6 % en un mois, la plus forte baisse mensuelle depuis décembre 2022."
+    },
+    {
+     "h": "L’essence",
+     "b": "Les prix de l’essence ont chuté de 13,6 % en un mois. Ils restent 11,1 % plus élevés qu’il y a un an, contre 30,9 % en octobre. Sans l’essence, l’inflation est de 2,0 %."
+    },
+    {
+     "h": "Ce qui coûte plus ou moins",
+     "b": "Épicerie : +1,5 %. Logement : +1,4 %. Transport aérien : +26,0 %. L’inflation a ralenti dans toutes les provinces."
+    },
+    {
+     "h": "Les mesures de fond",
+     "b": "Selon TD Économie, les indicateurs de l’inflation de base (IPC-tronqué 1,7 %, IPCX 1,8 %) sont sous la cible de 2 %."
+    },
+    {
+     "h": "Et la Banque du Canada?",
+     "b": "Elle a relevé son taux directeur le 9 décembre. TD s’attend à une hausse temporaire de l’inflation de base dans les prochains mois, mais à un taux inchangé en 2027. C’est une prévision, pas un fait."
+    },
+    {
+     "q": "Quelle est l’inflation annuelle de novembre 2026?",
+     "o": [
+      "2,4 %",
+      "3,1 %",
+      "1,7 %"
+     ],
+     "a": 0,
+     "w": "2,4 %, contre 3,1 % en octobre."
+    },
+    {
+     "q": "Qu’est-ce qui a le plus tiré l’inflation vers le bas?",
+     "o": [
+      "L’essence",
+      "Les loyers",
+      "Le transport aérien"
+     ],
+     "a": 0,
+     "w": "L’essence a baissé de 13,6 % en un mois."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261216-ipc.jpg",
+     "c": "Photo : qmnonic · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-treve",
+   "date": "2026-12-16",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Russie : trois trêves de 48 heures annoncées pour les Fêtes",
+   "s": "Conditionnelles à ce que l’Ukraine fasse de même",
+   "maj": "À jour : 16 déc. 2026",
+   "pic": "double",
+   "src": [
+    "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/",
+    "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 14 décembre, le ministère russe de la Défense a annoncé, sur ordre de Vladimir Poutine, trois trêves de 48 heures : du 24 au 26 décembre, du 31 décembre au 2 janvier, et du 6 au 8 janvier (Noël orthodoxe)."
+    },
+    {
+     "h": "Ce que ça couvre",
+     "b": "Pas de frappes d’artillerie, de missiles, d’armes de précision à longue portée ni de drones sur l’Ukraine. Moscou demande à Kyïv d’en faire autant et prévient qu’il répliquera sinon."
+    },
+    {
+     "h": "Le rôle de Trump",
+     "b": "Donald Trump dit que Poutine a accepté deux trêves, pour le Nouvel An et le Noël orthodoxe, et que celle du 24 au 26 était « envisagée par les deux parties ». Kirill Dmitriev parle d’une décision prise à la demande de Trump."
+    },
+    {
+     "h": "La réaction ukrainienne",
+     "b": "Volodymyr Zelensky a dit appuyer les trêves proposées et souhaiter qu’on évite de retourner à la guerre ensuite. Kyïv n’avait pas réagi tout de suite à l’annonce russe, selon l’AP."
+    },
+    {
+     "h": "Ce que ça n’est pas",
+     "b": "Ce n’est pas un cessez-le-feu permanent : ce sont des pauses ponctuelles, qui ne tiennent que si les deux camps les respectent."
+    },
+    {
+     "q": "Combien de trêves la Russie a-t-elle annoncées?",
+     "o": [
+      "Une",
+      "Trois",
+      "Dix"
+     ],
+     "a": 1,
+     "w": "24-26 déc., 31 déc.-2 janv. et 6-8 janv."
+    },
+    {
+     "q": "À quelle condition les trêves s’appliquent-elles, selon Moscou?",
+     "o": [
+      "Que l’Ukraine fasse de même",
+      "Que l’ONU les surveille",
+      "Que l’OTAN se retire"
+     ],
+     "a": 0,
+     "w": "Moscou demande à Kyïv de cesser aussi ses frappes."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261216-treve.jpg",
+     "c": "Photo : President Of Ukraine · CC0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-apexx",
+   "date": "2026-12-16",
+   "prio": 2,
+   "cat": "Cyber",
+   "t": "Ryanair, Jet2 : une fuite chez un fournisseur de paiement touche 575 000 voyageurs",
+   "s": "APEXX, le maillon faible",
+   "maj": "À jour : 16 déc. 2026",
+   "pic": "cadenas",
+   "src": [
+    "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/amp/",
+    "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui est arrivé",
+     "b": "APEXX, un fournisseur britannique de services de paiement, a subi une intrusion. Ryanair, Jet2 et Virgin Atlantic ont confirmé que des données de clients ont été touchées. Ryanair écrit que l’incident s’est produit chez APEXX, pas dans ses systèmes."
+    },
+    {
+     "big": "575 000",
+     "b": "Environ 500 000 passagers de Ryanair, 75 000 de Jet2 et une centaine de Virgin Atlantic. Les données de Ryanair : noms, coordonnées et codes de réservation, sans information de paiement."
+    },
+    {
+     "h": "Les détails",
+     "b": "Chez Jet2, les coordonnées de paiement de 23 clients ont aussi été touchées, selon The Next Web. Ryanair situe l’accès non autorisé vers le 3 décembre. L’auteur de l’attaque n’est pas identifié."
+    },
+    {
+     "h": "Un cas séparé",
+     "b": "Wizz Air a détecté le 10 décembre un accès à des courriels et à des empreintes de mots de passe de comptes clients, sans cartes de paiement. L’entreprise demande de changer le mot de passe."
+    },
+    {
+     "h": "La leçon",
+     "b": "Le risque tiers : ta sécurité dépend de celle de tes fournisseurs. Reste prudent avec les faux courriels de la compagnie : Ryanair dit ne jamais demander un numéro de carte complet par courriel, texto ou téléphone."
+    },
+    {
+     "q": "Chez qui l’intrusion a-t-elle eu lieu?",
+     "o": [
+      "Chez APEXX, un fournisseur de paiement",
+      "Chez Ryanair directement",
+      "Chez Visa"
+     ],
+     "a": 0,
+     "w": "Chez APEXX, selon Ryanair."
+    },
+    {
+     "q": "Qu’est-ce que le risque tiers?",
+     "o": [
+      "Un virus à trois étapes",
+      "La sécurité qui dépend de celle des fournisseurs",
+      "Un type de carte"
+     ],
+     "a": 1,
+     "w": "Une brèche chez un fournisseur peut exposer les données de ses clients."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261216-apexx.jpg",
+     "c": "Photo : Aurelijus Valeiša · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-teaparty",
+   "date": "2026-12-16",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "16 décembre 1773 : la Boston Tea Party",
+   "s": "Environ 340 caisses de thé jetées à l’eau",
+   "maj": "Anniversaire, 16 décembre",
+   "pic": "votes",
+   "src": [
+    "https://masshist.org/features/boston-tea-party",
+    "https://home.nps.gov/articles/000/boston-tea-party-in-real-time.htm"
+   ],
+   "cards": [
+    {
+     "big": "1773",
+     "b": "Dans la nuit du 16 décembre 1773, des colons de Boston montent à bord de trois navires amarrés à Griffin’s Wharf, le Dartmouth, l’Eleanor et le Beaver, et jettent leur cargaison de thé dans le port."
+    },
+    {
+     "h": "Un thé qui dérange",
+     "b": "Environ 340 grandes caisses, soit environ 90 000 livres de thé de la Compagnie des Indes orientales. Le Tea Act de 1773 permettait à la compagnie de vendre son thé directement aux colonies, sans les droits habituels."
+    },
+    {
+     "h": "Un coup bien organisé",
+     "b": "Des colons déguisés en Autochtones, partis d’une assemblée à l’Old South Church, ont ouvert les caisses et les ont vidées à la mer. Les équipages n’ont opposé aucune résistance, et on a veillé à éviter d’autres dégâts."
+    },
+    {
+     "h": "La riposte",
+     "b": "Le Parlement britannique a adopté les lois dites « coercitives » ou « intolérables » : fermeture du port de Boston et garnison de milliers de soldats. Cette réaction a, selon la Massachusetts Historical Society, soudé l’opinion coloniale."
+    },
+    {
+     "q": "Que reprochaient surtout les colons au Tea Act?",
+     "o": [
+      "Un thé trop cher",
+      "Une taxation sans représentation",
+      "Un thé de mauvaise qualité"
+     ],
+     "a": 1,
+     "w": "Ils y voyaient un retour de l’enjeu de la taxation sans représentation."
+    },
+    {
+     "q": "Quelle fut la riposte britannique?",
+     "o": [
+      "Les lois coercitives",
+      "Une baisse du prix du thé",
+      "L’indépendance immédiate"
+     ],
+     "a": 0,
+     "w": "Fermeture du port de Boston et arrivée de soldats."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261216-teaparty.jpg",
+     "c": "Photo : Bob Linsdell · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-puce",
+   "date": "2026-12-16",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne la puce de ta carte (EMV)",
+   "s": "Un code unique à chaque transaction",
+   "maj": "Explication de fond",
+   "pic": "hash",
+   "src": [
+    "https://worldpay.com/insights/article/how-does-a-chip-card-work",
+    "https://bd.visa.com/dam/VCOM/Media%20Kits/PDF/EMV_Chip_Media_Fact_Sheet_FAQ.pdf"
+   ],
+   "cards": [
+    {
+     "h": "Avant : la piste magnétique",
+     "b": "La bande magnétique stocke des données sensibles en clair. Un skimmer pouvait les copier et fabriquer une fausse carte."
+    },
+    {
+     "h": "Après : un code à usage unique",
+     "b": "La puce génère un cryptogramme dynamique, unique à chaque transaction. Un code volé ne sert donc pas pour une transaction suivante, et ne permet pas de fabriquer une fausse carte."
+    },
+    {
+     "h": "Comment ça se passe",
+     "b": "Tu insères la carte. La puce et le terminal s’authentifient mutuellement, tu entres souvent un NIP, puis l’émetteur fait ses vérifications et approuve ou refuse."
+    },
+    {
+     "h": "Ça marche?",
+     "b": "Visa rapporte une baisse de 80 % des pertes par contrefaçon en magasin chez les commerçants passés à l’EMV, selon Worldpay. Mais la puce n’est pas à l’épreuve de la fraude."
+    },
+    {
+     "h": "D’où vient le nom",
+     "b": "EMV vient de Europay, MasterCard et Visa. Les cartes à puce ont aussi encore une bande magnétique, pour les terminaux qui n’ont pas l’EMV."
+    },
+    {
+     "q": "Qu’est-ce que la puce génère à chaque transaction?",
+     "o": [
+      "Un code unique",
+      "Un mot de passe fixe",
+      "Une photo"
+     ],
+     "a": 0,
+     "w": "Un cryptogramme dynamique à usage unique."
+    },
+    {
+     "q": "Que signifie EMV?",
+     "o": [
+      "Europay, MasterCard, Visa",
+      "Électronique, Mobile, Virtuel",
+      "Écran, Mémoire, Vérification"
+     ],
+     "a": 0,
+     "w": "Europay, MasterCard et Visa."
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-trou",
+   "date": "2026-12-16",
+   "prio": 1,
+   "cat": "Sport",
+   "t": "Pourquoi un trou de golf fait 4,25 pouces",
+   "s": "Une habitude de Musselburgh devenue norme",
+   "maj": "Fun fact",
+   "pic": "jauge",
+   "src": [
+    "https://www.golfmonthly.com/features/what-size-is-the-golf-hole-and-why",
+    "https://www.golflink.com/lifestyle/golf-hole-101-history-facts-everyone-should-know"
+   ],
+   "cards": [
+    {
+     "big": "4,25 po",
+     "b": "Le trou de golf mesure 4,25 pouces de diamètre, soit environ 10,8 cm. Cette norme date de 1891, quand le Royal and Ancient a rédigé ses premières règles nationales."
+    },
+    {
+     "h": "L’origine : Musselburgh",
+     "b": "En 1829, le club Royal Musselburgh a payé 1 £ au forgeron Robert Gay pour un outil servant à former le trou. On lui a donné 4,25 pouces, car les golfeurs étaient habitués à cette taille."
+    },
+    {
+     "h": "Le mythe du tuyau",
+     "b": "Selon Golf Monthly, on croit qu’un vieux tuyau de drainage de la même largeur a servi avant l’outil de Gay, mais aucun document ne le confirme."
+    },
+    {
+     "h": "Pas un choix scientifique",
+     "b": "La taille n’a pas été choisie pour une raison de conception : c’était une habitude locale devenue la norme. Avant l’intervention du R&A, certains parcours utilisaient d’autres tailles, jusqu’à six pouces."
+    },
+    {
+     "q": "Quel est le diamètre d’un trou de golf?",
+     "o": [
+      "4,25 pouces",
+      "6 pouces",
+      "3 pouces"
+     ],
+     "a": 0,
+     "w": "4,25 pouces, environ 10,8 cm."
+    },
+    {
+     "q": "Qui a normalisé cette taille en 1891?",
+     "o": [
+      "Le Royal and Ancient",
+      "La FIFA",
+      "Le CIO"
+     ],
+     "a": 0,
+     "w": "Le R&A, dans ses premières règles nationales."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261216-trou.jpg",
+     "c": "Photo : danperry.com · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-grippe",
+   "date": "2026-12-16",
+   "prio": 1,
+   "cat": "Santé",
+   "t": "Pourquoi se faire vacciner contre la grippe chaque année",
+   "s": "Les virus changent, la protection baisse",
+   "maj": "Selon l’ASPC",
+   "pic": "loupe",
+   "src": [
+    "https://www.canada.ca/fr/sante-publique/services/maladies/grippe-influenza/faites-vous-vacciner.html",
+    "https://www.gov.mb.ca/health/publichealth/factsheets/flu_vaccine.fr.pdf"
+   ],
+   "cards": [
+    {
+     "h": "Deux raisons",
+     "b": "Les souches de grippe changent d’une année à l’autre, donc le vaccin est mis à jour chaque saison. Et la protection du vaccin diminue avec le temps."
+    },
+    {
+     "h": "Qui, combien de doses",
+     "b": "Les adultes et les enfants de 9 ans et plus reçoivent une dose par an. Les enfants de 6 mois à moins de 9 ans jamais vaccinés en reçoivent deux, à au moins quatre semaines d’intervalle."
+    },
+    {
+     "h": "Quand",
+     "b": "À l’automne, idéalement avant le début de la saison. La protection complète prend environ deux semaines."
+    },
+    {
+     "h": "S’il y a un décalage",
+     "b": "Les souches en circulation peuvent changer pendant la fabrication du vaccin. La correspondance est alors imparfaite, mais la protection reste importante."
+    },
+    {
+     "h": "Ce qu’il ne fait pas",
+     "b": "Selon le Manitoba, le vaccin contre la grippe ne protège pas contre les rhumes ni contre la COVID-19."
+    },
+    {
+     "q": "Pourquoi faut-il se faire vacciner chaque année?",
+     "o": [
+      "Les souches changent et la protection baisse",
+      "Le vaccin est périmé en une semaine",
+      "C’est une loi"
+     ],
+     "a": 0,
+     "w": "Les virus changent et la protection diminue."
+    },
+    {
+     "q": "Combien de temps pour une protection complète?",
+     "o": [
+      "Environ 2 semaines",
+      "1 jour",
+      "3 mois"
+     ],
+     "a": 0,
+     "w": "Environ deux semaines."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261216-grippe.jpg",
+     "c": "Photo : Daniel Paquet · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-cuisson",
+   "date": "2026-12-16",
+   "prio": 1,
+   "cat": "Cuisine",
+   "t": "Températures de cuisson sécuritaires : le tableau à retenir",
+   "s": "Mesure au thermomètre, pas à l’œil",
+   "maj": "Selon Santé Canada",
+   "pic": "soleil",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/conseils-generaux-salubrite/temperatures-securitaires-cuisson-interne.html",
+    "https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/preparation-aliments-cuisson-securitaires/cuisson-temperatures-internes"
+   ],
+   "cards": [
+    {
+     "big": "71 °C",
+     "b": "Bœuf haché : 71 °C. Porc (haché, côtelettes, rôtis) : 71 °C. Jambon : 71 °C selon le Québec."
+    },
+    {
+     "h": "Volaille",
+     "b": "74 °C pour la volaille hachée, les morceaux et la farce. Volaille entière : 82 °C."
+    },
+    {
+     "h": "Poisson, œufs, restes",
+     "b": "Poisson : 70 °C. Plats à base d’œufs (omelettes, quiches) : 74 °C. Restes réchauffés : 74 °C."
+    },
+    {
+     "h": "Bien mesurer",
+     "b": "Insère le thermomètre au milieu de la partie la plus épaisse, loin de l’os et du gras. Lave-le après chaque usage."
+    },
+    {
+     "h": "Pas à l’apparence",
+     "b": "La couleur ne suffit pas : Québec.ca avertit de ne pas juger la cuisson à l’œil. Seul le thermomètre te dit si c’est cuit."
+    },
+    {
+     "q": "Quelle température pour le bœuf haché?",
+     "o": [
+      "60 °C",
+      "71 °C",
+      "90 °C"
+     ],
+     "a": 1,
+     "w": "71 °C."
+    },
+    {
+     "q": "Où insérer le thermomètre?",
+     "o": [
+      "Au milieu de la partie la plus épaisse",
+      "Contre l’os",
+      "Dans le gras"
+     ],
+     "a": 0,
+     "w": "Loin de l’os et du gras."
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-ramq",
+   "date": "2026-12-16",
+   "prio": 1,
+   "cat": "Voyage",
+   "t": "Voyager hors Québec : ce que la RAMQ couvre vraiment",
+   "s": "Le remboursement est partiel",
+   "maj": "Selon Québec.ca et l’AMF",
+   "pic": "cle",
+   "src": [
+    "https://www.quebec.ca/sante/systeme-et-services-de-sante/sejours-hors-du-quebec",
+    "https://www.lautorite.qc.ca/en/general-public/useful-links-and-frequently-asked-questions/travel-insurance-faq"
+   ],
+   "cards": [
+    {
+     "h": "Services couverts, remboursement partiel",
+     "b": "Avec ta carte RAMQ valide, tu peux recevoir des services couverts hors Québec, mais la RAMQ ne rembourse généralement qu’une partie des coûts. Elle rembourse aux tarifs du Québec."
+    },
+    {
+     "h": "Pourquoi une assurance privée",
+     "b": "Les soins coûtent cher dans des endroits comme les États-Unis ou l’Europe. Québec.ca recommande d’acheter une assurance privée avant de partir."
+    },
+    {
+     "h": "Les médicaments",
+     "b": "Le régime public d’assurance médicaments ne couvre généralement pas les médicaments achetés hors Québec, même lors d’une absence temporaire."
+    },
+    {
+     "h": "La règle des 183 jours",
+     "b": "Pour garder ta couverture, tu dois être présent au Québec au moins 183 jours par année. Avant une longue absence, contacte la RAMQ."
+    },
+    {
+     "h": "Un détail",
+     "b": "La page de Québec.ca a été mise à jour pour la dernière fois en 2021. Confirme les détails avec la RAMQ avant de partir."
+    },
+    {
+     "q": "Combien de jours par année faut-il être présent au Québec?",
+     "o": [
+      "183",
+      "90",
+      "300"
+     ],
+     "a": 0,
+     "w": "Au moins 183 jours."
+    },
+    {
+     "q": "Que recommande Québec.ca avant de partir?",
+     "o": [
+      "Acheter une assurance privée",
+      "Ne rien faire",
+      "Retirer sa carte"
+     ],
+     "a": 0,
+     "w": "Une assurance privée pour compléter la RAMQ."
+    }
+   ]
+  },
+  {
+   "id": "d-20261216-beethoven",
+   "date": "2026-12-16",
+   "prio": 1,
+   "cat": "Culture",
+   "t": "Beethoven : on ignore sa date de naissance",
+   "s": "Baptisé le 17 décembre 1770",
+   "maj": "Anniversaire, 16 décembre",
+   "pic": "lune",
+   "src": [
+    "https://classicfm.com/composers/beethoven/guides/beethoven-20-facts-about-great-composer",
+    "https://artsandculture.google.com/asset/beethoven-s-baptismal-entry/BAGoIupPtyN9tQ"
+   ],
+   "cards": [
+    {
+     "big": "1770",
+     "b": "Ludwig van Beethoven est né à Bonn, en Allemagne, en décembre 1770. Sa date de naissance exacte est inconnue."
+    },
+    {
+     "h": "Ce qu’on a",
+     "b": "Un registre de baptême daté du 17 décembre 1770, rédigé par le pasteur Peter Isbach. Il est conservé à la Beethoven-Haus de Bonn."
+    },
+    {
+     "h": "Pourquoi le 16",
+     "b": "Baptisé le 17, il est probablement né la veille, soit le 16 décembre, selon Classic FM. Google Arts & Culture parle du 16 ou du 17."
+    },
+    {
+     "h": "Un lieu qu’on visite",
+     "b": "Sa maison natale est aujourd’hui le musée Beethoven-Haus, à Bonn."
+    },
+    {
+     "q": "Qu’est-ce qui est daté du 17 décembre 1770?",
+     "o": [
+      "Son baptême",
+      "Sa mort",
+      "Sa première symphonie"
+     ],
+     "a": 0,
+     "w": "L’entrée du registre de baptême."
+    },
+    {
+     "q": "Où est né Beethoven?",
+     "o": [
+      "À Bonn",
+      "À Vienne",
+      "À Paris"
+     ],
+     "a": 0,
+     "w": "À Bonn, en Allemagne."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261216-beethoven.jpg",
+     "c": "Photo : Francisco Anzola · CC BY 2.0"
     }
    ]
   }
