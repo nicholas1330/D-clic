@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -4246,6 +4246,567 @@
     {
      "f": "img/d-20261216-beethoven.jpg",
      "c": "Photo : Francisco Anzola · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-trendmicro",
+   "date": "2026-12-17",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Trend Micro touché par NemesIIS : des données de partenaires volées",
+   "s": "NemesIIS : une faille de gravité 9,8 sur IIS",
+   "maj": "À jour : 17 déc. 2026",
+   "pic": "cadenas",
+   "src": [
+    "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "https://www.scworld.com/brief/trend-micro-confirms-data-breach-following-nemesiis-exploitation"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui est arrivé",
+     "b": "Trend Micro, une grande société de cybersécurité, confirme qu’un de ses serveurs IIS (Microsoft) a été attaqué par la faille NemesIIS. Les pirates ont volé des données du portail des partenaires."
+    },
+    {
+     "h": "Les données volées",
+     "b": "Noms, noms d’entreprises, courriels, noms d’utilisateur et mots de passe du portail des partenaires. Trend Micro a réinitialisé les mots de passe, n’a vu aucune connexion non autorisée et avise ses clients."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "Le nombre de clients touchés, la date de l’intrusion et la façon dont les mots de passe étaient stockés ne sont pas précisés. L’entreprise dit que ses produits, ses services et ses contrats ne sont pas touchés."
+    },
+    {
+     "big": "9,8 / 10",
+     "b": "C’est la gravité (CVSS) de NemesIIS. Microsoft l’a corrigée au Patch Tuesday du 8 décembre. Selon Huntress, au moins 3 395 serveurs de 3 066 organisations étaient touchés au 12 décembre. La CISA l’a ajoutée à sa liste des failles exploitées."
+    },
+    {
+     "h": "La leçon",
+     "b": "Même un expert en sécurité subit des attaques. Ce qui compte : appliquer les correctifs vite, limiter ce qu’un portail stocke, et hacher les mots de passe pour que leur vol serve à moins."
+    },
+    {
+     "q": "Quel serveur Trend Micro a été attaqué?",
+     "o": [
+      "Un serveur IIS de Microsoft",
+      "Un téléphone Android",
+      "Un routeur Wi-Fi"
+     ],
+     "a": 0,
+     "w": "Un serveur IIS visé par la faille NemesIIS."
+    },
+    {
+     "q": "Qu’est-ce qui n’est pas précisé dans les sources?",
+     "o": [
+      "Que les mots de passe ont été réinitialisés",
+      "Le nombre de clients touchés",
+      "Que la faille est corrigée"
+     ],
+     "a": 1,
+     "w": "Le nombre de clients touchés n’est pas indiqué."
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-guterres",
+   "date": "2026-12-17",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Antonio Guterres quitte l’ONU le 31 décembre, sans successeur nommé",
+   "s": "Un discours d’adieu sans illusions",
+   "maj": "À jour : 17 déc. 2026",
+   "pic": "hemi",
+   "src": [
+    "https://www.thenationalnews.com/news/2026/12/14/un-chief-leaving-with-heavy-heart-as-impunity-reigns-in-the-world/",
+    "https://www.middleeastmonitor.com/20261214-guterres-to-leave-office-dec-31-despite-uncertainty-over-successor-un-spokesman/"
+   ],
+   "cards": [
+    {
+     "h": "L’adieu",
+     "b": "Le secrétaire général de l’ONU, Antonio Guterres, a prononcé son discours d’adieu devant l’Assemblée générale. Il quitte ses fonctions le 31 décembre. Il avait pris la tête de l’ONU en 2017. C’est un ancien premier ministre du Portugal."
+    },
+    {
+     "h": "Ses mots",
+     "b": "Il dit partir sans illusions sur l’état du monde et le cœur lourd. À propos de l’ONU : imparfaite, oui, mais indispensable."
+    },
+    {
+     "h": "Qui lui succède?",
+     "b": "Personne n’est nommé, selon le porte-parole de l’ONU. La course serait dans l’impasse, selon The National. L’Assemblée générale nomme le secrétaire général sur recommandation du Conseil de sécurité."
+    },
+    {
+     "h": "Les critiques",
+     "b": "Les États-Unis, par la voix de l’ambassadeur Dan Negrea, ont critiqué son bilan. Le détail de ces critiques n’est pas précisé dans les sources lues."
+    },
+    {
+     "h": "Ce qu’on ne sait pas encore",
+     "b": "Qui prendra le poste le 1er janvier et comment la transition se fera. À suivre dans les prochains jours."
+    },
+    {
+     "q": "Quand Guterres quitte-t-il ses fonctions?",
+     "o": [
+      "Le 31 décembre",
+      "Le 1er mars",
+      "En juin 2027"
+     ],
+     "a": 0,
+     "w": "Le 31 décembre 2026."
+    },
+    {
+     "q": "Qui nomme le secrétaire général de l’ONU?",
+     "o": [
+      "L’Assemblée générale, sur recommandation du Conseil de sécurité",
+      "Le président américain",
+      "Un vote des citoyens"
+     ],
+     "a": 0,
+     "w": "L’Assemblée générale, sur recommandation du Conseil de sécurité."
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-accords",
+   "date": "2026-12-17",
+   "prio": 3,
+   "cat": "Argent",
+   "t": "Accords commerciaux É.-U.–Vietnam et É.-U.–Inde : beaucoup de promesses, rien en vigueur",
+   "s": "Des droits de douane plafonnés… une fois les ententes finalisées",
+   "maj": "À jour : 17 déc. 2026",
+   "pic": "courbe",
+   "src": [
+    "https://www.wcax.com/2026/12/15/us-vietnam-sign-trade-deal-that-includes-boeing-planes-end-nearly-all-tariffs-us-goods/",
+    "https://fortune.com/2026/12/15/vietnam-india-trump-tariffs-boeing-chip-deals/"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui a été signé",
+     "b": "Le 14 décembre, au G20 de Doral, les États-Unis ont signé des documents avec le Vietnam et l’Inde. Ce ne sont pas des traités en vigueur."
+    },
+    {
+     "big": "19 G$",
+     "b": "Le Vietnam promet d’éliminer ses droits de douane sur presque tous les produits industriels et agricoles américains. La Maison-Blanche parle de plus de 19 milliards $ d’ententes, dont des Boeing 777-9 (13,2 G$)."
+    },
+    {
+     "h": "L’Inde",
+     "b": "Elle promet des achats d’énergie, d’avions, de puces graphiques et d’autres produits. New Delhi dit que ça pourrait mener à 500 G$ d’échanges d’ici 2030. Son ministre Goyal parle d’une « intention d’achat »."
+    },
+    {
+     "h": "Les droits de douane",
+     "b": "Washington proposait jusqu’à 35 % sur le Vietnam et 25 % sur l’Inde. Si les ententes sont finalisées, ils seraient plafonnés à 20 % et 17 %. Ils sont actuellement de 12,5 % et 10 %."
+    },
+    {
+     "h": "Les réserves",
+     "b": "Aucun calendrier tarifaire contraignant n’est publié. Le représentant au commerce Greer dit que la cérémonie avec l’Inde a seulement reconnu des progrès vers une entente provisoire."
+    },
+    {
+     "q": "Ces accords sont-ils en vigueur?",
+     "o": [
+      "Oui, depuis le 14 décembre",
+      "Non, ils doivent être finalisés",
+      "Ils sont annulés"
+     ],
+     "a": 1,
+     "w": "Ni l’un ni l’autre n’est en vigueur."
+    },
+    {
+     "q": "Plafond proposé pour le Vietnam si l’entente est finalisée?",
+     "o": [
+      "20 %",
+      "35 %",
+      "0 %"
+     ],
+     "a": 0,
+     "w": "20 %, contre 35 % proposés au départ."
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-wright",
+   "date": "2026-12-17",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "17 décembre 1903 : le premier vol motorisé des frères Wright",
+   "s": "Douze secondes à Kill Devil Hills",
+   "maj": "Anniversaire, 17 décembre",
+   "pic": "soleil",
+   "src": [
+    "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+    "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/"
+   ],
+   "cards": [
+    {
+     "big": "12 s",
+     "b": "Le 17 décembre 1903, à Kill Devil Hills, en Caroline du Nord, Orville Wright décolle à 10 h 35 aux commandes du Flyer. Le vol dure 12 secondes et couvre environ 120 pieds (37 m)."
+    },
+    {
+     "h": "Témoins et photo",
+     "b": "Cinq témoins sont présents. L’un d’eux, John Daniels, prend la célèbre photo de l’avion juste après le décollage."
+    },
+    {
+     "h": "Quatre vols",
+     "b": "Les deux frères alternent. Le quatrième vol est le plus long : 852 pieds (260 m) en 59 secondes, selon le Service des parcs américain, qui l’attribue à Wilbur."
+    },
+    {
+     "h": "La fin de la journée",
+     "b": "Selon la NASA, une rafale a renversé l’appareil après le quatrième vol et l’a endommagé. L’altitude maximale de la journée était d’environ 10 pieds (3 m)."
+    },
+    {
+     "h": "Pourquoi ça compte",
+     "b": "C’est le premier vol d’un appareil plus lourd que l’air, motorisé et piloté. Le Service des parcs note un vent d’environ 27 mph au premier vol."
+    },
+    {
+     "q": "Combien de temps a duré le premier vol?",
+     "o": [
+      "12 secondes",
+      "59 secondes",
+      "12 minutes"
+     ],
+     "a": 0,
+     "w": "12 secondes, sur environ 120 pieds."
+    },
+    {
+     "q": "Combien de vols ont eu lieu ce jour-là?",
+     "o": [
+      "Un seul",
+      "Quatre",
+      "Dix"
+     ],
+     "a": 1,
+     "w": "Quatre vols, avec les deux frères en alternance."
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-selvoirie",
+   "date": "2026-12-17",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment le sel fait fondre la glace (et pourquoi ça ne marche pas par grand froid)",
+   "s": "Il abaisse le point de congélation de l’eau",
+   "maj": "À jour : 17 déc. 2026",
+   "pic": "verglas",
+   "src": [
+    "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+    "https://www.pbs.org/newshour/science/why-does-salt-melt-road-ice",
+    "https://www.canada.ca/fr/environnement-changement-climatique/services/polluants/sels-voirie/foire-questions.html"
+   ],
+   "cards": [
+    {
+     "h": "Le sel ne fait pas fondre la glace seul",
+     "b": "Il faut une mince couche d’eau liquide. Le sel s’y dissout et forme une saumure dont le point de congélation est plus bas que 0 °C. Les ions du sel gênent la formation de la glace."
+    },
+    {
+     "h": "La limite",
+     "b": "Selon Scientific American, les solutions salées descendent jusqu’à environ 15 °F (autour de −9 °C). En dessous, le sel n’enlève plus la glace et on passe au sable pour la traction."
+    },
+    {
+     "h": "Les alternatives",
+     "b": "Les chlorures de calcium et de magnésium abaissent encore plus le point de congélation, selon PBS."
+    },
+    {
+     "big": "5 Mt",
+     "b": "Plus de 5 millions de tonnes de sel de voirie sont utilisées chaque année au Canada, selon Environnement Canada. Presque tout le chlorure finit dans les cours d’eau."
+    },
+    {
+     "h": "Moins de sel",
+     "b": "Le gouvernement du Canada dit que le prétraitement, l’antigivrage et les systèmes de météo routière peuvent réduire l’usage de 20 % ou plus."
+    },
+    {
+     "q": "Pourquoi le sel fait-il fondre la glace?",
+     "o": [
+      "Il chauffe la glace",
+      "Il abaisse le point de congélation de l’eau",
+      "Il absorbe la glace"
+     ],
+     "a": 1,
+     "w": "La saumure gèle à une température plus basse que l’eau pure."
+    },
+    {
+     "q": "Que fait-on quand il fait trop froid pour le sel?",
+     "o": [
+      "On ajoute plus de sel",
+      "On utilise du sable pour la traction",
+      "On ne fait rien"
+     ],
+     "a": 1,
+     "w": "Sous environ −9 °C, le sable aide pour la traction."
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-rouille",
+   "date": "2026-12-17",
+   "prio": 2,
+   "cat": "Auto",
+   "t": "Sel de voirie et rouille : où ça attaque ton char",
+   "s": "Surtout là où tu ne regardes pas",
+   "maj": "À jour : 17 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://newsroom.aaa.com/wp-content/uploads/2017/02/Road-De-icers-and-Rust-Damage-Fact-Sheet-FINAL.pdf",
+    "https://www.cbsnews.com/minnesota/news/good-question-how-bad-is-road-salt-for-your-car"
+   ],
+   "cards": [
+    {
+     "h": "Sources datées",
+     "b": "Les chiffres viennent d’une étude de l’AAA américaine de 2017 et d’un article de CBS Minnesota de 2010. Ils portent sur les États-Unis, mais la chimie du sel est la même ici."
+    },
+    {
+     "h": "Ce qui rouille",
+     "b": "Le sel n’attaque pas la peinture directement. Il passe par les éclats et les fissures du revêtement jusqu’au métal nu, et accélère la rouille sur les pièces cachées. Ça peut prendre des années à paraître."
+    },
+    {
+     "big": "15 %",
+     "b": "Selon l’AAA, 15 % des conducteurs en climat d’hiver ont fait au moins une réparation liée à la rouille en cinq ans, en moyenne 1,5 réparation à environ 490 $ US chacune."
+    },
+    {
+     "h": "Ce qui aide",
+     "b": "Laver le dessous du véhicule avec un détergent pour auto (pas du savon à vaisselle), cirer à l’automne, retoucher les éclats de peinture, et refaire un nettoyage du dessous au printemps."
+    },
+    {
+     "h": "La fréquence",
+     "b": "L’expert cité par CBS lave sa voiture chaque semaine. Il dit que le sel est le plus dommageable entre environ −15 et 2 °C, donc laver avant un gros froid aide."
+    },
+    {
+     "q": "Où la rouille causée par le sel progresse-t-elle surtout?",
+     "o": [
+      "Sur la peinture lisse",
+      "Sur les pièces cachées, sous le véhicule",
+      "Dans les pneus"
+     ],
+     "a": 1,
+     "w": "Le sel atteint le métal nu et les pièces cachées."
+    },
+    {
+     "q": "Quelle protection recommande l’AAA avant l’hiver?",
+     "o": [
+      "Cirer et retoucher les éclats",
+      "Rouler plus vite",
+      "Ne jamais laver"
+     ],
+     "a": 0,
+     "w": "Laver, cirer et retoucher les éclats de peinture."
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-geminides",
+   "date": "2026-12-17",
+   "prio": 2,
+   "cat": "Science",
+   "t": "Les Géminides viennent d’un astéroïde, pas d’une comète",
+   "s": "3200 Phaethon, une « comète rocheuse »",
+   "maj": "À jour : 17 déc. 2026",
+   "pic": "lune",
+   "src": [
+    "https://fr.euronews.com/2026/12/13/geminides-2026-la-pluie-de-meteores-bien-visible-en-decembre-en-europe",
+    "https://www.futura-sciences.com/en/the-geminids-peak-on-the-night-of-december-13-this-year-a-thin-crescent-moon-sets-right-after-the-sun-c1_904128/"
+   ],
+   "cards": [
+    {
+     "h": "Le pic est passé",
+     "b": "Les Géminides ont atteint leur maximum vers le 13-14 décembre. Jusqu’à 150 météores par heure sous un ciel parfait, avec un mince croissant de lune (environ 16 %) qui ne gênait presque pas."
+    },
+    {
+     "big": "3200",
+     "b": "Leur source est 3200 Phaethon, un astéroïde d’environ 5 km de large qui fait le tour du Soleil en environ 1,4 an. La plupart des pluies de météores viennent de comètes, pas de lui."
+    },
+    {
+     "h": "Un astéroïde bizarre",
+     "b": "Son orbite le mène plus près du Soleil que la moitié de la distance de Mercure. Certains astronomes l’appellent une « comète rocheuse ». Ses débris sont plus rocheux et font des météores brillants."
+    },
+    {
+     "h": "Un mystère ouvert",
+     "b": "Selon Euronews, la NASA cherche encore pourquoi Phaethon libère de la poussière chaque année."
+    },
+    {
+     "h": "Pour la prochaine fois",
+     "b": "Cherche un ciel noir loin de la ville, laisse tes yeux s’adapter environ 30 minutes, et regarde vers n’importe quelle partie du ciel : le radiant est dans les Gémeaux."
+    },
+    {
+     "q": "D’où viennent les Géminides?",
+     "o": [
+      "D’une comète",
+      "De l’astéroïde 3200 Phaethon",
+      "De la Lune"
+     ],
+     "a": 1,
+     "w": "D’un astéroïde, ce qui est inhabituel."
+    },
+    {
+     "q": "Combien de temps faut-il laisser ses yeux s’adapter?",
+     "o": [
+      "30 secondes",
+      "30 minutes",
+      "3 heures"
+     ],
+     "a": 1,
+     "w": "Environ 30 minutes."
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-celiapp",
+   "date": "2026-12-17",
+   "prio": 2,
+   "cat": "Argent",
+   "t": "CELIAPP : le compte pensé pour ta première maison",
+   "s": "8 000 $ par année, 40 000 $ au total",
+   "maj": "À jour : 17 déc. 2026",
+   "pic": "pareto",
+   "src": [
+    "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/cotiser-un-celiapp.html",
+    "https://www.desjardins.com/fr/conseils/admissibilite-celiapp.html"
+   ],
+   "cards": [
+    {
+     "h": "Qui peut en ouvrir un",
+     "b": "Il faut avoir 18 ans ou plus, être résident fiscal du Canada et ne pas avoir possédé et habité une résidence principale pendant l’année en cours ni pendant les quatre années civiles précédentes (la règle s’applique aussi à ton conjoint)."
+    },
+    {
+     "big": "8 000 $",
+     "b": "C’est ton droit de cotisation la première année. Le plafond à vie est de 40 000 $, et la période de participation dure au plus 15 ans, selon Desjardins."
+    },
+    {
+     "h": "Le droit inutilisé",
+     "b": "Ce que tu ne cotises pas se reporte, mais le report est limité à 8 000 $ par année, selon l’ARC. Tu ne peux donc pas accumuler indéfiniment."
+    },
+    {
+     "h": "L’impôt",
+     "b": "Les cotisations sont généralement déductibles. Les transferts depuis un REER ne le sont pas. Dépasser ton droit coûte 1 % par mois sur l’excédent."
+    },
+    {
+     "h": "Une seule personne",
+     "b": "Seul le titulaire peut cotiser et demander la déduction. Ce n’est pas un conseil financier : vérifie ta situation avec l’ARC ou ton institution."
+    },
+    {
+     "q": "Quel est le plafond de cotisation à vie du CELIAPP?",
+     "o": [
+      "8 000 $",
+      "40 000 $",
+      "100 000 $"
+     ],
+     "a": 1,
+     "w": "40 000 $, avec 8 000 $ par année."
+    },
+    {
+     "q": "Les transferts REER vers le CELIAPP sont-ils déductibles?",
+     "o": [
+      "Oui",
+      "Non",
+      "Seulement la première année"
+     ],
+     "a": 1,
+     "w": "Non, selon l’ARC."
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-essenceqc",
+   "date": "2026-12-17",
+   "prio": 3,
+   "cat": "Québec",
+   "t": "Taxe sur l’essence : 7 cents de moins au litre dès le 21 décembre",
+   "s": "Une baisse temporaire jusqu’au 31 décembre 2027",
+   "maj": "À jour : 17 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.revenuquebec.ca/fr/salle-de-presse/nouvelles-fiscales/details/2026-12-10/reduction-temporaire-des-taux-courants-de-la-taxe-sur-les-carburants/",
+    "https://www.noovo.info/nouvelles/economie/article/promesse-du-pq-faire-baisser-le-prix-de-lessence-est-ce-que-ca-marche-vraiment/"
+   ],
+   "cards": [
+    {
+     "big": "0,07 $/L",
+     "b": "Selon Revenu Québec, la taxe sur l’essence baisse de 0,07 $ par litre du 21 décembre 2026 au 31 décembre 2027. Les taux d’origine reviennent le 1er janvier 2028."
+    },
+    {
+     "h": "Les nouveaux taux",
+     "b": "Essence : de 0,1920 $ à 0,1220 $ le litre. Mazout non coloré (diesel) : de 0,2020 $ à 0,1320 $. La mesure s’applique partout au Québec, et les rabais ou surtaxes régionaux continuent."
+    },
+    {
+     "h": "Ce que ça change à la pompe",
+     "b": "Selon Noovo, l’économiste Pierre-Olivier Pineau (HEC Montréal) juge l’effet pratiquement invisible, parce que les prix varient souvent de plus de 7 cents. Il parle d’une décision populiste à court terme."
+    },
+    {
+     "h": "Le plan B",
+     "b": "Toujours selon Noovo, le gouvernement dit qu’il verserait un dédommagement si les prix montaient, par exemple à cause d’un conflit au Moyen-Orient."
+    },
+    {
+     "h": "Ce qu’on ne sait pas",
+     "b": "Le coût exact de la mesure n’est pas confirmé par les sources vérifiées ici."
+    },
+    {
+     "q": "Dès quelle date la baisse de la taxe s’applique-t-elle?",
+     "o": [
+      "Le 1er janvier",
+      "Le 21 décembre",
+      "Le 31 décembre"
+     ],
+     "a": 1,
+     "w": "Le 21 décembre 2026."
+    },
+    {
+     "q": "Jusqu’à quand dure la baisse?",
+     "o": [
+      "Le 31 décembre 2027",
+      "Le 31 mars 2027",
+      "Pour toujours"
+     ],
+     "a": 0,
+     "w": "Jusqu’au 31 décembre 2027."
+    }
+   ]
+  },
+  {
+   "id": "d-20261217-bwc",
+   "date": "2026-12-17",
+   "prio": 2,
+   "cat": "Monde",
+   "t": "Armes biologiques : un nouveau groupe de travail sur la vérification",
+   "s": "Un accord après une nuit de négociations à Genève",
+   "maj": "À jour : 17 déc. 2026",
+   "pic": "loi",
+   "src": [
+    "https://www.thestar.com.my/news/world/2026/12/15/us-urges-further-steps-to-control-biological-weapons-after-un-progress",
+    "https://www.gktoday.in/countries-advance-biological-weapons-verification-talks/"
+   ],
+   "cards": [
+    {
+     "h": "L’accord",
+     "b": "Le 12 décembre, à Genève, les États parties à la Convention sur les armes biologiques se sont entendus, après une nuit de négociations, pour créer un groupe de travail sur la conformité et la vérification."
+    },
+    {
+     "h": "Pourquoi c’est important",
+     "b": "La convention date de 1975. Elle interdit ces armes ; le nouveau groupe doit chercher comment vérifier le respect des règles. L’article parle de la plus importante mise à jour en décennies."
+    },
+    {
+     "h": "Ce qui est ouvert",
+     "b": "Le groupe de travail est sans limite de durée, selon un haut responsable américain. Des mesures « possiblement juridiquement contraignantes » sont envisagées, mais sans calendrier."
+    },
+    {
+     "h": "La position américaine",
+     "b": "Thomas DiNanno, sous-secrétaire d’État, parle d’un accord « historique ». Il veut des progrès en mois plutôt qu’en années, avec des mécanismes d’application et des règles de sécurité en laboratoire plus strictes."
+    },
+    {
+     "h": "Ce qu’on ne sait pas",
+     "b": "Le contenu des mesures de vérification et la date où elles pourraient entrer en vigueur ne sont pas connus."
+    },
+    {
+     "q": "Que s’est-il passé le 12 décembre?",
+     "o": [
+      "Un groupe de travail sur la vérification a été créé",
+      "La convention a été abolie",
+      "Une arme a été testée"
+     ],
+     "a": 0,
+     "w": "Un groupe de travail sur la conformité et la vérification."
+    },
+    {
+     "q": "Depuis quand existe la Convention sur les armes biologiques?",
+     "o": [
+      "1975",
+      "1999",
+      "2015"
+     ],
+     "a": 0,
+     "w": "Depuis 1975."
     }
    ]
   }
