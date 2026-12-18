@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -4807,6 +4807,567 @@
      ],
      "a": 0,
      "w": "Depuis 1975."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-fortra",
+   "date": "2026-12-18",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Fortra révoque toutes les licences Cobalt Strike après un incident « piloté par l’IA »",
+   "s": "Un outil de test d’intrusion détourné par des criminels",
+   "maj": "À jour : 18 déc. 2026 (annoncé les 30 nov. et 7 déc.)",
+   "pic": "cadenas",
+   "src": [
+    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui est arrivé",
+     "b": "Fortra a mis hors ligne son serveur de téléchargement de Cobalt Strike le 30 novembre, après ce qu’elle appelle un « événement de cybersécurité piloté par l’IA ». Elle a révoqué toutes les clés de licence et mandaté une firme externe."
+    },
+    {
+     "h": "C’est quoi, Cobalt Strike?",
+     "b": "Un outil créé en 2012 pour simuler des attaques et tester la sécurité d’un réseau. Les gangs de rançongiciels et des pirates étatiques s’en servent aussi, souvent avec des copies piratées."
+    },
+    {
+     "h": "Ce que Fortra affirme",
+     "b": "Il n’y a « aucune preuve », à ce stade, que des données de clients aient été compromises, et les paquets de téléchargement n’auraient pas été touchés. Une version 4.13.1 refuse les anciennes licences, et de nouvelles licences étaient promises d’ici la fin de la semaine."
+    },
+    {
+     "h": "Les services touchés",
+     "b": "Fortra a aussi désactivé les services externes de Brand Protection, de Suspicious Email Analysis et de Cloud Email Protection, selon BleepingComputer."
+    },
+    {
+     "h": "Ce qu’on ne sait pas",
+     "b": "Le rôle exact de l’IA, la façon dont les attaquants sont entrés, ce qu’ils ont consulté, et pourquoi toutes les licences ont dû être révoquées. Fortra n’a pas répondu à The Record."
+    },
+    {
+     "q": "Qu’est-ce que Cobalt Strike?",
+     "o": [
+      "Un outil de test d’intrusion",
+      "Un antivirus grand public",
+      "Un réseau social"
+     ],
+     "a": 0,
+     "w": "Un outil de simulation d’attaques, aussi détourné par des criminels."
+    },
+    {
+     "q": "Que ne dit pas Fortra, selon les sources?",
+     "o": [
+      "Comment l’IA a joué un rôle",
+      "Qu’elle a révoqué les licences",
+      "Qu’elle a mandaté une firme externe"
+     ],
+     "a": 0,
+     "w": "Le rôle de l’IA n’est pas expliqué."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-duterte",
+   "date": "2026-12-18",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Philippines : la vice-présidente Sara Duterte déclarée coupable et destituée",
+   "s": "15 sénateurs sur 20 ont voté pour la condamner",
+   "maj": "À jour : 18 déc. 2026",
+   "pic": "hemi",
+   "src": [
+    "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+    "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+   ],
+   "cards": [
+    {
+     "h": "Le verdict",
+     "b": "Le 17 décembre, le Sénat philippin, réuni en cour de destitution, a déclaré la vice-présidente Sara Duterte coupable d’enrichissement inexpliqué. Elle perd son poste et ne pourra plus occuper de fonction publique."
+    },
+    {
+     "big": "15 / 20",
+     "b": "Quinze sénateurs ont voté pour la condamner et quatre pour l’acquitter. Il fallait au moins 14 voix, soit les deux tiers des 20 sénateurs admis à voter. Quatre sénateurs ne participaient pas."
+    },
+    {
+     "h": "Ce qu’on lui reproche",
+     "b": "Selon la poursuite, elle et son mari auraient accumulé environ 817 millions de pesos (19,9 M$ US) d’actifs et de revenus non déclarés entre 2022 et 2025. Elle nie et parle de « persécution politique »."
+    },
+    {
+     "h": "La suite",
+     "b": "Elle visait la présidence en 2028 : c’est terminé. Le président Marcos doit nommer un remplaçant, qui doit être approuvé par la majorité des membres des deux chambres, votant séparément. Il terminera le mandat, qui se termine le 30 juin 2028."
+    },
+    {
+     "h": "Ce que ça n’est pas",
+     "b": "Une destitution n’établit pas à elle seule une culpabilité criminelle. Duterte fait aussi face à d’autres procédures, dont des accusations de « menaces graves »."
+    },
+    {
+     "q": "Combien de voix fallait-il pour la condamner?",
+     "o": [
+      "Au moins 14 sur 20",
+      "Au moins 11 sur 20",
+      "Les 20"
+     ],
+     "a": 0,
+     "w": "Les deux tiers des 20 sénateurs admis."
+    },
+    {
+     "q": "Qui nomme le remplaçant de la vice-présidente?",
+     "o": [
+      "Le président Marcos, avec approbation des deux chambres",
+      "La présidente du Sénat automatiquement",
+      "Un vote populaire"
+     ],
+     "a": 0,
+     "w": "Marcos nomme, et les deux chambres doivent approuver."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-espions",
+   "date": "2026-12-18",
+   "prio": 3,
+   "cat": "Politique",
+   "t": "Le Canada se dote d’un service de renseignement étranger",
+   "s": "Il commencera au sein du SCRS",
+   "maj": "À jour : 18 déc. 2026 (annoncé le 10 déc.)",
+   "pic": "loi",
+   "src": [
+    "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency",
+    "https://www.wdbo.com/news/world/canada-will-create/4OHPHN4RZE33JJ2O2ND4EON3VA/"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 10 décembre, au siège du SCRS, le premier ministre Mark Carney a annoncé la création d’un service de renseignement étranger. Il dit que le Canada est le seul pays du G7 sans service de renseignement humain à l’étranger."
+    },
+    {
+     "h": "Comment ça va marcher",
+     "b": "Le service débutera au sein du SCRS, le service de renseignement de sécurité du Canada. Après quatre ou cinq ans, on décidera s’il devient un organisme distinct. Il sera soumis à la même surveillance que le SCRS."
+    },
+    {
+     "h": "Ce qu’il fera",
+     "b": "Recueillir à l’étranger du renseignement humain sur des enjeux géostratégiques et économiques. Carney précise que les agents ne feront que ça : pas de « permis de tuer »."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Selon Al Jazeera, le projet s’inscrit dans des relations tendues avec l’administration Trump et la volonté de dépendre moins des États-Unis. Carney dit que la coopération avec eux continuera."
+    },
+    {
+     "h": "Ce qu’on ne sait pas",
+     "b": "Une loi est prévue au début de 2027 et le Parlement doit l’adopter. Aucune date de début des opérations n’est donnée, et le budget du service n’est pas précisé."
+    },
+    {
+     "q": "Dans quel organisme le service débutera-t-il?",
+     "o": [
+      "Le SCRS",
+      "La GRC",
+      "L’armée"
+     ],
+     "a": 0,
+     "w": "Au sein du Service canadien du renseignement de sécurité."
+    },
+    {
+     "q": "Quand une loi est-elle prévue?",
+     "o": [
+      "Début 2027",
+      "Janvier 2026",
+      "Jamais"
+     ],
+     "a": 0,
+     "w": "Au début de 2027."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-treizieme",
+   "date": "2026-12-18",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "18 décembre 1865 : le 13e amendement abolit l’esclavage aux États-Unis",
+   "s": "Annoncé par le secrétaire d’État William Seward",
+   "maj": "Anniversaire, 18 décembre",
+   "pic": "votes",
+   "src": [
+    "https://constitutioncenter.org/blog/on-this-day-the-united-states-formally-outlaws-slavery",
+    "https://nmaahc.si.edu/explore/stories/13th-amendment-constitution-united-states"
+   ],
+   "cards": [
+    {
+     "big": "27",
+     "b": "Il fallait que 27 des 36 États le ratifient. Le 6 décembre 1865, la Géorgie devient le 27e. Le 18 décembre, le secrétaire d’État William Seward annonce officiellement que l’amendement est adopté."
+    },
+    {
+     "h": "Un amendement court",
+     "b": "Le texte compte 47 mots et deux sections. La première interdit l’esclavage et la servitude involontaire, sauf comme punition d’un crime dont une personne a été déclarée coupable. La deuxième donne au Congrès le pouvoir de l’appliquer."
+    },
+    {
+     "h": "Le chemin",
+     "b": "Le Sénat l’adopte le 8 avril 1864. La Chambre échoue d’abord à réunir les deux tiers, puis l’adopte le 31 janvier 1865, par 119 voix contre 56. Lincoln signe, même si sa signature n’était pas requise."
+    },
+    {
+     "h": "Avant lui",
+     "b": "La Proclamation d’émancipation de 1863 ne libérait les esclaves que dans les États confédérés, selon le Musée national d’histoire afro-américaine."
+    },
+    {
+     "h": "Un détail tardif",
+     "b": "Le Mississippi, qui l’avait d’abord rejeté, ne l’a approuvé qu’en 1995."
+    },
+    {
+     "q": "Combien d’États devaient ratifier l’amendement?",
+     "o": [
+      "27 sur 36",
+      "10 sur 20",
+      "50 sur 50"
+     ],
+     "a": 0,
+     "w": "27 des 36 États de l’époque."
+    },
+    {
+     "q": "Que prévoit l’exception du 13e amendement?",
+     "o": [
+      "Les crimes dont on a été déclaré coupable",
+      "Les enfants",
+      "Les étrangers"
+     ],
+     "a": 0,
+     "w": "La servitude involontaire reste permise comme punition d’un crime."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-fraude",
+   "date": "2026-12-18",
+   "prio": 2,
+   "cat": "Fraude",
+   "t": "Victime de fraude ou de vol d’identité : les gestes à poser, dans l’ordre",
+   "s": "Banque, police, bureaux de crédit, Centre antifraude",
+   "maj": "À jour : 18 déc. 2026",
+   "pic": "cle",
+   "src": [
+    "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/proteger-renseignements-financiers-atteinte-donnees.html",
+    "https://www.bnc.ca/particuliers/conseils/securite/proteger-contre-vol-identite.html",
+    "https://antifraudcentre-centreantifraude.ca/report-signalez-fra.htm"
+   ],
+   "cards": [
+    {
+     "h": "1. Garde des preuves",
+     "b": "Note les noms des personnes jointes, les dates et heures, les renseignements reçus et les numéros de confirmation. Vérifie si ton assurance habitation couvre l’aide en cas de vol d’identité (conseil de la Banque Nationale)."
+    },
+    {
+     "h": "2. Banque et mots de passe",
+     "b": "Contacte ton institution financière et tout autre compte compromis. Vérifie tes transactions, change ton NIP et les mots de passe de ton courriel, de tes réseaux sociaux et de ton accès bancaire."
+    },
+    {
+     "h": "3. Police",
+     "b": "Signale l’incident à ton service de police local le plus tôt possible. Une plainte peut aider à prouver que les transactions faites à ton nom sont frauduleuses."
+    },
+    {
+     "h": "4. Bureaux de crédit",
+     "b": "Demande à Equifax et à TransUnion d’ajouter une alerte à la fraude à ton dossier : les prêteurs devront te joindre avant d’approuver un crédit. La page du gouvernement ne parle pas de gel de crédit."
+    },
+    {
+     "h": "5. Centre antifraude",
+     "b": "Signale la fraude en ligne (signalercyberetfraude.canada.ca, anonymat possible) ou au 1-888-495-8501, du lundi au vendredi, de 10 h à 16 h 45 (heure de l’Est). Si des pièces d’identité sont volées, avise l’organisme qui les a émises."
+    },
+    {
+     "q": "Que fait une alerte à la fraude au dossier de crédit?",
+     "o": [
+      "Les prêteurs doivent te joindre avant d’approuver un crédit",
+      "Elle efface ta dette",
+      "Elle bloque ta carte"
+     ],
+     "a": 0,
+     "w": "Les prêteurs doivent confirmer ton identité."
+    },
+    {
+     "q": "Où signaler une fraude à l’échelle nationale?",
+     "o": [
+      "Au Centre antifraude du Canada",
+      "À la SAQ",
+      "À Postes Canada"
+     ],
+     "a": 0,
+     "w": "Au Centre antifraude du Canada, en ligne ou par téléphone."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-etirements",
+   "date": "2026-12-18",
+   "prio": 2,
+   "cat": "Sport",
+   "t": "Étirements avant l’entraînement : statiques ou dynamiques?",
+   "s": "Les longs étirements tenus peuvent nuire à la performance",
+   "maj": "À jour : 18 déc. 2026",
+   "pic": "courbe",
+   "src": [
+    "https://pubmed.ncbi.nlm.nih.gov/26642915/",
+    "https://www.brooksrunning.com/fr_ca/blog/advice-tips/static-vs-dynamic-stretching.html"
+   ],
+   "cards": [
+    {
+     "h": "La différence",
+     "b": "Un étirement statique, c’est tenir une position. Un étirement dynamique, c’est bouger de façon continue : marcher en levant les genoux, faire des élans de jambe."
+    },
+    {
+     "big": "−3,7 %",
+     "b": "Selon une revue systématique de 2016 (Applied Physiology, Nutrition, and Metabolism), la performance juste après des étirements statiques baisse en moyenne de 3,7 %."
+    },
+    {
+     "h": "La durée compte",
+     "b": "Tenir 60 secondes ou plus par muscle fait baisser la performance de 4,6 %, contre 1,1 % sous 60 secondes. L’effet sur les blessures n’est pas clair."
+    },
+    {
+     "h": "Ce que recommande Brooks",
+     "b": "Le fabricant de souliers de course conseille des étirements dynamiques avant l’effort et des étirements statiques à la fin, ou les jours de repos. Sa page ne cite pas d’étude : c’est un conseil de marque, pas une preuve."
+    },
+    {
+     "h": "À retenir",
+     "b": "Avant de lever ou de frapper des balles, bouge d’abord, sans tenir de longues positions. Garde les étirements tenus pour après."
+    },
+    {
+     "q": "De combien baisse la performance après des étirements statiques, en moyenne?",
+     "o": [
+      "3,7 %",
+      "37 %",
+      "0 %"
+     ],
+     "a": 0,
+     "w": "Environ 3,7 % juste après, selon la revue de 2016."
+    },
+    {
+     "q": "Quel type d’étirement avant l’effort?",
+     "o": [
+      "Dynamique",
+      "Statique tenu 2 minutes",
+      "Aucun mouvement"
+     ],
+     "a": 0,
+     "w": "Dynamique, avec du mouvement continu."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-co",
+   "date": "2026-12-18",
+   "prio": 2,
+   "cat": "Santé",
+   "t": "Monoxyde de carbone : le gaz que tu ne sens pas",
+   "s": "Seul un avertisseur peut le détecter",
+   "maj": "À jour : 18 déc. 2026",
+   "pic": "lune",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/qualite-air/polluants/monoxyde-carbone/prevention-exposition.html",
+    "https://www.quebec.ca/sante/problemes-de-sante/a-z/intoxication-au-monoxyde-de-carbone"
+   ],
+   "cards": [
+    {
+     "h": "Le réflexe si l’avertisseur sonne",
+     "b": "Sors tout de suite à l’air frais, ne cherche pas la source, appelle le 9-1-1 de l’extérieur et ne rentre pas, même brièvement, avant l’autorisation d’un pompier ou d’un professionnel."
+    },
+    {
+     "h": "Les symptômes",
+     "b": "Légers : mal de tête, fatigue, nausées. Moyens : étourdissements, douleur à la poitrine, troubles de la vue. Graves : perte de coordination, perte de conscience. Ils s’atténuent souvent quand on quitte les lieux."
+    },
+    {
+     "h": "Ce qu’il ne faut jamais faire",
+     "b": "Faire tourner un véhicule au garage, même porte ouverte. Utiliser une génératrice ou un appareil à combustion à l’intérieur, ou une génératrice à moins de 6 m d’un bâtiment. Démarrer une souffleuse dans un garage."
+    },
+    {
+     "h": "Les avertisseurs",
+     "b": "Un détecteur de fumée ne détecte pas le CO. Installe au moins un avertisseur de CO avec pile de secours, de préférence dans le couloir des chambres. Fais inspecter tes appareils à combustion chaque année et dégage les évents après une tempête."
+    },
+    {
+     "h": "Après coup",
+     "b": "Consulte un médecin : le traitement est souvent de l’oxygène à haute concentration. Des effets peuvent apparaître 2 à 40 jours plus tard. Centre antipoison du Québec : 1 800 463-5060."
+    },
+    {
+     "q": "Un détecteur de fumée détecte-t-il le monoxyde de carbone?",
+     "o": [
+      "Oui",
+      "Non",
+      "Seulement la nuit"
+     ],
+     "a": 1,
+     "w": "Non, il faut un avertisseur de CO."
+    },
+    {
+     "q": "L’avertisseur de CO sonne. Que fais-tu d’abord?",
+     "o": [
+      "Chercher la source",
+      "Sortir à l’air frais et appeler le 9-1-1",
+      "Ouvrir seulement une fenêtre"
+     ],
+     "a": 1,
+     "w": "Sortir, appeler le 9-1-1 de l’extérieur et ne pas rentrer."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-dinde",
+   "date": "2026-12-18",
+   "prio": 2,
+   "cat": "Cuisine",
+   "t": "Dinde des Fêtes : températures et gestes sécuritaires",
+   "s": "82 °C pour la dinde entière, 74 °C pour les morceaux",
+   "maj": "À jour : 18 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/preparation-aliments-cuisson-securitaires/cuisson-temperatures-internes/dinde-repas-fetes",
+    "https://www.canada.ca/fr/sante-canada/services/salubrite-viandes-volailles-poissons-et-fruits-mer/conseils-salubrite-volaille.html"
+   ],
+   "cards": [
+    {
+     "big": "82 °C",
+     "b": "C’est la température interne à atteindre pour une volaille entière, mesurée dans la partie la plus charnue de la poitrine, sans toucher un os. Pour les morceaux et les poitrines, c’est 74 °C. Utilise un thermomètre à viande."
+    },
+    {
+     "h": "La décongélation",
+     "b": "Au réfrigérateur, compte environ une journée pour 2,5 à 3 kg. Dans l’eau froide, en sac, change l’eau toutes les 30 minutes et prévois au moins 1 heure par kg (source québécoise)."
+    },
+    {
+     "h": "Ne la rince pas",
+     "b": "Les deux sources disent de ne pas rincer la dinde : l’eau qui éclabousse peut répandre des bactéries sur l’évier et les surfaces. Four à 165 °C ou plus, environ 45 minutes par kg selon Québec."
+    },
+    {
+     "h": "La farce",
+     "b": "La plus sûre est cuite séparément, à au moins 74 °C. Si elle est dans la volaille, on la retire quand la dinde atteint 82 °C. Ne farcis pas la veille."
+    },
+    {
+     "h": "Les restes",
+     "b": "Au frigo dans les 2 heures, en petits contenants. Consomme-les en 2 à 4 jours, réchauffe-les à 74 °C et pas plus d’une fois. Sinon, congèle."
+    },
+    {
+     "q": "Température interne d’une dinde entière?",
+     "o": [
+      "82 °C",
+      "60 °C",
+      "95 °C"
+     ],
+     "a": 0,
+     "w": "82 °C dans la partie la plus charnue de la poitrine."
+    },
+    {
+     "q": "Dans quel délai mettre les restes au frigo?",
+     "o": [
+      "2 heures",
+      "6 heures",
+      "Le lendemain"
+     ],
+     "a": 0,
+     "w": "Dans les 2 heures."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-lithium",
+   "date": "2026-12-18",
+   "prio": 2,
+   "cat": "Voyage",
+   "t": "Batteries externes et piles au lithium en avion : les règles",
+   "s": "Dans la cabine, jamais en soute",
+   "maj": "À jour : 18 déc. 2026",
+   "pic": "double",
+   "src": [
+    "https://www.catsa-acsta.gc.ca/fr/node/8904",
+    "https://www.faa.gov/hazmat/packsafe/lithium-batteries"
+   ],
+   "cards": [
+    {
+     "h": "La règle de base",
+     "b": "Les piles de rechange et les batteries externes vont dans le bagage de cabine, pas en soute. Si on te fait enregistrer ta valise à la porte, retire-les et garde-les avec toi."
+    },
+    {
+     "big": "100 Wh",
+     "b": "C’est la limite habituelle par pile au lithium-ion. De 101 à 160 Wh, il faut l’approbation du transporteur, avec au plus deux piles de rechange par personne. Au-delà de 160 Wh : interdit en cabine."
+    },
+    {
+     "h": "Calculer les wattheures",
+     "b": "Wh = volts × ampères-heures. Exemple de l’ACSTA : 12 V × 8 Ah = 96 Wh. Avec des mAh : volts × (mAh ÷ 1 000)."
+    },
+    {
+     "h": "Protéger les bornes",
+     "b": "Évite le contact avec des objets métalliques. Garde la pile dans son emballage, un étui ou un sac de plastique, ou colle du ruban sur les bornes. Pas de pile endommagée ou rappelée."
+    },
+    {
+     "h": "Sur place",
+     "b": "Plusieurs transporteurs interdisent de charger des appareils à bord. L’ACSTA suggère de vérifier avec le tien, et la FAA rappelle que certains imposent des limites plus strictes sur les batteries externes."
+    },
+    {
+     "q": "Où ranger une batterie externe en avion?",
+     "o": [
+      "Dans le bagage de cabine",
+      "En soute",
+      "Dans un compartiment du plafond"
+     ],
+     "a": 0,
+     "w": "Dans le bagage de cabine, avec soi."
+    },
+    {
+     "q": "Quelle est la limite habituelle par pile au lithium-ion?",
+     "o": [
+      "100 Wh",
+      "10 Wh",
+      "1 000 Wh"
+     ],
+     "a": 0,
+     "w": "100 Wh, ou jusqu’à 160 Wh avec approbation."
+    }
+   ]
+  },
+  {
+   "id": "d-20261218-stillenacht",
+   "date": "2026-12-18",
+   "prio": 1,
+   "cat": "Culture",
+   "t": "« Douce nuit » : née le 24 décembre 1818, en Autriche",
+   "s": "Une chanson pour deux voix et une guitare",
+   "maj": "Noël, dans une semaine",
+   "pic": "lune",
+   "src": [
+    "https://www.historytoday.com/archive/months-past/first-performance-silent-night",
+    "https://www.vaticannews.va/en/world/news/2018-12/austria-commemorates-200-anniversary-silent-night.print.html"
+   ],
+   "cards": [
+    {
+     "big": "1818",
+     "b": "Le 24 décembre 1818, à l’église Saint-Nicolas d’Oberndorf, près de Salzbourg, on chante pour la première fois « Stille Nacht » (« Douce nuit »). Les paroles sont du prêtre Joseph Mohr, écrites en 1816."
+    },
+    {
+     "h": "La musique",
+     "b": "Franz Gruber, organiste de l’église, compose la mélodie à la demande de Mohr. Elle est écrite pour deux voix et un accompagnement à la guitare."
+    },
+    {
+     "h": "La légende de l’orgue",
+     "b": "On raconte que l’orgue était brisé. History Today dit qu’il n’existe aucune preuve de cette histoire, que Vatican News présente comme une légende (des souris auraient détruit l’orgue)."
+    },
+    {
+     "h": "Comment elle s’est répandue",
+     "b": "Les familles tyroliennes Strasser puis Rainer, des chanteurs ambulants, la font connaître. Les Rainer la chantent aux États-Unis en 1839. Mohr et Gruber sont oubliés jusqu’en 1854."
+    },
+    {
+     "h": "Aujourd’hui",
+     "b": "Les paroles ont été traduites dans près de 300 langues et dialectes, selon Vatican News. La chanson est inscrite au patrimoine culturel immatériel de l’Autriche."
+    },
+    {
+     "q": "En quelle année « Douce nuit » est-elle chantée pour la première fois?",
+     "o": [
+      "1818",
+      "1918",
+      "1718"
+     ],
+     "a": 0,
+     "w": "Le 24 décembre 1818."
+    },
+    {
+     "q": "Qui a écrit les paroles?",
+     "o": [
+      "Joseph Mohr",
+      "Franz Gruber",
+      "Mozart"
+     ],
+     "a": 0,
+     "w": "Joseph Mohr, prêtre. Gruber a écrit la musique."
     }
    ]
   }
