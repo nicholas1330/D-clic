@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -5368,6 +5368,569 @@
      ],
      "a": 0,
      "w": "Joseph Mohr, prêtre. Gruber a écrit la musique."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-cisco",
+   "date": "2026-12-19",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Cisco ASA et FTD : une faille de gravité 10,0 déjà exploitée",
+   "s": "Des pare-feu VPN pris pour cible depuis novembre",
+   "maj": "À jour : 19 déc. 2026",
+   "pic": "cadenas",
+   "src": [
+    "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+    "https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
+   ],
+   "cards": [
+    {
+     "h": "La faille",
+     "b": "Cisco a publié un avis le 16 décembre sur CVE-2026-131524, dans le serveur web VPN de ses pare-feu ASA et FTD. Un attaquant sans authentification, avec des requêtes HTTP spécialement conçues, peut faire planter l’appareil ou exécuter du code en tant que root."
+    },
+    {
+     "h": "Qui est exposé",
+     "b": "Les appareils sur une version vulnérable avec un VPN d’accès à distance IKEv2 (avec services client) ou un VPN SSL activé. Cisco Secure Firewall Management Center n’est pas touché."
+    },
+    {
+     "h": "Déjà exploitée",
+     "b": "Cisco dit avoir su en novembre 2026 que la faille était exploitée, en réglant un dossier du support technique. La CISA l’a ajoutée à sa liste des vulnérabilités exploitées le 16 décembre."
+    },
+    {
+     "big": "88 000",
+     "b": "Le 16 décembre, Censys comptait environ 132 000 hôtes ASA ou FTD, dont environ 88 000 montraient le serveur web VPN, environ 30 % aux États-Unis. Censys ne peut pas voir si les appareils sont corrigés."
+    },
+    {
+     "h": "Quoi faire, et ce qu’on ignore",
+     "b": "Aucun contournement : Cisco recommande de mettre à jour. Censys conseille de traiter un appareil qui a roulé une version vulnérable comme potentiellement compromis, même corrigé. Qui attaque, et combien d’appareils sont touchés, n’est pas précisé."
+    },
+    {
+     "q": "Que permet cette faille sans authentification?",
+     "o": [
+      "Planter l’appareil ou exécuter du code en root",
+      "Seulement lire les journaux",
+      "Changer l’heure"
+     ],
+     "a": 0,
+     "w": "Un plantage ou une exécution de code en tant que root."
+    },
+    {
+     "q": "Existe-t-il un contournement selon Cisco?",
+     "o": [
+      "Oui, désactiver le Wi-Fi",
+      "Non, il faut mettre à jour",
+      "Oui, redémarrer chaque jour"
+     ],
+     "a": 1,
+     "w": "Aucun contournement : mettre à jour."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-scrs",
+   "date": "2026-12-19",
+   "prio": 3,
+   "cat": "Politique",
+   "t": "Le directeur du SCRS lie l’Iran aux tirs visant des synagogues et le consulat américain à Toronto",
+   "s": "« Les marques de l’art de faire iranien »",
+   "maj": "À jour : 19 déc. 2026",
+   "pic": "loi",
+   "src": [
+    "https://www.adn.com/nation-world/2026/12/16/canadas-spy-chief-points-to-possible-iranian-role-in-shootings-at-synagogues-and-us-consulate/",
+    "https://www.ctvnews.ca/politics/article/head-of-canadas-spy-agency-links-iran-to-attacks-on-canadas-jewish-community-shooting-at-us-consulate/",
+    "https://www.devdiscourse.com/article/international/4022456-reuters-world-news-summary"
+   ],
+   "cards": [
+    {
+     "h": "Le discours",
+     "b": "Le 16 décembre, dans son discours annuel à Ottawa, le directeur du SCRS, Dan Rogers, a laissé entendre que l’Iran pourrait être derrière des tirs contre des synagogues, des commerces juifs et le consulat américain à Toronto."
+    },
+    {
+     "h": "Ses mots",
+     "b": "« Nous observons que ces activités portent les marques de l’art de faire iranien, et nous poursuivons notre enquête. » Il a ajouté que l’Iran a déjà utilisé des mandataires criminels contre des opposants à l’étranger."
+    },
+    {
+     "h": "Les faits cités",
+     "b": "Le consulat américain a été visé le 10 mars et le 27 juillet, sans blessé, et deux boulangeries appartenant à des Juifs ont été touchées par des tirs. Le SCRS a aussi écarté du Canada un individu soupçonné d’opérations pour le renseignement iranien."
+    },
+    {
+     "h": "Les autres menaces",
+     "b": "Selon Rogers, la Russie utilise des tactiques semblables par mandataires criminels et considère le Canada comme une cible légitime, sans en faire une priorité. Selon Reuters, il a nommé la Russie, l’Iran et la Chine comme menaces en hausse, mais pas l’Inde."
+    },
+    {
+     "h": "Les réserves",
+     "b": "Il a « suggéré » un lien, il ne l’a pas établi. Les autorités canadiennes travaillent avec le FBI pour déterminer qui a commandé les attaques. L’Iran a nié toute implication dans des attaques semblables ailleurs."
+    },
+    {
+     "q": "Qui est le directeur du SCRS cité?",
+     "o": [
+      "Dan Rogers",
+      "Mark Carney",
+      "Gadi Eisenkot"
+     ],
+     "a": 0,
+     "w": "Dan Rogers, dans son discours annuel du 16 décembre."
+    },
+    {
+     "q": "Le lien avec l’Iran est-il établi?",
+     "o": [
+      "Oui, prouvé en cour",
+      "Non, il l’a suggéré et l’enquête continue",
+      "Il a été exclu"
+     ],
+     "a": 1,
+     "w": "Il a suggéré un lien, l’enquête se poursuit."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-echange",
+   "date": "2026-12-19",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Russie et Ukraine échangent des prisonniers : le plus grand échange de la guerre",
+   "s": "Plus de 2 000 libérations en deux jours",
+   "maj": "À jour : 19 déc. 2026",
+   "pic": "double",
+   "src": [
+    "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys",
+    "https://www.adn.com/nation-world/2026/12/16/russia-ukraine-conduct-their-biggest-prisoner-swap-as-us-envoys-watch/",
+    "https://www.devdiscourse.com/article/international/4022456-reuters-world-news-summary"
+   ],
+   "cards": [
+    {
+     "big": "502",
+     "b": "Le mercredi 16 décembre, la Russie et l’Ukraine ont échangé chacune 502 prisonniers, pour la deuxième journée d’affilée. En deux jours, un peu plus de 2 000 personnes ont été libérées."
+    },
+    {
+     "h": "Un échange supervisé par les États-Unis",
+     "b": "Les envoyés américains Steve Witkoff et Jared Kushner assistaient à l’échange, à la frontière du Bélarus. L’entente est née de pourparlers à Abou Dabi en novembre et d’un appel Trump-Poutine, annoncée le 11 décembre."
+    },
+    {
+     "h": "Le total prévu",
+     "b": "Donald Trump dit que les dirigeants ont convenu d’un total de 3 404 prisonniers, moitié de chaque côté. Le rapport entre ce chiffre et les 2 000 libérés n’est pas précisé dans les sources."
+    },
+    {
+     "h": "La suite",
+     "b": "L’ambassadeur de Russie au Bélarus, Boris Gryzlov, annonce 700 soldats de plus avant la fin de l’année. Volodymyr Zelensky dit que d’autres échanges sont prévus."
+    },
+    {
+     "h": "Ce que ça ne règle pas",
+     "b": "Selon l’article, l’échange ne lève pas les grands obstacles à une paix : les deux camps restent loin l’un de l’autre. Les échanges sont l’un des rares domaines d’entente."
+    },
+    {
+     "q": "Combien de prisonniers chaque camp a-t-il remis le 16 décembre?",
+     "o": [
+      "502",
+      "50",
+      "5 000"
+     ],
+     "a": 0,
+     "w": "502 de chaque côté."
+    },
+    {
+     "q": "Qui a supervisé l’échange?",
+     "o": [
+      "Witkoff et Kushner",
+      "Guterres",
+      "Macron"
+     ],
+     "a": 0,
+     "w": "Les envoyés américains Steve Witkoff et Jared Kushner."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-apollo17",
+   "date": "2026-12-19",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "19 décembre 1972 : Apollo 17 amerrit, fin de la première phase de l’exploration lunaire",
+   "s": "Douze jours et près de 14 heures dans l’espace",
+   "maj": "Anniversaire, 19 décembre",
+   "pic": "soleil",
+   "src": [
+    "https://www.nasa.gov/history/50-years-ago-apollo-17-splash-down-ends-the-beginning-of-lunar-exploration/",
+    "https://www.nasa.gov/missions/apollo/apollo-17-mission-details/"
+   ],
+   "cards": [
+    {
+     "big": "12 j 13 h",
+     "b": "Apollo 17, lancée le 7 décembre 1972, amerrit le 19 décembre dans le Pacifique, près des Samoa américaines et du navire USS Ticonderoga. La mission a duré 12 jours, 13 heures et 52 minutes."
+    },
+    {
+     "h": "L’équipage",
+     "b": "Eugene Cernan (commandant), Harrison Schmitt (pilote du module lunaire) et Ronald Evans (pilote du module de commande). Schmitt est le premier géologue formé à se rendre sur la Lune."
+    },
+    {
+     "h": "Sur la Lune",
+     "b": "Trois sorties lunaires totalisant 22 heures et 4 minutes. Le véhicule lunaire à batterie a parcouru 30,5 km."
+    },
+    {
+     "h": "Les échantillons",
+     "b": "Les astronautes ont rapporté 110,4 kg de matériaux lunaires."
+    },
+    {
+     "h": "La fin d’une ère",
+     "b": "NASA décrit cet amerrissage comme la fin de la première phase de l’exploration lunaire humaine."
+    },
+    {
+     "q": "En quelle année Apollo 17 a-t-elle amerri?",
+     "o": [
+      "1972",
+      "1969",
+      "1981"
+     ],
+     "a": 0,
+     "w": "Le 19 décembre 1972."
+    },
+    {
+     "q": "Quelle était la spécialité de Harrison Schmitt?",
+     "o": [
+      "Géologue",
+      "Pilote de chasse",
+      "Médecin"
+     ],
+     "a": 0,
+     "w": "Il était le premier géologue formé à aller sur la Lune."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-cvss",
+   "date": "2026-12-19",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "CVSS 10,0 : ce que veut dire la cote d’une faille (et ce qu’elle ne dit pas)",
+   "s": "De 0 à 10, selon la facilité et l’impact",
+   "maj": "À jour : 19 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.first.org/cvss/specification-document",
+    "https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System",
+    "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+   ],
+   "cards": [
+    {
+     "h": "Deux étiquettes différentes",
+     "b": "Un CVE est le numéro d’identification d’une faille connue, au format CVE-année-numéro (par exemple CVE-2026-131524). Le CVSS est une note de gravité de 0 à 10, entretenue par FIRST."
+    },
+    {
+     "h": "L’échelle",
+     "b": "0,1 à 3,9 : faible. 4,0 à 6,9 : moyenne. 7,0 à 8,9 : élevée. 9,0 à 10,0 : critique. Selon FIRST, l’usage de ces étiquettes est facultatif."
+    },
+    {
+     "h": "Ce que la note de base mesure",
+     "b": "La facilité d’exploitation et l’impact. Par exemple : vecteur d’attaque (réseau, physique, etc.), complexité de l’attaque, privilèges requis (aucun, faibles, élevés) et interaction de l’utilisateur."
+    },
+    {
+     "h": "Pourquoi la faille Cisco a 10,0",
+     "b": "Accessible par le réseau, sans authentification, avec exécution de code en root possible : ce qui correspond au haut de l’échelle. Les autres groupes de mesures (menace, environnement) ajustent la note selon le contexte."
+    },
+    {
+     "h": "Ses limites",
+     "b": "Selon FIRST, des facteurs comme les pertes financières ou le nombre de clients touchés sont hors de son champ. Wikipédia (en anglais) ajoute qu’il n’est pas conçu pour prioriser les correctifs, et suggère de le combiner avec EPSS, qui prédit la probabilité d’exploitation."
+    },
+    {
+     "q": "Que mesure surtout la note de base CVSS?",
+     "o": [
+      "La facilité d’exploitation et l’impact",
+      "Le prix du correctif",
+      "Le nombre de clients"
+     ],
+     "a": 0,
+     "w": "La facilité d’exploitation et l’impact."
+    },
+    {
+     "q": "Une note de 9,5 est classée…",
+     "o": [
+      "Faible",
+      "Moyenne",
+      "Critique"
+     ],
+     "a": 2,
+     "w": "9,0 à 10,0 : critique."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-roulezvert",
+   "date": "2026-12-19",
+   "prio": 2,
+   "cat": "Auto",
+   "t": "Roulez vert : l’aide pour une voiture électrique change le 1er janvier 2027",
+   "s": "3 000 $ pour un véhicule neuf de moins de 40 000 $",
+   "maj": "À jour : 19 déc. 2026",
+   "pic": "courbe",
+   "src": [
+    "https://www.mnp.ca/fr/points-de-vue/bibliotheque/faits-saillants-mise-economique-financiere-2026-du-quebec",
+    "https://www.narcity.com/fr/mise-a-jour-economique-quebec-2026-impacts-portefeuille"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui est annoncé",
+     "b": "Dans sa mise à jour économique du 10 décembre, le gouvernement du Québec prolonge Roulez vert, avec de nouveaux montants à partir du 1er janvier 2027."
+    },
+    {
+     "big": "3 000 $",
+     "b": "Pour un véhicule électrique neuf de moins de 40 000 $, l’aide passe de 2 000 $ à 3 000 $. Entre 40 000 $ et 50 000 $, elle est de 2 000 $."
+    },
+    {
+     "h": "Les autres catégories",
+     "b": "Selon Narcity : 1 000 $ pour un hybride rechargeable neuf ou un électrique d’occasion, et 500 $ pour une moto électrique. Les véhicules de 50 000 $ à 65 000 $ ne sont plus admissibles après le 31 décembre."
+    },
+    {
+     "h": "En 2029",
+     "b": "Le rabais pour les électriques neufs baisse de 1 000 $, et les autres rabais disparaissent."
+    },
+    {
+     "h": "Avant d’acheter",
+     "b": "Vérifie l’admissibilité du modèle précis et la date de livraison sur les pages officielles du programme. Les sources lues ne précisent pas les règles de transition pour les achats de décembre."
+    },
+    {
+     "q": "Quelle aide en 2027 pour un électrique neuf à moins de 40 000 $?",
+     "o": [
+      "1 000 $",
+      "3 000 $",
+      "6 000 $"
+     ],
+     "a": 1,
+     "w": "3 000 $, contre 2 000 $ avant."
+    },
+    {
+     "q": "Que se passe-t-il en 2029?",
+     "o": [
+      "Le rabais des neufs baisse de 1 000 $",
+      "Le rabais double",
+      "Rien"
+     ],
+     "a": 0,
+     "w": "Le rabais des électriques neufs baisse de 1 000 $."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-solstice21",
+   "date": "2026-12-19",
+   "prio": 2,
+   "cat": "Science",
+   "t": "Solstice d’hiver : le 21 décembre à 15 h 50, heure de Montréal",
+   "s": "Le jour le plus court de l’année",
+   "maj": "À jour : 19 déc. 2026",
+   "pic": "soleil",
+   "src": [
+    "https://starwalk.space/fr/news/winter-solstice-shortest-day-of-the-year",
+    "https://calendriersolaire.com/solstice-d-hiver?city=ca%2Fmontreal"
+   ],
+   "cards": [
+    {
+     "big": "15 h 50",
+     "b": "Le solstice d’hiver 2026 a lieu le lundi 21 décembre à 20 h 50 UTC, soit 15 h 50 à Montréal. L’instant est le même partout dans le monde."
+    },
+    {
+     "h": "Ce qui se passe",
+     "b": "C’est le moment où l’hémisphère Nord est le plus incliné à l’opposé du Soleil. Il reçoit le moins de lumière du jour de l’année : jour le plus court, nuit la plus longue, début de l’hiver astronomique."
+    },
+    {
+     "h": "À Montréal",
+     "b": "Le jour dure 8 h 42, avec un lever du soleil à 7 h 31 et un coucher à 16 h 13. C’est 6 h 58 de moins que le 21 juin."
+    },
+    {
+     "h": "Dans l’hémisphère Sud",
+     "b": "Au même moment, c’est le solstice d’été : l’hémisphère Sud est le plus incliné vers le Soleil."
+    },
+    {
+     "h": "Sources des heures",
+     "b": "Les heures viennent de calendriersolaire.com (calcul pour Montréal) et de Star Walk (l’instant en UTC)."
+    },
+    {
+     "q": "À quelle heure a lieu le solstice à Montréal?",
+     "o": [
+      "15 h 50",
+      "8 h 42",
+      "7 h 31"
+     ],
+     "a": 0,
+     "w": "15 h 50 le 21 décembre (20 h 50 UTC)."
+    },
+    {
+     "q": "Que se passe-t-il dans l’hémisphère Sud au même moment?",
+     "o": [
+      "Solstice d’été",
+      "Équinoxe",
+      "Rien de spécial"
+     ],
+     "a": 0,
+     "w": "C’est le solstice d’été."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-indexation",
+   "date": "2026-12-19",
+   "prio": 2,
+   "cat": "Argent",
+   "t": "Impôts 2027 au Québec : les seuils sont indexés de 3,15 %",
+   "s": "Le montant personnel de base passe à 19 549 $",
+   "maj": "À jour : 19 déc. 2026",
+   "pic": "pareto",
+   "src": [
+    "https://www.quebec.ca/nouvelles/actualites/details/indexation-des-parametres-du-regime-dimposition-des-particuliers-des-prestations-dassistance-sociale-et-de-certains-tarifs-gouvernementaux-pour-lannee-dimposition-2027-73467",
+    "https://www.narcity.com/fr/tranches-imposition-impots-2027-quebec-indexation"
+   ],
+   "cards": [
+    {
+     "big": "3,15 %",
+     "b": "Québec indexe son régime d’imposition des particuliers de 3,15 % au 1er janvier 2027, contre 2,05 % pour 2026. Les taux restent les mêmes, mais les seuils montent."
+    },
+    {
+     "h": "Les tranches 2027",
+     "b": "14 % jusqu’à 56 055 $. 19 % de 56 055 $ à 112 105 $. 24 % de 112 105 $ à 136 410 $. 25,75 % au-delà. En 2026, la première tranche s’arrêtait à 54 345 $."
+    },
+    {
+     "h": "Le montant personnel de base",
+     "b": "Il passe de 18 952 $ à 19 549 $. Selon Narcity, cela réduit l’impôt d’environ 84 $."
+    },
+    {
+     "h": "Ce que dit le gouvernement",
+     "b": "Québec parle d’une protection du pouvoir d’achat de 1,4 G$ pour l’année d’imposition 2027, dont 1,3 G$ d’allègement fiscal et plus de 94 M$ d’aide sociale additionnelle."
+    },
+    {
+     "h": "À retenir",
+     "b": "Indexer, ce n’est pas baisser les taux : tu paies ton taux sur une plus grande tranche de revenu. C’est une information générale, pas un conseil fiscal."
+    },
+    {
+     "q": "Quel est le taux d’indexation 2027?",
+     "o": [
+      "3,15 %",
+      "2,05 %",
+      "1 %"
+     ],
+     "a": 0,
+     "w": "3,15 %, contre 2,05 % en 2026."
+    },
+    {
+     "q": "Les taux d’imposition changent-ils?",
+     "o": [
+      "Oui, ils baissent",
+      "Non, les seuils sont indexés",
+      "Ils doublent"
+     ],
+     "a": 1,
+     "w": "Les taux restent les mêmes, les seuils montent."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-tvq",
+   "date": "2026-12-19",
+   "prio": 2,
+   "cat": "Québec",
+   "t": "La TVQ revient le 15 février 2027 sur certains aliments et le papier de toilette",
+   "s": "Une mesure en vigueur depuis juillet 2026 est abolie",
+   "maj": "À jour : 19 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://www.revenuquebec.ca/fr/salle-de-presse/nouvelles-fiscales/details/2026-12-08/abolition-de-la-mesure-de-detaxation-de-certains-produits-dans-le-regime-de-la-tvq/",
+    "https://www.quebec.ca/nouvelles/actualites/details/le-ministre-des-finances-annonce-labolition-de-la-detaxation-de-produits-alimentaires-et-dhygiene-specifiques-pour-financer-laide-alimentaire-73390"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui change",
+     "b": "Selon Revenu Québec, la détaxation de certains produits prend fin le 15 février 2027. La TVQ s’appliquera de nouveau aux fournitures faites après le 14 février. La mesure était en vigueur depuis le 15 juillet 2026."
+    },
+    {
+     "h": "Quels produits",
+     "b": "Revenu Québec donne des exemples : crème glacée, pâtisseries sucrées, salades de fruits, plateaux de légumes, graines et noix salées ou assaisonnées, certains mélanges de céréales, graines, noix ou fruits séchés, papier hygiénique et mouchoirs."
+    },
+    {
+     "big": "439,5 M$",
+     "b": "C’est le montant que Québec prévoit récupérer sur cinq ans, dont 12,5 M$ en 2026-2027, selon le gouvernement."
+    },
+    {
+     "h": "À quoi ça servira",
+     "b": "Selon Québec.ca, les sommes financeront 22,5 M$ de mesures de sécurité alimentaire dès cette année, puis plus de 100 M$ par année pour les organismes d’aide alimentaire dès l’an prochain."
+    },
+    {
+     "h": "Des détails",
+     "b": "Les règles de la TPS ne changent pas. La répartition des 100 M$ sera annoncée dans le budget 2027-2028. L’abolition a été annoncée le 7 décembre 2026."
+    },
+    {
+     "q": "Quand la TVQ revient-elle sur ces produits?",
+     "o": [
+      "Le 15 février 2027",
+      "Le 1er janvier 2027",
+      "Le 15 juillet 2026"
+     ],
+     "a": 0,
+     "w": "La TVQ s’applique de nouveau après le 14 février 2027."
+    },
+    {
+     "q": "La TPS est-elle touchée?",
+     "o": [
+      "Oui",
+      "Non",
+      "Seulement pour le papier"
+     ],
+     "a": 1,
+     "w": "Les règles de la TPS ne changent pas."
+    }
+   ]
+  },
+  {
+   "id": "d-20261219-lepen",
+   "date": "2026-12-19",
+   "prio": 2,
+   "cat": "Monde",
+   "t": "Marine Le Pen : la Cour de cassation refuse de transmettre ses questions au Conseil constitutionnel",
+   "s": "Son pourvoi sera examiné le 4 mars",
+   "maj": "À jour : 19 déc. 2026",
+   "pic": "hemi",
+   "src": [
+    "https://aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge",
+    "https://www.parismatch.be/actualites/monde/2026/12/17/marine-le-pen-la-cour-de-cassation-a-tranche-NOXK4KJYMFG6NPWKX74EB3MVDM/"
+   ],
+   "cards": [
+    {
+     "h": "La décision",
+     "b": "Le 16 décembre, la Cour de cassation a refusé de renvoyer au Conseil constitutionnel les questions prioritaires de constitutionnalité (QPC) soulevées par Marine Le Pen. C’est un revers, mais son pourvoi principal n’est pas écarté."
+    },
+    {
+     "h": "L’argument de la défense",
+     "b": "Selon Al Jazeera, la défense soutenait que les fonds de l’Union européenne ne sont pas des fonds publics. Le Pen nie tout acte répréhensible."
+    },
+    {
+     "big": "4 mars",
+     "b": "La Cour examinera son pourvoi le 4 mars, avec une décision attendue environ un mois plus tard. Le premier tour de la présidentielle est le 18 avril 2027 et le second, le 2 mai."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Selon Al Jazeera, elle a été déclarée coupable en mars 2025 de détournement de fonds de l’UE pour payer du personnel de son parti, avec inéligibilité immédiate. Une décision de l’été 2026 a ensuite ajusté son inéligibilité, ce qui lui ouvrait la voie à une candidature."
+    },
+    {
+     "h": "Ce qu’on ne sait pas",
+     "b": "Le résultat du pourvoi, attendu environ un mois après l’audience du 4 mars."
+    },
+    {
+     "q": "Quelle cour a rendu cette décision?",
+     "o": [
+      "La Cour de cassation",
+      "La Cour suprême du Canada",
+      "La Cour européenne"
+     ],
+     "a": 0,
+     "w": "La Cour de cassation française."
+    },
+    {
+     "q": "Quand son pourvoi sera-t-il examiné?",
+     "o": [
+      "Le 4 mars",
+      "Le 18 avril",
+      "Le 2 mai"
+     ],
+     "a": 0,
+     "w": "Le 4 mars, avant le premier tour du 18 avril."
     }
    ]
   }
