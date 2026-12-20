@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -5931,6 +5931,569 @@
      ],
      "a": 0,
      "w": "Le 4 mars, avant le premier tour du 18 avril."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-github",
+   "date": "2026-12-20",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "GitHub : 4 300 dépôts internes copiés, via une extension VS Code piégée",
+   "s": "Le bilan final de l’attaque de mai",
+   "maj": "À jour : 20 déc. 2026 (mise à jour de décembre)",
+   "pic": "cadenas",
+   "src": [
+    "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident",
+    "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+   ],
+   "cards": [
+    {
+     "big": "4 300",
+     "b": "Dans sa mise à jour de décembre, GitHub dit que des attaquants ont copié environ 4 300 dépôts internes, environ 500 de plus que les 3 800 annoncés le 20 mai."
+    },
+    {
+     "h": "La chaîne d’attaque",
+     "b": "Le 11 mai, 42 paquets npm @tanstack sont piégés avec un voleur d’identifiants. Le 18 mai, un jeton volé sert à publier un Nx Console 18.95.0 malveillant. Il s’installe seul sur l’ordinateur d’un employé de GitHub et lui vole un jeton OAuth."
+    },
+    {
+     "h": "Ce que les attaquants ont fait",
+     "b": "Avec ce jeton et des identifiants de robots compromis, ils ont copié les dépôts et fait exécuter des workflows dans 11 dépôts pour extraire des secrets. L’intrusion a été maîtrisée le 23 mai."
+    },
+    {
+     "h": "Les données de clients",
+     "b": "GitHub affirme qu’aucune donnée hébergée chez ses clients n’a été touchée. Les dépôts internes contenaient surtout des données opérationnelles, parfois des noms et des coordonnées d’affaires. Une clé servant à signer les mises à jour de GitHub Enterprise Server a été copiée, remplacée en mai, sans mauvais usage connu."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "L’auteur n’est pas nommé : un groupe appelé TeamPCP a revendiqué l’attaque, selon OX Security, mais GitHub ne l’a pas confirmé. Le nombre de clients touchés n’est pas divulgué."
+    },
+    {
+     "q": "Comment les attaquants ont-ils obtenu l’accès à GitHub?",
+     "o": [
+      "Un jeton OAuth volé par une extension VS Code piégée",
+      "Un appel téléphonique",
+      "Une clé USB"
+     ],
+     "a": 0,
+     "w": "Une version malveillante de l’extension Nx Console a volé un jeton OAuth."
+    },
+    {
+     "q": "GitHub dit que les données hébergées chez ses clients ont été…",
+     "o": [
+      "Toutes copiées",
+      "Non touchées",
+      "Vendues"
+     ],
+     "a": 1,
+     "w": "Selon GitHub, elles n’ont pas été touchées."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-akira",
+   "date": "2026-12-20",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Rançongiciel Akira : la police saisit plus de 300 serveurs et domaines",
+   "s": "« Opération Dystopia », menée par Europol et Eurojust",
+   "maj": "À jour : 20 déc. 2026",
+   "pic": "courriel",
+   "src": [
+    "https://bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
+    "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/"
+   ],
+   "cards": [
+    {
+     "h": "L’opération",
+     "b": "L’opération Dystopia a eu lieu le 9 décembre et Europol l’a annoncée le 14. Une douzaine de pays y ont participé, avec Europol et Eurojust comme coordonnateurs."
+    },
+    {
+     "big": "300+",
+     "b": "Plus de 300 serveurs et domaines ont été saisis ou mis hors service, et plus de 750 serveurs ont été copiés. Plus de 3 millions d’euros en cryptomonnaie et en argent ont été saisis."
+    },
+    {
+     "h": "Une arrestation",
+     "b": "Un Ukrainien de 25 ans a été arrêté en Roumanie. Europol le décrit comme un hébergeur « à toute épreuve » (bulletproof hosting) pour Akira et d’autres groupes."
+    },
+    {
+     "h": "Les chiffres du gang",
+     "b": "Akira aurait extorqué environ 355 M€, dont environ 224 M€ payés depuis septembre 2025. Plus de 12 000 organisations victimes ont été identifiées, et les autorités allemandes ont envoyé plus de 1 650 avis à des victimes."
+    },
+    {
+     "h": "Ce qui reste incertain",
+     "b": "Selon BleepingComputer, le site où le gang publie les données volées est resté en ligne. Les sources ne disent pas si d’autres arrestations ont eu lieu ni si le groupe peut reprendre ses activités."
+    },
+    {
+     "q": "Que fait un hébergeur « bulletproof »?",
+     "o": [
+      "Il héberge des serveurs de criminels sans les couper",
+      "Il protège contre les balles",
+      "Il vend des antivirus"
+     ],
+     "a": 0,
+     "w": "Il héberge des activités criminelles sans collaborer avec les autorités."
+    },
+    {
+     "q": "Combien de serveurs et domaines ont été saisis ou perturbés?",
+     "o": [
+      "Plus de 300",
+      "Une dizaine",
+      "Plus de 30 000"
+     ],
+     "a": 0,
+     "w": "Plus de 300, selon les sources."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-voteconfiance",
+   "date": "2026-12-20",
+   "prio": 3,
+   "cat": "Politique",
+   "t": "Québec : le gouvernement minoritaire du PQ survit au vote de confiance, 77 à 46",
+   "s": "Le Parti conservateur du Québec a appuyé le gouvernement",
+   "maj": "À jour : 20 déc. 2026 (vote du 11 déc.)",
+   "pic": "hemi",
+   "src": [
+    "https://www.bnnbloomberg.ca/business/politics/2026/12/11/minority-parti-quebecois-government-survives-confidence-vote-as-it-wraps-up-session/",
+    "https://www.noovo.info/videos/2026/12/11/le-plq-et-qs-ont-vote-pour-tenter-de-faire-chuter-le-gouvernement-affirme-pspp/"
+   ],
+   "cards": [
+    {
+     "h": "Le vote",
+     "b": "Le 11 décembre, l’Assemblée nationale a voté sur le discours inaugural du premier ministre Paul St-Pierre Plamondon, prononcé le 2 décembre. Le gouvernement minoritaire du Parti québécois a survécu, par 77 voix contre 46."
+    },
+    {
+     "h": "Qui a voté comment",
+     "b": "Les conservateurs d’Éric Duhaime ont soutenu le gouvernement, selon Bloomberg. Les libéraux et Québec solidaire ont voté contre. PSPP affirme que les deux partis ont voté pour tenter de faire tomber son gouvernement."
+    },
+    {
+     "h": "Pourquoi c’est important",
+     "b": "Un gouvernement minoritaire doit conserver la confiance de l’Assemblée pour rester en place. C’était la première session depuis l’élection du 5 octobre."
+    },
+    {
+     "h": "Ce qui s’en vient",
+     "b": "Les travaux reprennent au début de février, au lieu de la fin de janvier. Le premier ministre prévoit des annonces entre le 15 et le 29 janvier, date de la fin des 100 premiers jours."
+    },
+    {
+     "h": "Un dossier à suivre",
+     "b": "Il a dit que le gouvernement mettrait à jour sa politique sur la taxe de vente des biens usagés d’ici là. Les détails de cette mise à jour ne sont pas encore connus."
+    },
+    {
+     "q": "Quel était le résultat du vote de confiance?",
+     "o": [
+      "77 contre 46",
+      "46 contre 77",
+      "Égalité"
+     ],
+     "a": 0,
+     "w": "Le gouvernement a survécu par 77 voix contre 46."
+    },
+    {
+     "q": "Quand les travaux de l’Assemblée reprennent-ils?",
+     "o": [
+      "Début février",
+      "Mi-décembre",
+      "Mars"
+     ],
+     "a": 0,
+     "w": "Au début de février, après un report depuis la fin janvier."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-louisiane",
+   "date": "2026-12-20",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "20 décembre 1803 : la Louisiane passe de la France aux États-Unis",
+   "s": "Quinze millions de dollars pour 530 000 milles carrés",
+   "maj": "Anniversaire, 20 décembre",
+   "pic": "votes",
+   "src": [
+    "https://www.nps.gov/articles/000/louisiana-territory-officially-transferred.htm",
+    "https://constitutioncenter.org/blog/on-this-day-the-louisiana-purchase-is-completed"
+   ],
+   "cards": [
+    {
+     "big": "15 M$",
+     "b": "Le 20 décembre 1803, la Nouvelle-Orléans voit le transfert officiel de la Louisiane de la France aux États-Unis. Le prix : 15 millions de dollars pour environ 530 000 milles carrés, ce qui double le pays, selon le Centre national de la Constitution."
+    },
+    {
+     "h": "Qui négocie",
+     "b": "Napoléon propose de vendre. Thomas Jefferson envoie James Monroe se joindre à Robert Livingston pour négocier. Le Sénat ratifie le traité le 20 octobre 1803, par 24 voix contre 7."
+    },
+    {
+     "h": "La cérémonie",
+     "b": "Jefferson charge William Claiborne et le général James Wilkinson de recevoir le territoire. Le drapeau américain est hissé sur la Nouvelle-Orléans, selon le Centre de la Constitution. La cérémonie a lieu au Cabildo, selon le Service des parcs."
+    },
+    {
+     "h": "Un passage rapide par la France",
+     "b": "L’Espagne n’avait rendu la Louisiane à la France que le 30 novembre : la France l’a donc détenue pendant 20 jours avant de la transférer."
+    },
+    {
+     "h": "Pas tout d’un coup",
+     "b": "La Haute-Louisiane, centrée sur Saint-Louis, est restée sous contrôle espagnol jusqu’à une cérémonie semblable au début de mars 1804."
+    },
+    {
+     "q": "Combien les États-Unis ont-ils payé pour la Louisiane?",
+     "o": [
+      "15 millions $",
+      "150 millions $",
+      "1,5 million $"
+     ],
+     "a": 0,
+     "w": "15 millions de dollars."
+    },
+    {
+     "q": "Combien de temps la France a-t-elle détenu la Louisiane avant la vente?",
+     "o": [
+      "20 jours",
+      "20 ans",
+      "2 mois"
+     ],
+     "a": 0,
+     "w": "Du 30 novembre au 20 décembre 1803."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-oauth",
+   "date": "2026-12-20",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne un jeton OAuth, et pourquoi le voler est grave",
+   "s": "Un accès sans donner son mot de passe",
+   "maj": "À jour : 20 déc. 2026",
+   "pic": "cle",
+   "src": [
+    "https://datatracker.ietf.org/doc/html/rfc6749",
+    "https://oauth.net/2/",
+    "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident"
+   ],
+   "cards": [
+    {
+     "h": "Le problème de départ",
+     "b": "Sans OAuth, une application tierce qui veut accéder à tes données doit connaître ton mot de passe. L’exemple de la norme RFC 6749 : un service d’impression qui accède à tes photos sans que tu lui donnes ton nom d’utilisateur ni ton mot de passe."
+    },
+    {
+     "h": "Les quatre rôles",
+     "b": "Le propriétaire de la ressource (toi), le serveur de ressources (qui héberge tes données), le client (l’application qui agit en ton nom) et le serveur d’autorisation, qui délivre des jetons après t’avoir authentifié."
+    },
+    {
+     "h": "Le jeton d’accès",
+     "b": "C’est une chaîne de caractères qui représente une portée précise (ce qu’on a le droit de faire) et une durée. Il peut avoir une durée plus courte et moins de permissions que ce que le propriétaire a autorisé."
+    },
+    {
+     "h": "Pourquoi le voler est grave",
+     "b": "Le client utilise le jeton à la place du mot de passe : qui détient le jeton peut accéder aux ressources visées. Chez GitHub, un jeton OAuth volé sur l’ordinateur d’un employé a suffi pour copier des dépôts internes."
+    },
+    {
+     "h": "Limiter les dégâts",
+     "b": "La norme prévoit qu’un jeton peut avoir moins de permissions et une durée plus courte que ce que le propriétaire a autorisé, ce qui limite les dégâts s’il est volé. OAuth 2.0 est développé par le groupe de travail OAuth de l’IETF."
+    },
+    {
+     "q": "À quoi sert un jeton d’accès OAuth?",
+     "o": [
+      "À accéder à des ressources sans partager le mot de passe",
+      "À chiffrer un fichier",
+      "À payer en ligne"
+     ],
+     "a": 0,
+     "w": "Il remplace le mot de passe auprès du serveur de ressources."
+    },
+    {
+     "q": "Qu’est-ce que la « portée » (scope) d’un jeton?",
+     "o": [
+      "Ce qu’il permet de faire",
+      "Sa couleur",
+      "Sa taille"
+     ],
+     "a": 0,
+     "w": "L’étendue des permissions accordées."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-casque",
+   "date": "2026-12-20",
+   "prio": 2,
+   "cat": "Sport",
+   "t": "Ski et planche : le casque protège, mais il faut le remplacer après un impact",
+   "s": "Un casque à impact unique ne se réutilise pas",
+   "maj": "À jour : 20 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/prevention-blessures/securite-relative-casques.html",
+    "https://parachute.ca/en/sujet-blessure/sports-et-loisirs-dhiver/ski-et-planche-a-neige/"
+   ],
+   "cards": [
+    {
+     "h": "À quoi ça sert",
+     "b": "Selon Santé Canada, un casque aide à prévenir les blessures graves à la tête, comme les commotions et les fractures du crâne, en absorbant une partie de la force d’un impact."
+    },
+    {
+     "h": "Un seul impact",
+     "b": "Les casques de ski et de planche à neige sont conçus pour un impact unique : il faut les remplacer après un coup, même si on ne voit aucun dommage. Remplace aussi un casque fissuré, bosselé, aux sangles abîmées ou qui ne te va plus."
+    },
+    {
+     "h": "Les normes",
+     "b": "Pour le ski et la planche, Santé Canada cite EN 1077, ASTM F2040, Snell RS-98 et CSA Z263.1. Évite le casque usagé dont tu ignores l’histoire. L’ajustement : il ne doit ni bouger ni pivoter."
+    },
+    {
+     "h": "Les conseils de Parachute",
+     "b": "Ne skie pas seul, échauffe-toi et étire-toi, reste sur les pistes balisées, sois prudent aux premières et dernières descentes de la journée, et arrête avant d’être fatigué ou à la tombée de la nuit."
+    },
+    {
+     "h": "Les fixations",
+     "b": "Fais vérifier tes fixations au moins une fois par année et assure-toi que l’équipement est bien ajusté. Parachute recommande un casque certifié surtout pour les enfants, les surfeurs et les environnements à haut risque."
+    },
+    {
+     "q": "Quand remplacer un casque de ski?",
+     "o": [
+      "Après un impact, même sans dommage visible",
+      "Tous les 10 ans seulement",
+      "Jamais"
+     ],
+     "a": 0,
+     "w": "Après un impact, car il est conçu pour un seul."
+    },
+    {
+     "q": "Quand les blessures sont-elles les plus fréquentes, selon Parachute?",
+     "o": [
+      "Premières et dernières descentes",
+      "Au dîner",
+      "À la maison"
+     ],
+     "a": 0,
+     "w": "Aux premières et dernières descentes de la journée."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-depression",
+   "date": "2026-12-20",
+   "prio": 2,
+   "cat": "Santé",
+   "t": "Dépression saisonnière : quand le manque de lumière pèse",
+   "s": "Une lampe 30 minutes par jour aide souvent",
+   "maj": "À jour : 20 déc. 2026",
+   "pic": "lune",
+   "src": [
+    "https://www.protegez-vous.ca/sante-et-alimentation/sos-deprime-hivernale",
+    "https://www.rcpsych.ac.uk/mental-health/translations/french/trouble-affectif-saisonnier"
+   ],
+   "cards": [
+    {
+     "h": "Les signes",
+     "b": "Baisse d’énergie et de moral, difficulté à se lever, problèmes de sommeil. Ce qui la distingue : plus de sommeil, des envies de glucides, un retour chaque automne et une disparition au printemps. Un diagnostic exige deux épisodes sur deux années."
+    },
+    {
+     "h": "La cause probable",
+     "b": "Moins de lumière en automne et en hiver. On ne sait pas exactement comment la lumière agit. Une théorie avancée : moins de sérotonine et plus de mélatonine."
+    },
+    {
+     "h": "Les conseils de base",
+     "b": "Sors à la lumière du jour, bouge (si possible dehors), garde un sommeil régulier, mange équilibré et parles-en à tes proches."
+    },
+    {
+     "big": "30 min",
+     "b": "La luminothérapie est le traitement de première ligne : une lampe sans ultraviolets chaque jour. Protégez-Vous parle d’environ 30 minutes et d’une efficacité chez environ 60 % des patients. Le Collège royal de psychiatres britannique parle de 30 à 60 minutes, le matin plutôt qu’après 17 h."
+    },
+    {
+     "h": "Quand consulter",
+     "b": "Consulte un médecin avant d’acheter une lampe, pour confirmer le diagnostic et vérifier les contre-indications (trouble bipolaire, diabète, problèmes oculaires). Si tu es en détresse, parle à un professionnel ou appelle le 9-8-8."
+    },
+    {
+     "q": "Quel traitement est de première ligne?",
+     "o": [
+      "La luminothérapie",
+      "Le jeûne",
+      "Dormir plus"
+     ],
+     "a": 0,
+     "w": "La luminothérapie, selon Protégez-Vous."
+    },
+    {
+     "q": "Quand les symptômes disparaissent-ils habituellement?",
+     "o": [
+      "Au printemps",
+      "En janvier",
+      "Jamais"
+     ],
+     "a": 0,
+     "w": "Au printemps, d’où le caractère saisonnier."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-patecrue",
+   "date": "2026-12-20",
+   "prio": 2,
+   "cat": "Cuisine",
+   "t": "Pâte à biscuits crue : pourquoi il vaut mieux ne pas y goûter",
+   "s": "Le risque, c’est la farine crue",
+   "maj": "À jour : 20 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/conseils-generaux-salubrite/manipuler-farine-toute-securite.html",
+    "https://www.cdc.gov/food-safety/foods/no-raw-dough.html"
+   ],
+   "cards": [
+    {
+     "h": "La farine n’est pas stérile",
+     "b": "Selon Santé Canada, la farine vient de grains cultivés au champ, qui peuvent être contaminés par le sol, l’eau ou des excréments d’animaux. Elle peut contenir E. coli. C’est un ingrédient cru qui doit être cuit."
+    },
+    {
+     "h": "Mouture et blanchiment ne suffisent pas",
+     "b": "Selon les CDC américains, la farine n’est généralement pas traitée pour tuer les germes, et la mouture et le blanchiment ne les éliminent pas. Les œufs crus ou peu cuits peuvent porter Salmonella."
+    },
+    {
+     "h": "Les symptômes",
+     "b": "Santé Canada : de 1 à 10 jours après le contact, nausées, vomissements, crampes, diarrhée parfois sanglante. La plupart des cas passent en 5 à 10 jours. Les aînés, les enfants de 5 ans ou moins et les personnes immunodéprimées sont plus à risque."
+    },
+    {
+     "h": "Les bons gestes",
+     "b": "Ne goûte pas la pâte crue. Fais cuire les préparations qui en contiennent, selon l’emballage. Lave bols, ustensiles et plans de travail à l’eau chaude et au savon, et lave-toi les mains."
+    },
+    {
+     "h": "À éviter aussi",
+     "b": "Ne mets pas de farine crue dans un lait frappé ni dans de la crème glacée maison. Laisse les enfants hors de la pâte à modeler faite de farine crue. Certains magasins vendent de la pâte comestible faite de farine traitée à la chaleur."
+    },
+    {
+     "q": "Quel ingrédient est surtout en cause?",
+     "o": [
+      "La farine crue",
+      "Le sucre",
+      "Le sel"
+     ],
+     "a": 0,
+     "w": "La farine crue, qui n’est pas traitée pour tuer les bactéries."
+    },
+    {
+     "q": "Que tue les bactéries de la farine?",
+     "o": [
+      "La cuisson",
+      "Le blanchiment",
+      "La mouture"
+     ],
+     "a": 0,
+     "w": "Seule la cuisson les tue."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-inscription",
+   "date": "2026-12-20",
+   "prio": 2,
+   "cat": "Voyage",
+   "t": "Voyager à l’étranger : inscris-toi gratuitement auprès d’Affaires mondiales",
+   "s": "Le gouvernement peut te joindre en cas d’urgence",
+   "maj": "À jour : 20 déc. 2026",
+   "pic": "double",
+   "src": [
+    "https://voyage.gc.ca/voyager/inscription",
+    "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2019/02/conseils-a-lintention-des-canadiens-inscrivez-vous-lorsque-vous-voyagez-a-letranger.html",
+    "https://voyage.gc.ca/assistance/info-d-urgence/idce-faq"
+   ],
+   "cards": [
+    {
+     "h": "À quoi ça sert",
+     "b": "L’Inscription des Canadiens à l’étranger permet au gouvernement de t’aviser en cas d’urgence à destination (catastrophe naturelle, troubles civils) ou au Canada, et de te transmettre des mises à jour importantes."
+    },
+    {
+     "h": "Quand et comment",
+     "b": "Idéalement avant de quitter le Canada, mais on peut aussi s’inscrire à l’étranger. L’inscription est gratuite et se fait en ligne ou en personne. Il faut des renseignements sur le voyage, tes coordonnées sur place (dont le numéro de passeport) et une personne à joindre au Canada."
+    },
+    {
+     "h": "Tes renseignements",
+     "b": "Ils sont confidentiels et traités selon la Loi sur la protection des renseignements personnels. Si tu as créé un compte en ligne, tu peux le modifier."
+    },
+    {
+     "h": "Avant de partir",
+     "b": "Laisse à ta famille un itinéraire détaillé et tes coordonnées, donne-leur le numéro du Centre de surveillance et d’intervention d’urgence d’Ottawa (+1 613 996 8885, appels à frais virés acceptés) et garde sous la main le bureau canadien le plus proche."
+    },
+    {
+     "h": "Ce que ça ne promet pas",
+     "b": "Les sources lues ne disent pas que le service garantit une évacuation : il aide à te joindre et à t’informer. Pense aussi à ton assurance voyage : ces pages n’en parlent pas."
+    },
+    {
+     "q": "L’Inscription des Canadiens à l’étranger coûte…",
+     "o": [
+      "Rien, c’est gratuit",
+      "25 $",
+      "100 $ par année"
+     ],
+     "a": 0,
+     "w": "Le service est gratuit."
+    },
+    {
+     "q": "Garantit-il une évacuation, selon les sources?",
+     "o": [
+      "Oui",
+      "Les sources ne le disent pas",
+      "Toujours"
+     ],
+     "a": 1,
+     "w": "Les sources décrivent un service d’aide et d’information, sans promesse d’évacuation."
+    }
+   ]
+  },
+  {
+   "id": "d-20261220-capra",
+   "date": "2026-12-20",
+   "prio": 1,
+   "cat": "Culture",
+   "t": "« La vie est belle » : un flop devenu un classique de Noël",
+   "s": "Première le 20 décembre 1946, à New York",
+   "maj": "Anniversaire, 20 décembre",
+   "pic": "lune",
+   "src": [
+    "https://www.arts.gov/stories/blog/2022/seven-things-you-might-not-know-about-its-wonderful-life",
+    "https://www.mentalfloss.com/article/90135/how-its-wonderful-life-went-box-office-dud-accidental-christmas-tradition",
+    "https://www.lanacion.com.ar/usa/today-in-history-december-20-the-louisiana-purchase-is-completed-nid13122026/"
+   ],
+   "cards": [
+    {
+     "big": "1946",
+     "b": "Le film de Frank Capra, « It’s a Wonderful Life » (La vie est belle), a sa première au Globe Theater de New York le 20 décembre 1946. Selon Mental Floss, RKO avait avancé la sortie à Noël; elle était prévue en janvier 1947."
+    },
+    {
+     "h": "Un échec commercial",
+     "b": "Selon Mental Floss, le film a rapporté environ 3,3 M$ pour un budget estimé à 3,7 M$, donc une perte. Selon le National Endowment for the Arts, RKO le voyait comme un flop et la critique était tiède."
+    },
+    {
+     "h": "Le hasard du droit d’auteur",
+     "b": "En 1974, le détenteur du droit d’auteur a oublié de le renouveler, et le film est tombé dans le domaine public. Les chaînes ont pu le diffuser gratuitement, et il est devenu un classique des Fêtes."
+    },
+    {
+     "h": "Capra, lui, voyait autre chose",
+     "b": "Il ne le considérait pas comme un film de Noël. Selon le NEA, il le décrivait comme un examen de la confiance de l’individu en lui-même. Il disait que le film « a sa propre vie » maintenant."
+    },
+    {
+     "h": "Trois détails",
+     "b": "L’histoire vient de « The Greatest Gift », publiée à compte d’auteur en 1943. La neige du film a été inventée par Russell Shearman. Le film fait partie du National Film Registry."
+    },
+    {
+     "q": "Quand a eu lieu la première du film?",
+     "o": [
+      "20 décembre 1946",
+      "24 décembre 1999",
+      "1er janvier 1950"
+     ],
+     "a": 0,
+     "w": "Le 20 décembre 1946."
+    },
+    {
+     "q": "Pourquoi les chaînes ont-elles pu le diffuser gratuitement?",
+     "o": [
+      "Le droit d’auteur n’a pas été renouvelé en 1974",
+      "Capra l’a donné",
+      "Il a gagné un Oscar"
+     ],
+     "a": 0,
+     "w": "Le droit d’auteur est arrivé à échéance en 1974."
     }
    ]
   }
