@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -6494,6 +6494,566 @@
      ],
      "a": 0,
      "w": "Le droit d’auteur est arrivé à échéance en 1974."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-ebola",
+   "date": "2026-12-21",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Ebola en RDC : plus de 13 000 cas, et l’OMS réclame une trêve",
+   "s": "La plus meurtrière des 17 épidémies du pays",
+   "maj": "À jour : 21 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
+    "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas"
+   ],
+   "cards": [
+    {
+     "big": "13 037",
+     "b": "Le 11 décembre, le ministère de la Santé de la RDC comptait 13 037 cas et 6 495 morts depuis la déclaration de l’épidémie en mai, dans la province d’Ituri. Le 18 décembre, l’IRC parlait de plus de 13 300 infections et de plus de 6 600 décès."
+    },
+    {
+     "h": "Un virus rare",
+     "b": "L’épidémie est causée par le virus Bundibugyo, une souche rare d’Ebola. Il n’existe ni traitement ni vaccin approuvé contre elle, bien que plusieurs essais cliniques soient en cours. C’est la plus meurtrière des 17 épidémies d’Ebola de la RDC."
+    },
+    {
+     "h": "Où",
+     "b": "Huit des 26 provinces sont touchées, quatre d’entre elles sans nouveau cas depuis 42 jours. Le Nord-Kivu compte plus de la moitié des nouveaux cas. L’Ituri est l’épicentre, avec Bunia et Beni comme foyers."
+    },
+    {
+     "h": "La violence freine la riposte",
+     "b": "Selon Tedros, le chef de l’OMS, il y a eu plus de 130 attaques contre des établissements de santé depuis mai. À Beni, un centre de traitement de MSF a subi deux incendies criminels. Dans un sondage, près de 45 % des ménages ont reporté ou évité des soins."
+    },
+    {
+     "h": "Ce que l’OMS demande",
+     "b": "Tedros réclame une pause dans les hostilités ou une trêve dans toutes les zones touchées, et il a demandé au Conseil de sécurité de l’ONU des cessez-le-feu d’au moins six mois. Les chiffres varient selon la source et la date."
+    },
+    {
+     "q": "Quel virus cause cette épidémie?",
+     "o": [
+      "Bundibugyo",
+      "Zika",
+      "Grippe H5N1"
+     ],
+     "a": 0,
+     "w": "Le virus Bundibugyo, une souche rare d’Ebola."
+    },
+    {
+     "q": "Pourquoi la riposte est-elle difficile?",
+     "o": [
+      "La violence dans l’est du pays",
+      "Un manque de soleil",
+      "Trop de vaccins disponibles"
+     ],
+     "a": 0,
+     "w": "Les attaques et les combats limitent l’accès aux zones touchées."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-kev22",
+   "date": "2026-12-21",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "La CISA ajoute un nombre record de 22 failles à sa liste des vulnérabilités exploitées",
+   "s": "Cisco, SAP, Fortinet et Veeam parmi les produits visés",
+   "maj": "À jour : 21 déc. 2026 (ajouts du 16 déc.)",
+   "pic": "cadenas",
+   "src": [
+    "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
+    "https://tech-insider.org/cisa-kev-22-exploited-flaws-dec-16-veeam-cisco-f5-sap-fortiweb/"
+   ],
+   "cards": [
+    {
+     "big": "22",
+     "b": "Le 16 décembre, la CISA a ajouté 22 failles à son catalogue des vulnérabilités connues et exploitées (KEV). Security Affairs parle d’un ajout record, sans préciser le record précédent."
+    },
+    {
+     "h": "Qui est visé",
+     "b": "Zyxel, Apple, Apache Tomcat et HTTP Server, Google Chromium, Liferay, Argo CD, Grafana, Next.js, Adobe Experience Manager, Veeam, F5 BIG-IP, Claris FileMaker, SAP NetWeaver, Cisco ASA/FTD, Fortinet FortiWeb et Windows (HTTP.sys)."
+    },
+    {
+     "h": "Les plus graves",
+     "b": "SAP NetWeaver (contournement d’authentification, CVSS 10,0), Cisco ASA/FTD (CVSS 10,0, exploitée depuis novembre), ADOdb (injection SQL, 10,0), FortiWeb (9,8) et deux failles de Veeam Service Provider Console (9,0 et 9,5), signalées comme exploitées et enchaînables."
+    },
+    {
+     "h": "Des failles récentes et anciennes",
+     "b": "Huit des 22 ont un identifiant de 2026. Les quatorze autres sont plus anciennes, jusqu’à 2022 : un correctif oublié reste une porte ouverte."
+    },
+    {
+     "h": "Les échéances",
+     "b": "Dix-huit failles doivent être corrigées par les agences fédérales civiles américaines d’ici le 19 décembre, quatre d’ici le 30 décembre (directive BOD 22-01). Les experts recommandent aussi aux entreprises privées de consulter le catalogue et de chercher des signes de compromission, pas seulement de corriger."
+    },
+    {
+     "q": "Que contient le catalogue KEV?",
+     "o": [
+      "Des failles connues et exploitées",
+      "Toutes les failles théoriques",
+      "Des mots de passe volés"
+     ],
+     "a": 0,
+     "w": "Des vulnérabilités dont l’exploitation active est confirmée."
+    },
+    {
+     "q": "Pourquoi vérifier aussi la compromission après le correctif?",
+     "o": [
+      "Un attaquant a pu entrer avant la correction",
+      "Les correctifs sont toujours faux",
+      "Pour changer de marque"
+     ],
+     "a": 0,
+     "w": "Une faille exploitée avant le correctif a pu laisser une porte ouverte."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-soudansud",
+   "date": "2026-12-21",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Soudan du Sud : 8,7 millions de personnes en faim aiguë, risque de famine dans cinq comtés",
+   "s": "Un comité d’examen de la famine doit rendre ses conclusions d’ici le 22 décembre",
+   "maj": "À jour : 21 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://www.wsbtv.com/news/health/87-million-south/EFSLYPABZE2LFPF4MG7TGEHT3Y/",
+    "https://www.timeslive.co.za/news/africa/2026-12-10-eight-areas-in-south-sudan-face-famine-in-april-to-july-2027-hunger-monitor/"
+   ],
+   "cards": [
+    {
+     "big": "8,7 M",
+     "b": "Selon le rapport IPC publié le 10 décembre, 8,7 millions de personnes (58 % de la population analysée) risquent de connaître une insécurité alimentaire de niveau crise ou pire durant la période de soudure d’avril à juillet 2027."
+    },
+    {
+     "h": "Les pires niveaux",
+     "b": "Environ 2,78 millions seraient en situation d’urgence (phase 4) et 111 000 en catastrophe (phase 5), contre 73 000 pour cette dernière catégorie dans le rapport précédent. Environ 900 000 personnes de plus qu’à la même période de 2026 seraient touchées."
+    },
+    {
+     "h": "Risque de famine",
+     "b": "Huit zones dans cinq comtés (Akobo, Uror, Nyirol, Luakpiny/Nasir, Ulang) risquent la famine dans un scénario du pire raisonnable. Aucune famine n’est déclarée. Un comité d’examen de la famine étudie le cas du comté de Nyirol, avec des conclusions attendues d’ici le 22 décembre."
+    },
+    {
+     "h": "Les causes",
+     "b": "Conflit et déplacements, pluies irrégulières, sécheresses et inondations, inflation, dépréciation de la monnaie, commerce perturbé par la guerre au Soudan voisin et réduction de l’aide internationale."
+    },
+    {
+     "h": "Un point de friction",
+     "b": "Selon Reuters, sept sources anonymes disent que le gouvernement a refusé de coopérer avec le comité et rejetterait un constat de famine. Le gouvernement affirme respecter pleinement le processus de l’IPC."
+    },
+    {
+     "q": "Que signifie « famine déclarée »?",
+     "o": [
+      "Une décision d’un comité d’experts selon des critères précis",
+      "Un simple discours politique",
+      "Une baisse des prix"
+     ],
+     "a": 0,
+     "w": "Ici, le comité d’examen de la famine évalue les preuves. Aucune famine n’est encore déclarée."
+    },
+    {
+     "q": "Combien de personnes risquent une faim de niveau crise ou pire?",
+     "o": [
+      "8,7 millions",
+      "870 000",
+      "87 millions"
+     ],
+     "a": 0,
+     "w": "8,7 millions, soit 58 % de la population analysée."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-apollo8",
+   "date": "2026-12-21",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "21 décembre 1968 : Apollo 8 part vers la Lune",
+   "s": "Les premiers humains à voir la face cachée",
+   "maj": "Anniversaire, 21 décembre",
+   "pic": "soleil",
+   "src": [
+    "https://www.nasa.gov/missions/apollo/apollo-8/",
+    "https://www.nasa.gov/mission_pages/apollo/missions/apollo8.html"
+   ],
+   "cards": [
+    {
+     "big": "7 h 51",
+     "b": "Apollo 8 décolle le 21 décembre 1968, à 7 h 51 (heure de l’Est), de la rampe 39A du cap Kennedy. C’est le premier lancement habité d’une fusée Saturn V."
+    },
+    {
+     "h": "L’équipage",
+     "b": "Frank Borman (commandant), James Lovell Jr. (module de commande) et William Anders (module lunaire)."
+    },
+    {
+     "h": "Un premier",
+     "b": "Selon la NASA, c’est le premier vol habité à quitter l’orbite terrestre basse pour aller jusqu’à la Lune et revenir. En passant derrière la Lune, les astronautes sont les premiers humains à voir sa face cachée."
+    },
+    {
+     "h": "La veille de Noël",
+     "b": "Le 24 décembre 1968, l’équipage est le premier à orbiter la Lune. William Anders prend la photo « Lever de Terre ». Les astronautes lisent des versets du premier chapitre de la Genèse dans une émission."
+    },
+    {
+     "h": "Le retour",
+     "b": "Après 10 révolutions autour de la Lune, la capsule amerrit le 27 décembre 1968 dans le Pacifique, à environ 5 100 verges (4,7 km) du navire USS Yorktown."
+    },
+    {
+     "q": "Quelle fusée a lancé Apollo 8?",
+     "o": [
+      "Saturn V",
+      "Falcon 9",
+      "Soyouz"
+     ],
+     "a": 0,
+     "w": "Une Saturn V, lors de son premier lancement habité."
+    },
+    {
+     "q": "Qu’ont vu pour la première fois les astronautes d’Apollo 8?",
+     "o": [
+      "La face cachée de la Lune",
+      "Mars de près",
+      "Une comète"
+     ],
+     "a": 0,
+     "w": "Ils ont été les premiers humains à voir la face cachée de la Lune."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-anneau",
+   "date": "2026-12-21",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne la vaccination en anneau, utilisée contre Ebola en RDC",
+   "s": "On vaccine les contacts des cas confirmés",
+   "maj": "À jour : 21 déc. 2026",
+   "pic": "double",
+   "src": [
+    "https://www.gavi.org/vaccineswork/can-two-new-vaccines-help-turn-tide-against-ebola-caused-bundibugyo-virus",
+    "https://allafrica.com/stories/202612010294.html"
+   ],
+   "cards": [
+    {
+     "h": "Le principe",
+     "b": "Dans l’essai Tumaini, mené en RDC contre le virus Bundibugyo, on inscrit les contacts de personnes ayant un cas confirmé. L’« anneau » désigne ce cercle de contacts autour d’un cas."
+    },
+    {
+     "h": "Un vrai test",
+     "b": "Selon Gavi, les contacts sont répartis au hasard entre un vaccin contre Ebola et un comparateur. Tous reçoivent l’autre vaccin au 29e jour. Ainsi, tout le monde est protégé en fin de compte, et on peut comparer les résultats."
+    },
+    {
+     "h": "Pourquoi pas un vaccin déjà homologué?",
+     "b": "Ervebo vise une autre espèce, le virus Ebola Zaïre. Son efficacité contre Bundibugyo n’est pas connue : l’essai teste justement une protection croisée."
+    },
+    {
+     "h": "Les chiffres",
+     "b": "Selon allAfrica, environ 620 000 doses ont été fabriquées pour l’essai et un usage ultérieur. Gavi a réservé l’accès à jusqu’à 1,5 million de doses. Les premiers participants ont été vaccinés à Bunia."
+    },
+    {
+     "h": "Ce qu’on ne sait pas encore",
+     "b": "Les résultats sont attendus au début de 2027, selon Gavi. Tant que l’essai n’est pas terminé, on ne sait pas si ces candidats protègent."
+    },
+    {
+     "q": "Qui est inclus dans un « anneau »?",
+     "o": [
+      "Les contacts d’un cas confirmé",
+      "Tout un pays",
+      "Seulement les médecins"
+     ],
+     "a": 0,
+     "w": "Les contacts des personnes atteintes."
+    },
+    {
+     "q": "Pourquoi tous reçoivent-ils un vaccin au jour 29?",
+     "o": [
+      "Pour que personne ne reste sans protection à la fin",
+      "Pour économiser des doses",
+      "Par hasard"
+     ],
+     "a": 0,
+     "w": "Tous finissent protégés, tout en permettant la comparaison."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-pneus",
+   "date": "2026-12-21",
+   "prio": 2,
+   "cat": "Auto",
+   "t": "Pneus d’hiver au Québec : ce que dit la loi (et ce qui compte vraiment)",
+   "s": "Du 1er décembre au 15 mars",
+   "maj": "À jour : 21 déc. 2026",
+   "pic": "verglas",
+   "src": [
+    "https://www.quebec.ca/transports/circulation-securite-routiere/periode-hivernale/pneus-hiver",
+    "https://www.caaquebec.com/fr/conseils/entretenir-un-vehicule/pneus-d-hiver-obligatoires-des-precisions-importantes"
+   ],
+   "cards": [
+    {
+     "h": "L’obligation",
+     "b": "Du 1er décembre au 15 mars, les véhicules de promenade, taxis et autres véhicules routiers motorisés immatriculés au Québec, y compris les véhicules de location, doivent avoir des pneus conçus pour l’hiver, avec le pictogramme prévu, ou des pneus à crampons."
+    },
+    {
+     "big": "200 à 300 $",
+     "b": "C’est l’amende en cas d’infraction. CAA-Québec précise qu’aucun point d’inaptitude n’est associé."
+    },
+    {
+     "h": "Les crampons",
+     "b": "Permis du 15 octobre au 1er mai sur les véhicules de promenade, les taxis et les véhicules de commerce de 3 000 kg ou moins."
+    },
+    {
+     "h": "Les quatre-saisons",
+     "b": "Selon CAA-Québec, sous 7 °C, ils perdent de l’élasticité, ce qui réduit la traction, la tenue de route et le freinage. Les pneus d’hiver gardent leur élasticité à des températures bien plus basses."
+    },
+    {
+     "h": "L’usure",
+     "b": "La profondeur minimale des rainures est de 1,6 mm, mais Québec recommande au moins 4,8 mm en hiver. Les remorques et les véhicules immatriculés hors Québec ne sont pas visés. La SAAQ peut délivrer un certificat de sept jours dans certains cas."
+    },
+    {
+     "q": "Quelle est l’amende pour pneus non conformes?",
+     "o": [
+      "200 $ à 300 $",
+      "20 $",
+      "1 000 $"
+     ],
+     "a": 0,
+     "w": "De 200 $ à 300 $."
+    },
+    {
+     "q": "Sous quelle température les pneus quatre-saisons perdent-ils de l’élasticité?",
+     "o": [
+      "7 °C",
+      "−30 °C",
+      "25 °C"
+     ],
+     "a": 0,
+     "w": "Sous 7 °C, selon CAA-Québec."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-vaccinsplateformes",
+   "date": "2026-12-21",
+   "prio": 2,
+   "cat": "Science",
+   "t": "Deux vaccins contre Bundibugyo : un vecteur de chimpanzé et un ARN messager",
+   "s": "Comment ils apprennent au corps à reconnaître le virus",
+   "maj": "À jour : 21 déc. 2026",
+   "pic": "hash",
+   "src": [
+    "https://www.gavi.org/vaccineswork/can-two-new-vaccines-help-turn-tide-against-ebola-caused-bundibugyo-virus",
+    "https://allafrica.com/stories/202612010294.html"
+   ],
+   "cards": [
+    {
+     "h": "Deux candidats",
+     "b": "L’OMS a annoncé le 4 novembre que deux vaccins candidats rejoindraient l’essai Tumaini : ChAdOx1 BDBV, d’Oxford avec le Serum Institute of India, et mRNA-1469, de Moderna. Tous deux nécessitent encore des approbations nationales avant d’y entrer."
+    },
+    {
+     "h": "Le vecteur viral",
+     "b": "ChAdOx1 BDBV utilise un adénovirus de chimpanzé modifié pour livrer les instructions de fabrication d’une protéine de surface du virus Bundibugyo. Le corps apprend à reconnaître cette protéine, pas le virus entier."
+    },
+    {
+     "h": "L’ARN messager",
+     "b": "mRNA-1469 livre des instructions semblables, mais sous forme d’ARN messager emballé dans des particules de lipides."
+    },
+    {
+     "h": "Ce qu’on sait déjà",
+     "b": "Selon Gavi, des essais précoces au Royaume-Uni et au Canada suggèrent que les deux vaccins sont sûrs et produisent des réponses immunitaires. Des essais de phase 1 sont prévus ou en recrutement en Ouganda."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "S’ils protègent réellement contre la maladie. C’est le but de l’essai de phase 2/3 dont les résultats sont attendus au début de 2027."
+    },
+    {
+     "q": "Que livre un vaccin à vecteur viral?",
+     "o": [
+      "Des instructions pour fabriquer une protéine du virus",
+      "Le virus vivant complet",
+      "De l’eau salée"
+     ],
+     "a": 0,
+     "w": "Les instructions d’une protéine de surface du virus."
+    },
+    {
+     "q": "Qui développe mRNA-1469?",
+     "o": [
+      "Moderna",
+      "Pfizer",
+      "Bayer"
+     ],
+     "a": 0,
+     "w": "Moderna."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-celi27",
+   "date": "2026-12-21",
+   "prio": 2,
+   "cat": "Argent",
+   "t": "CELI 2027 : le plafond passe à 7 500 $",
+   "s": "REER : 35 390 $",
+   "maj": "À jour : 21 déc. 2026",
+   "pic": "pareto",
+   "src": [
+    "https://www.canada.ca/fr/agence-revenu/services/impot/administrateurs-regimes-enregistres/fesp/plafonds-cd-reer-rpdb-celi-mgap.html",
+    "https://harvestportfolios.com/fr-CA/tfsa-limit-set-at-7500-for-2027/"
+   ],
+   "cards": [
+    {
+     "big": "7 500 $",
+     "b": "Selon l’ARC, le plafond annuel de cotisation au CELI est de 7 500 $ pour 2027, contre 7 000 $ pour 2026."
+    },
+    {
+     "h": "Comment il est fixé",
+     "b": "Selon Harvest Portfolios, le plafond est indexé sur l’inflation et arrondi au 500 $ le plus proche. L’ARC a confirmé le montant, annoncé le 30 novembre 2026."
+    },
+    {
+     "h": "Les droits cumulatifs",
+     "b": "Pour une personne admissible depuis 2009 qui n’a jamais cotisé, la marge totale disponible en 2027 est de 116 500 $, selon Harvest Portfolios."
+    },
+    {
+     "h": "Les retraits",
+     "b": "Un montant retiré dans l’année ne peut être recotisé que l’année suivante, ce qui évite de dépasser le plafond. Les droits inutilisés se reportent."
+    },
+    {
+     "h": "Et le REER?",
+     "b": "Selon l’ARC, le plafond en dollars du REER passe de 33 810 $ en 2026 à 35 390 $ en 2027. Le MGAP passe de 74 600 $ à 76 700 $. Information générale, pas un conseil financier."
+    },
+    {
+     "q": "Quel est le plafond CELI 2027?",
+     "o": [
+      "7 500 $",
+      "7 000 $",
+      "10 000 $"
+     ],
+     "a": 0,
+     "w": "7 500 $."
+    },
+    {
+     "q": "Quand peut-on recotiser un montant retiré?",
+     "o": [
+      "L’année suivante",
+      "Tout de suite",
+      "Jamais"
+     ],
+     "a": 0,
+     "w": "L’année civile suivante."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-portquebec",
+   "date": "2026-12-21",
+   "prio": 2,
+   "cat": "Québec",
+   "t": "Port de Québec : près de 300 M$ du fédéral pour moderniser cinq quais",
+   "s": "Un plan de 1,7 G$ sur dix ans",
+   "maj": "À jour : 21 déc. 2026 (annonce du 15 déc.)",
+   "pic": "courbe",
+   "src": [
+    "https://www.noovo.info/regions/region-de-quebec/article/plan-de-modernisation-le-port-de-quebec-recoit-pres-de-300-m-du-federal/",
+    "https://www.renewcanada.net/canada-invests-300m-to-expand-the-capacity-of-the-port-of-quebec/"
+   ],
+   "cards": [
+    {
+     "big": "299,6 M$",
+     "b": "Le gouvernement fédéral accorde jusqu’à 299,6 M$ au Port de Québec, par le Fonds pour la diversification des corridors commerciaux. L’annonce a été faite le 15 décembre, en présence du ministre des Transports, Steven MacKinnon."
+    },
+    {
+     "h": "Les travaux",
+     "b": "Cinq quais dans deux secteurs : trois à l’Anse-au-Foulon (quais 104, 105 et 106, à partir de l’été 2027) et deux à Beauport (quais 52 et 53), avec routes d’accès et terminal."
+    },
+    {
+     "h": "Les objectifs",
+     "b": "Augmenter la capacité d’environ 15 %, permettre l’exportation de plus d’un million de tonnes de grain par année vers des marchés autres que les États-Unis, et réduire la dépendance envers eux. Fin des travaux prévue en 2030."
+    },
+    {
+     "h": "Pourquoi maintenant",
+     "b": "Selon le Port, 36 % de ses quais sont centenaires, une proportion qui atteindra 50 % d’ici 2040. Le plan de modernisation totalise 1,7 G$ sur dix ans."
+    },
+    {
+     "h": "Les retombées annoncées",
+     "b": "Jusqu’à 1,6 G$ de contribution au PIB, 800 M$ en revenus fiscaux et 5 000 à 7 000 emplois entre 2026 et 2035. Ce sont des estimations du Port, pas des résultats."
+    },
+    {
+     "q": "Combien le fédéral accorde-t-il au maximum?",
+     "o": [
+      "299,6 M$",
+      "29,9 M$",
+      "2,99 G$"
+     ],
+     "a": 0,
+     "w": "Jusqu’à 299,6 M$."
+    },
+    {
+     "q": "Combien de quais seront modernisés?",
+     "o": [
+      "Cinq",
+      "Deux",
+      "Vingt"
+     ],
+     "a": 0,
+     "w": "Cinq quais dans deux secteurs."
+    }
+   ]
+  },
+  {
+   "id": "d-20261221-kertch",
+   "date": "2026-12-21",
+   "prio": 2,
+   "cat": "Monde",
+   "t": "Pont de Crimée : une nouvelle attaque, quelques jours avant les trêves de Noël",
+   "s": "La circulation routière suspendue",
+   "maj": "À jour : 21 déc. 2026 (attaque du 18 déc.)",
+   "pic": "double",
+   "src": [
+    "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
+    "https://www.thestar.com.my/news/world/2026/12/18/ukraine-attacks-crimean-bridge-moscow-installed-official-says"
+   ],
+   "cards": [
+    {
+     "h": "L’attaque",
+     "b": "Le 18 décembre, le pont de Crimée (ou de Kertch), qui relie la Crimée annexée à la Russie, a été attaqué. Le chef installé par Moscou en Crimée, Sergueï Aksionov, parle d’une nouvelle attaque de l’ennemi sans en donner les détails."
+    },
+    {
+     "h": "La circulation",
+     "b": "La circulation routière a été suspendue. Le trafic ferroviaire a repris peu après 13 h 30, heure de Moscou, avec quatre trains longue distance retardés de plus de 3 h 30."
+    },
+    {
+     "h": "Ce que disent les parties",
+     "b": "Le Kremlin dit que les réparations seront faites au plus vite, et son porte-parole que des routes de rechange pour le carburant et la nourriture fonctionnent. Kiev n’a pas revendiqué l’attaque ni commenté."
+    },
+    {
+     "h": "Le contexte",
+     "b": "En novembre, le pont a été frappé trois fois en une semaine, ce qui a sectionné sa partie routière. Il sert à approvisionner les forces russes dans le sud et l’est de l’Ukraine. Il a été ouvert en 2018."
+    },
+    {
+     "h": "Les trêves",
+     "b": "Trois trêves de 48 heures sont prévues entre le 24 décembre et le 8 janvier. Aucune partie n’a dit si l’attaque les affecterait. Moscou a dit qu’elle étendrait les trêves à la navigation en mer Noire."
+    },
+    {
+     "q": "Que relie le pont de Crimée?",
+     "o": [
+      "La Crimée annexée à la Russie",
+      "La Crimée à la Turquie",
+      "L’Ukraine à la Pologne"
+     ],
+     "a": 0,
+     "w": "La Crimée annexée et la Russie."
+    },
+    {
+     "q": "Quand les trois trêves sont-elles prévues?",
+     "o": [
+      "Entre le 24 décembre et le 8 janvier",
+      "En février",
+      "Toute l’année"
+     ],
+     "a": 0,
+     "w": "Du 24 décembre au 8 janvier."
     }
    ]
   }
