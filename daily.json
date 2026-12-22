@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -7102,6 +7102,586 @@
      ],
      "a": 0,
      "w": "Du 24 décembre au 8 janvier."
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-inde",
+   "date": "2026-12-22",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Inde : au moins 50 morts après l’explosion d’une mine de charbon au Bengale-Occidental",
+   "s": "Mine de Chinakuri no 3, près d’Asansol",
+   "maj": "À jour : 22 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.khaleejtimes.com/asia/grief-anger-death-toll-50-india-mine-blast",
+    "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+   ],
+   "cards": [
+    {
+     "big": "50",
+     "b": "Selon Reuters (19 déc.), les sauveteurs ont localisé au moins 50 corps dans la mine de charbon souterraine de Chinakuri no 3, près d’Asansol, au Bengale-Occidental. Plusieurs sont si abîmés qu’une identification par ADN est nécessaire."
+    },
+    {
+     "h": "Les disparus",
+     "b": "Environ 60 mineurs étaient d’abord portés disparus. Il en resterait environ huit. L’explosion remonte au 13 décembre environ. Les sauveteurs n’avaient pas atteint les sections où les disparus se trouveraient, et les chances de survie sont jugées minces."
+    },
+    {
+     "h": "La cause probable",
+     "b": "Une accumulation de méthane, selon une première enquête de la société Eastern Coalfields citée par Al Jazeera. L’explosion a endommagé le système de ventilation, qu’il faut réparer avant que les sauveteurs puissent avancer en sécurité."
+    },
+    {
+     "h": "Ce qui ralentit les secours",
+     "b": "L’eau, pompée à la main, et les gaz toxiques comme le méthane et le monoxyde de carbone. Certains sauveteurs sont tombés malades au début, et ils ne peuvent travailler que deux heures à la fois, selon Al Jazeera (15 déc.)."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Si personne ne survit, ce serait l’accident minier le plus meurtrier en Inde depuis 1995, selon Reuters. La mine est exploitée par Innovative Mining Projects, sous contrat avec Eastern Coalfields, filiale de l’entreprise publique Coal India."
+    },
+    {
+     "q": "Quelle est la cause probable de l’explosion?",
+     "o": [
+      "Une accumulation de méthane",
+      "Un séisme",
+      "Une panne de courant"
+     ],
+     "a": 0,
+     "w": "Une première enquête pointe une accumulation de méthane."
+    },
+    {
+     "q": "Pourquoi l’identification est-elle lente?",
+     "o": [
+      "Plusieurs corps sont très abîmés",
+      "Les papiers sont perdus",
+      "Il n’y a pas de médecin"
+     ],
+     "a": 0,
+     "w": "Des tests d’ADN sont nécessaires."
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-nguyen",
+   "date": "2026-12-22",
+   "prio": 3,
+   "cat": "Politique",
+   "t": "Québec : la ministre Anne Nguyen suspendue, le DGEQ ouvre une enquête",
+   "s": "Des doutes sur son curriculum vitæ",
+   "maj": "À jour : 22 déc. 2026 (nouvelles du 18 déc.)",
+   "pic": "loupe",
+   "src": [
+    "https://www.cp24.com/news/canada/2026/12/18/anne-nguyen-suspended-until-allegations-she-embellished-her-resume-are-resolved/",
+    "https://www.noovo.info/nouvelles/politique/article/le-dgeq-ouvre-une-enquete-concernant-anne-nguyen/"
+   ],
+   "cards": [
+    {
+     "h": "Qui est-elle",
+     "b": "Anne Nguyen est ministre de l’Intelligence artificielle et députée de Prévost pour le Parti québécois. Elle a été assermentée le 21 octobre 2026, après l’élection du 5 octobre."
+    },
+    {
+     "h": "Les reproches",
+     "b": "Radio-Canada a rapporté qu’elle avait présenté des diplômes ou réalisations inexacts. La Presse a rapporté qu’un hôpital montréalais avait mis fin à son contrat en 2020 après des doutes sur son CV. Avant l’élection, le PQ la disait diplômée en analyse d’affaires de Harvard. Elle dit détenir un certificat de Harvard."
+    },
+    {
+     "h": "La suspension",
+     "b": "Le 18 décembre, le premier ministre Paul St-Pierre Plamondon l’a suspendue de ses fonctions de ministre jusqu’à ce que les faits soient clarifiés, parlant d’une « vraie distraction pour l’ensemble du gouvernement ». Elle juge la décision juste. Alain Therrien assume ses fonctions."
+    },
+    {
+     "h": "L’enquête du DGEQ",
+     "b": "Élections Québec ouvre un dossier en vertu de la Loi électorale. Il est interdit de diffuser sciemment de faux renseignements sur les études ou les qualités professionnelles d’un candidat. Une première infraction coûte de 1 000 $ à 10 000 $, selon Noovo."
+    },
+    {
+     "h": "Ce qu’on ne sait pas",
+     "b": "L’enquête vient de commencer et aucune conclusion n’est connue. L’infraction suppose une intention : il faut que l’information ait été diffusée dans le but d’influencer le résultat de l’élection. Selon Noovo, une déclaration de culpabilité pour manœuvre électorale frauduleuse pourrait mener à l’annulation de son élection."
+    },
+    {
+     "q": "Qui a suspendu la ministre?",
+     "o": [
+      "Le premier ministre",
+      "Le DGEQ",
+      "Radio-Canada"
+     ],
+     "a": 0,
+     "w": "Paul St-Pierre Plamondon l’a suspendue le 18 décembre."
+    },
+    {
+     "q": "Que doit établir l’enquête?",
+     "o": [
+      "Si de fausses représentations ont été faites",
+      "Si elle a gagné son élection",
+      "Le budget du ministère"
+     ],
+     "a": 0,
+     "w": "Si la loi électorale a été enfreinte, avec l’intention requise."
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-redsys",
+   "date": "2026-12-22",
+   "prio": 3,
+   "cat": "Fraude",
+   "t": "Redsys : environ 500 000 cartes bancaires potentiellement exposées en Espagne",
+   "s": "Numéros, dates d’expiration et codes de sécurité",
+   "maj": "À jour : 22 déc. 2026",
+   "pic": "cadenas",
+   "src": [
+    "https://bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed",
+    "https://thenextweb.com/news/redsys-cyberattack-500000-bank-cards"
+   ],
+   "cards": [
+    {
+     "big": "500 000",
+     "b": "Redsys, le plus grand processeur de paiements d’Espagne, dit qu’environ 500 000 cartes pourraient être touchées : 397 000 émises en Espagne et 103 000 à l’étranger. Il a détecté l’intrusion le 30 novembre et dit l’avoir neutralisée le jour même."
+    },
+    {
+     "h": "Quelles données",
+     "b": "Numéros de carte, dates d’expiration et codes CVV, d’après les reportages. Seules les cartes saisies à la main lors d’achats en ligne seraient visées, selon Redsys. Les paiements en magasin, Bizum et les cartes enregistrées ne le sont pas."
+    },
+    {
+     "h": "Deux semaines de silence",
+     "b": "Redsys a confirmé l’incident vers le 14 décembre, deux semaines après le reportage d’El Confidencial. Il invoque le RGPD pour justifier ce délai et dit avoir informé la Banque d’Espagne, l’autorité de protection des données et les autorités de cybersécurité."
+    },
+    {
+     "h": "Un chiffre contesté",
+     "b": "Des sources bancaires citées par El Confidencial parlaient de 2 à 3 millions de cartes. Redsys corrige à la baisse. L’entreprise dit n’avoir aucune fraude liée à l’incident pour l’instant."
+    },
+    {
+     "h": "Quoi faire",
+     "b": "Active les notifications de paiement et vérifie tes derniers achats. BleepingComputer suggère des cartes virtuelles ou jetables, qu’on peut geler ou annuler dans l’appli de sa banque, surtout durant les achats des Fêtes."
+    },
+    {
+     "q": "Quelles cartes seraient touchées?",
+     "o": [
+      "Celles saisies à la main en ligne",
+      "Toutes les cartes du pays",
+      "Seulement les paiements en magasin"
+     ],
+     "a": 0,
+     "w": "Seules les cartes saisies à la main lors d’achats en ligne, selon Redsys."
+    },
+    {
+     "q": "Quel avantage ont les cartes virtuelles?",
+     "o": [
+      "On peut les geler ou les annuler tout de suite",
+      "Elles n’ont pas de numéro",
+      "Elles sont gratuites partout"
+     ],
+     "a": 0,
+     "w": "On les contrôle dans l’appli de la banque."
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-roumanie",
+   "date": "2026-12-22",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "22 décembre 1989 : Ceaușescu fuit Bucarest, la dictature s’effondre",
+   "s": "Trois jours plus tard, il était exécuté",
+   "maj": "Anniversaire, 22 décembre",
+   "pic": "hemi",
+   "src": [
+    "https://www.history.com/this-day-in-history/December-22/romanian-government-falls",
+    "https://70.coe.int/1989-dictatorship-ends-in-romania-en.html"
+   ],
+   "cards": [
+    {
+     "big": "1989",
+     "b": "Le 22 décembre, l’armée roumaine se range du côté des manifestants anticommunistes et le gouvernement de Nicolae Ceaușescu est renversé, selon History.com. Cela met fin à 42 ans de régime communiste."
+    },
+    {
+     "h": "La fuite",
+     "b": "Ceaușescu et sa femme, Elena, fuient Bucarest en hélicoptère. Le Conseil de l’Europe note qu’il était président depuis 1974."
+    },
+    {
+     "h": "La capture",
+     "b": "Les forces armées les capturent après qu’ils ont abandonné l’hélicoptère."
+    },
+    {
+     "h": "Un procès express",
+     "b": "Un tribunal militaire les condamne pour meurtre de masse, selon History.com. Le Conseil de l’Europe parle d’accusations d’accumulation illicite de richesses et de génocide. Ils sont exécutés par un peloton d’exécution le 25 décembre."
+    },
+    {
+     "q": "Que fait l’armée le 22 décembre 1989?",
+     "o": [
+      "Elle se range du côté des manifestants",
+      "Elle réprime la foule",
+      "Elle quitte le pays"
+     ],
+     "a": 0,
+     "w": "Elle passe du côté des manifestants."
+    },
+    {
+     "q": "Quand les Ceaușescu sont-ils exécutés?",
+     "o": [
+      "Le 25 décembre 1989",
+      "Le 22 décembre 1989",
+      "En janvier 1990"
+     ],
+     "a": 0,
+     "w": "Le 25 décembre."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261222-roumanie.jpg",
+     "c": "Photo : Rainer Mittelstädt (Bundesarchiv) · CC BY-SA 3.0 DE"
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-grisou",
+   "date": "2026-12-22",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Pourquoi une mine de charbon explose : le grisou, la ventilation et la poussière",
+   "s": "Ce que les mines doivent contrôler en continu",
+   "maj": "À jour : 22 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://archive.cdc.gov/www_cdc_gov/niosh/mining/Features/coalmineexplosion.html",
+    "https://www.cdc.gov/niosh/mining/topics/explosions.html"
+   ],
+   "cards": [
+    {
+     "h": "Le gaz",
+     "b": "Le grisou, c’est le méthane. Selon le NIOSH, il est un sous-produit de la formation du charbon. Il se libère pendant l’extraction ou migre à travers les fractures des roches environnantes."
+    },
+    {
+     "big": "5 à 15 %",
+     "b": "Le méthane est explosif dans cette plage de concentration dans l’air. La ventilation sert à le diluer bien en dessous. Sans assez d’air frais, le gaz s’accumule, et une source de chaleur suffit pour l’allumer."
+    },
+    {
+     "h": "Ventilation et détecteurs",
+     "b": "De gros ventilateurs font circuler l’air. Les détecteurs sur les machines coupent l’alimentation à 1 % de méthane. Aux États-Unis, les avertisseurs doivent se déclencher à 1 % ou plus et avant 5 %."
+    },
+    {
+     "h": "La poussière",
+     "b": "Une petite explosion de méthane soulève la poussière de charbon, qui s’enflamme et propage l’explosion. On étend de la poussière de calcaire pour la neutraliser. Aux États-Unis, la teneur incombustible exigée dans les galeries d’entrée d’air est passée de 65 à 80 %."
+    },
+    {
+     "h": "Un lien avec l’Inde",
+     "b": "Selon une première enquête citée par Al Jazeera, l’explosion de Chinakuri aurait été causée par du méthane et aurait endommagé la ventilation. Les causes précises restent à confirmer. Pour mesurer l’enjeu : l’explosion de Monongah (Virginie-Occidentale, 1907) a tué 362 mineurs."
+    },
+    {
+     "q": "Dans quelle plage le méthane est-il explosif?",
+     "o": [
+      "5 à 15 %",
+      "Moins de 1 %",
+      "50 à 90 %"
+     ],
+     "a": 0,
+     "w": "Entre 5 et 15 % dans l’air."
+    },
+    {
+     "q": "À quoi sert la poussière de calcaire?",
+     "o": [
+      "À neutraliser la poussière de charbon",
+      "À refroidir les machines",
+      "À éclairer"
+     ],
+     "a": 0,
+     "w": "Elle rend la poussière de charbon incombustible."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261222-grisou.jpg",
+     "c": "Photo d’archives : Bundesarchiv, cercueils de mineurs à la mine Minister Stein (Dortmund) · CC BY-SA 3.0 DE"
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-wjc",
+   "date": "2026-12-22",
+   "prio": 2,
+   "cat": "Sport",
+   "t": "Mondial junior 2027 : Canada–Suisse le 26 décembre, à Edmonton",
+   "s": "Du 26 décembre au 5 janvier, en Alberta",
+   "maj": "À jour : 22 déc. 2026",
+   "pic": "courbe",
+   "src": [
+    "https://www.nhl.com/news/2027-world-junior-championship-schedule-announced",
+    "https://www.tsn.ca/world-juniors/article/canada-to-open-2027-world-juniors-against-switzerland-in-edmonton/"
+   ],
+   "cards": [
+    {
+     "big": "26 déc.",
+     "b": "Le Championnat mondial junior de l’IIHF 2027 se joue du 26 décembre 2026 au 5 janvier 2027. Le match pour la médaille d’or est prévu le 5 janvier à 20 h 30 (heure de l’Est), au Rogers Place d’Edmonton."
+    },
+    {
+     "h": "Où",
+     "b": "À Edmonton (Rogers Place) et à Red Deer (Marchant Crane Centrium), en Alberta."
+    },
+    {
+     "h": "Les groupes",
+     "b": "Groupe A : Finlande, Allemagne, Slovaquie, Suède et États-Unis, avec des matchs à Red Deer. Groupe B : Canada, Tchéquie, Lettonie, Norvège et Suisse, avec des matchs à Edmonton."
+    },
+    {
+     "h": "Le calendrier du Canada",
+     "b": "26 déc. contre la Suisse (18 h, heure de l’Est), 28 déc. contre la Lettonie, 29 déc. contre la Norvège, 31 déc. contre la Tchéquie."
+    },
+    {
+     "h": "Après le tour préliminaire",
+     "b": "Quarts de finale et match de relégation le 2 janvier, demi-finales le 4 janvier et matchs de médailles le 5 janvier. La Suède est la championne en titre, selon TSN."
+    },
+    {
+     "q": "Contre qui le Canada ouvre-t-il le tournoi?",
+     "o": [
+      "La Suisse",
+      "La Suède",
+      "La Finlande"
+     ],
+     "a": 0,
+     "w": "La Suisse, le 26 décembre."
+    },
+    {
+     "q": "Où se joue le match pour l’or?",
+     "o": [
+      "Rogers Place, à Edmonton",
+      "À Red Deer",
+      "À Toronto"
+     ],
+     "a": 0,
+     "w": "Au Rogers Place, le 5 janvier."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261222-wjc.jpg",
+     "c": "Photo : Chris Woodrich · CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-alcool",
+   "date": "2026-12-22",
+   "prio": 2,
+   "cat": "Santé",
+   "t": "Alcool : les repères canadiens, en verres par semaine",
+   "s": "« Boire moins, c’est mieux »",
+   "maj": "À jour : 22 déc. 2026",
+   "pic": "courbe",
+   "src": [
+    "https://www.inspq.qc.ca/substances-psychoactives/alcool/balises",
+    "https://www.protegez-vous.ca/nouvelles/sante-et-alimentation/boire-moins-c-est-mieux-de-nouvelles-recommandations-pour-l-alcool"
+   ],
+   "cards": [
+    {
+     "big": "2",
+     "b": "Selon les Repères canadiens sur l’alcool et la santé, le risque est faible à 2 verres standards ou moins par semaine, modéré de 3 à 6 verres, et de plus en plus élevé à partir de 7 verres par semaine. Ne pas boire est l’option sans risque."
+    },
+    {
+     "h": "Un verre standard",
+     "b": "Il contient 13,45 g d’alcool pur : une bière ou un cidre de 341 ml à 5 %, un vin de 142 ml à 12 %, ou un spiritueux de 43 ml à 40 %. Un verre de vin de plus de 142 ml compte donc pour plus d’un verre."
+    },
+    {
+     "h": "Aucune quantité n’est bonne",
+     "b": "Les repères disent qu’aucune quantité d’alcool n’est bonne pour la santé. Selon Protégez-Vous, une consommation modérée ne protège pas contre les maladies cardiovasculaires."
+    },
+    {
+     "h": "Les Fêtes",
+     "b": "Les repères se calculent sur la semaine entière. L’INSPQ demande aussi d’éviter les épisodes de consommation excessive (5 verres ou plus pour les hommes, 4 ou plus pour les femmes, en 2 heures). Une règle citée : pas plus de 2 verres les jours où l’on boit."
+    },
+    {
+     "h": "Cas particuliers",
+     "b": "Les femmes enceintes, qui envisagent de l’être ou qui allaitent devraient s’abstenir. Au-delà de 6 verres par semaine, le risque augmente plus vite chez les femmes. Pour un avis personnel, parle à un professionnel de la santé."
+    },
+    {
+     "q": "Quel est le seuil de risque faible?",
+     "o": [
+      "2 verres par semaine ou moins",
+      "7 verres par semaine",
+      "14 verres par semaine"
+     ],
+     "a": 0,
+     "w": "2 verres standards ou moins par semaine."
+    },
+    {
+     "q": "Combien d’alcool pur y a-t-il dans un verre standard?",
+     "o": [
+      "13,45 g",
+      "50 g",
+      "5 g"
+     ],
+     "a": 0,
+     "w": "13,45 g d’alcool pur."
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-allergenes",
+   "date": "2026-12-22",
+   "prio": 2,
+   "cat": "Cuisine",
+   "t": "Allergènes : les 11 qu’on doit déclarer sur les étiquettes au Canada",
+   "s": "Utile avant les repas des Fêtes",
+   "maj": "À jour : 22 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/aliments-nutrition/salubrite-aliments/allergies-alimentaires-intolerances-alimentaires/allergies-alimentaires.html",
+    "https://inspection.canada.ca/fr/etiquetage-aliment/etiquetage/consommateurs/allergenes"
+   ],
+   "cards": [
+    {
+     "big": "11",
+     "b": "Santé Canada compte 11 allergènes alimentaires prioritaires : œuf, lait, moutarde, arachide, mollusques et crustacés, poissons, graines de sésame, soja, sulfites, noix, ainsi que blé et triticale."
+    },
+    {
+     "h": "Les noix",
+     "b": "Selon l’ACIA, la catégorie des noix comprend les amandes, noix du Brésil, noix de cajou, noisettes, noix de macadamia, pacanes, pignons, pistaches et noix de Grenoble. L’arachide est comptée à part."
+    },
+    {
+     "h": "Sur l’étiquette",
+     "b": "Ces allergènes doivent figurer dans la liste des ingrédients, dans une mention « Contient », ou les deux. On doit utiliser le nom officiel : « blé » plutôt que « farine » seule. Les sources de gluten (orge, avoine, seigle, triticale, blé) sont aussi déclarées."
+    },
+    {
+     "h": "« Peut contenir »",
+     "b": "Cette mise en garde signale un risque de contamination croisée malgré des mesures raisonnables. Elle ne doit pas être utilisée si l’allergène est ajouté intentionnellement."
+    },
+    {
+     "h": "Le réflexe",
+     "b": "Lire l’étiquette à chaque achat, car les ingrédients peuvent changer. Pour une allergie à un aliment non prioritaire, lire la liste d’ingrédients et contacter l’entreprise en cas de doute. L’ACIA offre aussi des alertes de rappel."
+    },
+    {
+     "q": "Combien d’allergènes sont prioritaires au Canada?",
+     "o": [
+      "11",
+      "3",
+      "25"
+     ],
+     "a": 0,
+     "w": "Onze allergènes prioritaires."
+    },
+    {
+     "q": "Que signifie « Peut contenir »?",
+     "o": [
+      "Un risque de contamination croisée",
+      "Que l’allergène est un ingrédient",
+      "Que l’aliment est bio"
+     ],
+     "a": 0,
+     "w": "Un risque involontaire, pas un ingrédient ajouté."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261222-allergenes.jpg",
+     "c": "Photo : David Castor · CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-dot",
+   "date": "2026-12-22",
+   "prio": 2,
+   "cat": "Voyage",
+   "t": "Retards de vol : les États-Unis changent leurs règles dès le 1er février 2027",
+   "s": "Ce que ça change (ou pas) pour les voyageurs canadiens",
+   "maj": "À jour : 22 déc. 2026",
+   "pic": "loi",
+   "src": [
+    "https://www.transportation.gov/regulations/federal-register-documents/2026-21058",
+    "https://www.cp24.com/news/canada/2026/11/02/new-us-rules-on-flight-delays-may-affect-canadian-travellers-heres-how/"
+   ],
+   "cards": [
+    {
+     "h": "La règle",
+     "b": "Le 3 septembre 2026, le département américain des Transports (DOT) a adopté une règle sur les catégories de causes de retard et d’annulation. Son entrée en vigueur, d’abord prévue le 19 octobre, est reportée au 1er février 2027."
+    },
+    {
+     "h": "Ce qu’elle change",
+     "b": "Selon CP24, dix types de perturbations seraient reclassés comme hors du contrôle des compagnies : décès d’un passager, panne mécanique imprévue, météo extrême, cyberattaque, panne technologique, etc. Le DOT reconnaît que les compensations et services seront réduits."
+    },
+    {
+     "h": "Les critiques",
+     "b": "L’organisme FlyersRights poursuit le DOT. Son président affirme qu’un changement de classification ne permet pas de réduire les droits des passagers."
+    },
+    {
+     "h": "Et pour les Canadiens?",
+     "b": "Selon Gábor Lukács, d’Air Passenger Rights, les vols entre le Canada et les États-Unis restent régis par le règlement canadien. Il couvre aussi un voyage sur un seul billet avec escale aux États-Unis."
+    },
+    {
+     "h": "Les cas non couverts",
+     "b": "Un voyage sans lien avec le Canada, par exemple un vol entièrement américain, n’est pas couvert par le règlement canadien, même avec un passeport canadien. Vérifie ton itinéraire et ton assurance avant de partir."
+    },
+    {
+     "q": "Quand la règle américaine doit-elle entrer en vigueur?",
+     "o": [
+      "Le 1er février 2027",
+      "Le 19 octobre 2026",
+      "Le 1er juillet 2027"
+     ],
+     "a": 0,
+     "w": "Reportée au 1er février 2027."
+    },
+    {
+     "q": "Un vol Montréal–New York est-il visé par le règlement canadien?",
+     "o": [
+      "Oui, il y a un lien avec le Canada",
+      "Non, jamais",
+      "Seulement l’été"
+     ],
+     "a": 0,
+     "w": "Les vols entre le Canada et les États-Unis relèvent du règlement canadien."
+    }
+   ]
+  },
+  {
+   "id": "d-20261222-dune",
+   "date": "2026-12-22",
+   "prio": 2,
+   "cat": "Culture",
+   "t": "Dune : troisième partie : la Chine annule la première et des avant-premières",
+   "s": "Une robe inspirée du dalaï-lama",
+   "maj": "À jour : 22 déc. 2026 (annonce du 19 déc.)",
+   "pic": "lune",
+   "src": [
+    "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy",
+    "https://www.thewrap.com/creative-content/movies/dune-part-three-china-premiere-canceled-dalai-lama-wardrobe/"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui a été annulé",
+     "b": "La première chinoise et les projections en avant-première de Dune : troisième partie. Le compte Weibo du film l’a annoncé le 19 décembre, sans explication précise. Les événements prévus les 21 et 22 décembre sont annulés."
+    },
+    {
+     "h": "La déclaration",
+     "b": "La costumière Jacqueline West a dit, dans une entrevue du magazine W début décembre, qu’une robe de moine portée par Timothée Chalamet était « inspirée d’un design que j’ai vu porté par le dalaï-lama », tissé à la main en Italie."
+    },
+    {
+     "h": "La réaction",
+     "b": "Selon le Hollywood Reporter, qui cite des sources anonymes, le Bureau du cinéma de Chine a demandé aux cinémas d’annuler des projections, une ligne rouge ayant été franchie. Le Bureau n’a pas commenté publiquement. Pékin voit le dalaï-lama comme un séparatiste."
+    },
+    {
+     "h": "La suite",
+     "b": "Des billets sont toujours en vente pour des séances à partir du 31 décembre, date de sortie nationale prévue en Chine, mais son sort est incertain. Les deux films précédents ont rapporté 627 millions de yuans (environ 94 M$ US) en Chine."
+    },
+    {
+     "h": "Le film",
+     "b": "Réalisé par Denis Villeneuve et produit par Legendary Entertainment et Warner Bros. Selon Reuters, Legendary n’avait pas répondu à ses demandes de commentaire."
+    },
+    {
+     "q": "Qui a fait la déclaration au cœur de la controverse?",
+     "o": [
+      "La costumière Jacqueline West",
+      "Timothée Chalamet",
+      "Denis Villeneuve"
+     ],
+     "a": 0,
+     "w": "Jacqueline West, dans une entrevue du magazine W."
+    },
+    {
+     "q": "Quelle date de sortie était prévue en Chine?",
+     "o": [
+      "Le 31 décembre",
+      "Le 21 décembre",
+      "Le 1er janvier 2028"
+     ],
+     "a": 0,
+     "w": "Le 31 décembre."
     }
    ]
   }
