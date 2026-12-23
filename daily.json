@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "lessons": [
   {
    "id": "d-20261209-munichre",
@@ -7682,6 +7682,572 @@
      ],
      "a": 0,
      "w": "Le 31 décembre."
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-onepassword",
+   "date": "2026-12-23",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "1Password : une fausse entrevue d’embauche mène au vol de données de clients",
+   "s": "Un développeur, un « défi de code » et un jeton GitHub",
+   "maj": "À jour : 23 déc. 2026",
+   "pic": "cle",
+   "src": [
+    "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/amp/",
+    "https://securityweek.com/fake-job-interview-led-to-1password-data-breach"
+   ],
+   "cards": [
+    {
+     "h": "Le piège",
+     "b": "Début novembre, un faux recruteur contacte sur LinkedIn un développeur de 1Password pour un poste dans une grande fintech européenne. Le 14 novembre, pendant un « défi de code en direct », celui-ci télécharge sur son ordinateur personnel un dépôt qui contient du code malveillant."
+    },
+    {
+     "h": "Le rebond",
+     "b": "Grâce à une connexion SSH déjà ouverte, l’attaquant atteint l’appareil Linux de 1Password du développeur, qui n’avait qu’une partie des outils de sécurité. Il vole le jeton OAuth de GitHub CLI et télécharge des dépôts privés, des secrets de déploiement et des clés d’applications GitHub."
+    },
+    {
+     "h": "Du code en production",
+     "b": "Le 19 novembre, il publie une étiquette qui contourne l’approbation à cause d’une protection mal configurée. L’automatisation déploie alors du code malveillant en production. L’équipe a fait un retour en arrière et suspendu l’outil 24 minutes après, selon SecurityWeek."
+    },
+    {
+     "h": "Ce qui a été volé",
+     "b": "Noms, courriels, identifiants de compte, paramètres SRP, jetons d’invitation et de récupération, métadonnées internes. Seul l’environnement américain (1Password.com) est touché. Selon 1Password, aucun coffre chiffré n’a été volé et aucune prise de contrôle de compte n’a été détectée. Le nombre de clients touchés n’est pas indiqué."
+    },
+    {
+     "h": "Quoi retenir",
+     "b": "1Password juge l’attaque probablement assistée par l’IA, et a resserré ses règles : outils de sécurité obligatoires sur les appareils Linux, étiquettes de version réservées à l’automatisation approuvée. Conseil de BleepingComputer : méfie-toi des courriels qui parlent de la fuite, et passe par l’appli ou le site directement."
+    },
+    {
+     "q": "Comment l’attaque a-t-elle commencé?",
+     "o": [
+      "Par un faux recruteur sur LinkedIn",
+      "Par un courriel de rançon",
+      "Par une panne d’électricité"
+     ],
+     "a": 0,
+     "w": "Un faux recruteur a invité un développeur à un défi de code."
+    },
+    {
+     "q": "Les coffres chiffrés ont-ils été volés, selon 1Password?",
+     "o": [
+      "Non",
+      "Oui, tous",
+      "Seulement ceux du Canada"
+     ],
+     "a": 0,
+     "w": "Selon 1Password, aucun coffre n’a été volé."
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-sotto",
+   "date": "2026-12-23",
+   "prio": 3,
+   "cat": "Politique",
+   "t": "Philippines : Marcos propose Tito Sotto comme vice-président après la destitution de Sara Duterte",
+   "s": "Le Congrès doit confirmer la nomination",
+   "maj": "À jour : 23 déc. 2026 (annonce du 21 déc.)",
+   "pic": "votes",
+   "src": [
+    "https://www.spokesman.com/stories/2026/dec/20/philippines-marcos-nominates-veteran-senator-vicen/",
+    "https://scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting"
+   ],
+   "cards": [
+    {
+     "h": "La nomination",
+     "b": "Le président Ferdinand Marcos fils a nommé le sénateur Vicente « Tito » Sotto III vice-président. L’annonce, à TV5 News, précise que la nomination est soumise à la confirmation des deux chambres du Congrès. S’il est confirmé, Sotto servirait jusqu’en 2028."
+    },
+    {
+     "h": "Qui est-il",
+     "b": "À 78 ans, Sotto est un ancien comédien et animateur d’une émission populaire, élu sénateur depuis 1992 après avoir été vice-maire de Quezon City dès 1988. En 2022, il a perdu la course à la vice-présidence contre Sara Duterte."
+    },
+    {
+     "h": "Pourquoi un poste vacant",
+     "b": "Environ quatre jours plus tôt, les sénateurs-juges ont déclaré Sara Duterte coupable d’avoir amassé des millions en richesse inexpliquée. Le verdict comprend une interdiction à vie d’occuper une charge publique. Elle a dit qu’il était politiquement chargé."
+    },
+    {
+     "h": "Un choix calculé?",
+     "b": "Sotto a voté pour condamner Sara Duterte, selon le South China Morning Post. Il dit accepter humblement et préférer le rôle de « négociateur-opérateur » du président. Des analystes estiment qu’il pourrait aider Marcos à faire adopter ses lois sans devenir un rival pour 2028."
+    },
+    {
+     "h": "Le poids du poste",
+     "b": "La vice-présidence est surtout cérémonielle, mais on donne souvent un rôle au cabinet à un allié du président. Le président et le vice-président sont élus séparément. Les sources lues ne précisent pas le seuil de vote ni le calendrier de la confirmation."
+    },
+    {
+     "q": "Qui doit confirmer la nomination?",
+     "o": [
+      "Les deux chambres du Congrès",
+      "Les électeurs par référendum",
+      "La Cour suprême"
+     ],
+     "a": 0,
+     "w": "Marcos dit qu’elle est soumise à la confirmation des deux chambres."
+    },
+    {
+     "q": "Qui occupait le poste avant?",
+     "o": [
+      "Sara Duterte",
+      "Rodrigo Duterte",
+      "Leni Robredo"
+     ],
+     "a": 0,
+     "w": "Sara Duterte, destituée après un procès devant le Sénat."
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-nyala",
+   "date": "2026-12-23",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Soudan : au moins 43 morts dans une frappe de drone sur un marché et un terrain de foot à Nyala",
+   "s": "Dix enfants parmi les victimes, selon MSF",
+   "maj": "À jour : 23 déc. 2026 (frappe du 19 déc.)",
+   "pic": "loupe",
+   "src": [
+    "https://msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
+    "https://theprint.in/world/msf-condemns-deadly-drone-attack-on-sudan-market-football-pitch/3132678/"
+   ],
+   "cards": [
+    {
+     "big": "43",
+     "b": "Le samedi 19 décembre, une frappe de drone a touché un marché bondé et un terrain de foot voisin à Nyala, dans le Darfour-Sud. Les équipes de l’hôpital universitaire de Nyala, soutenu par MSF, comptent au moins 43 morts, dont 10 enfants, et plus de 150 blessés."
+    },
+    {
+     "h": "Qui était là",
+     "b": "Le marché dessert le camp de déplacés de Dereig et des quartiers voisins. Des enfants et des jeunes jouaient au foot quand le terrain a été touché. Les familles du camp avaient déjà fui des violences."
+    },
+    {
+     "h": "Une série de frappes",
+     "b": "Un marché alimentaire de Domaya a été frappé la veille. Selon MSF, des marchés de Nyala ont été touchés au moins quatre fois depuis la mi-octobre, dont une frappe d’environ dix jours après le 16 octobre qui a fait 36 morts et plus de 100 blessés."
+    },
+    {
+     "h": "Qui a frappé?",
+     "b": "Les rapports consultés ne l’attribuent à personne. Selon Reuters, Nyala est le principal pôle militaire et logistique des Forces de soutien rapide (FSR) au Darfour, et les deux camps utilisent de plus en plus de drones."
+    },
+    {
+     "h": "Le contexte",
+     "b": "La guerre oppose l’armée aux FSR depuis avril 2023, après une lutte de pouvoir, et a déplacé plus de 14 millions de personnes. MSF dénonce « un mépris évident de la vie civile » et rappelle que les marchés et les terrains de sport ne doivent jamais être des cibles."
+    },
+    {
+     "q": "Combien de morts, au moins, selon MSF?",
+     "o": [
+      "43",
+      "4",
+      "430"
+     ],
+     "a": 0,
+     "w": "Au moins 43, dont 10 enfants."
+    },
+    {
+     "q": "Depuis quand la guerre dure-t-elle?",
+     "o": [
+      "Avril 2023",
+      "Janvier 2020",
+      "Mars 2011"
+     ],
+     "a": 0,
+     "w": "Depuis avril 2023."
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-transistor",
+   "date": "2026-12-23",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "23 décembre 1947 : le transistor entre en scène aux laboratoires Bell",
+   "s": "« Hello » devient « HELLO! »",
+   "maj": "Anniversaire, 23 décembre",
+   "pic": "double",
+   "src": [
+    "https://www.computerhistory.org/tdih/december/23/",
+    "https://ethw.org/Bell_Demonstrates_Transistor"
+   ],
+   "cards": [
+    {
+     "h": "La démonstration",
+     "b": "Le 23 décembre 1947, John Bardeen et Walter Brattain présentent un transistor à pointes de contact à des dirigeants des laboratoires Bell, à Murray Hill, au New Jersey. Le dispositif amplifie le son."
+    },
+    {
+     "h": "Un montage artisanal",
+     "b": "Des lamelles d’or collées sur un triangle de plastique, pressées contre un bloc de germanium. Pour prouver l’amplification, ils branchent un micro à une extrémité et un haut-parleur à l’autre : quand chacun chuchote « Hello », le haut-parleur crie « HELLO! »."
+    },
+    {
+     "h": "Pourquoi c’est important",
+     "b": "Contrairement aux tubes à vide, l’amplification est instantanée, sans temps de chauffe, selon l’ETHW. Le germanium servira à la production commerciale."
+    },
+    {
+     "h": "Shockley",
+     "b": "Leur supérieur, William Shockley, a joué un rôle moindre dans cette invention, mais il en est inspiré : début 1948, il conçoit le transistor à jonction, qui a influencé presque tous les transistors suivants."
+    },
+    {
+     "h": "Reconnaissance",
+     "b": "Shockley, Bardeen et Brattain se partagent le prix Nobel de physique de 1956. L’invention est annoncée au public le 30 juin 1948 : le New York Times ne lui consacre qu’un court article, en page 46."
+    },
+    {
+     "q": "Qu’a fait le premier transistor en 1947?",
+     "o": [
+      "Il a amplifié un son",
+      "Il a fait de la lumière",
+      "Il a stocké une image"
+     ],
+     "a": 0,
+     "w": "Il a amplifié la voix des chercheurs."
+    },
+    {
+     "q": "Quel avantage a-t-il sur les tubes à vide?",
+     "o": [
+      "Aucun temps de chauffe",
+      "Il est plus gros",
+      "Il chauffe plus"
+     ],
+     "a": 0,
+     "w": "Son amplification est instantanée."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261223-transistor.jpg",
+     "c": "Photo : réplique du premier transistor (Bell Labs / Lucent), employé fédéral américain · Domaine public"
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-srp",
+   "date": "2026-12-23",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Prouver qu’on connaît son mot de passe sans l’envoyer : le protocole SRP",
+   "s": "Ce que le serveur garde, et ce qu’un voleur peut en faire",
+   "maj": "À jour : 23 déc. 2026",
+   "pic": "hash",
+   "src": [
+    "https://support.1password.com/secure-remote-password",
+    "https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol"
+   ],
+   "cards": [
+    {
+     "h": "Le problème",
+     "b": "Un serveur doit s’assurer que tu connais ton mot de passe, sans le recevoir : s’il le recevait, une écoute ou un vol de données l’exposerait. SRP (Secure Remote Password) répond à ça. C’est un échange de clés authentifié par mot de passe (PAKE)."
+    },
+    {
+     "h": "Ce que le serveur garde",
+     "b": "Pas le mot de passe, mais un sel aléatoire et un « vérificateur » calculé à partir de ton mot de passe. Le client prouve qu’il connaît le mot de passe sans envoyer ni le mot de passe ni rien qui permette de le recalculer, selon Wikipédia."
+    },
+    {
+     "h": "Dans 1Password",
+     "b": "Ni le mot de passe du compte ni la clé secrète ne traversent Internet. Le serveur prouve aussi qu’il détient le bon vérificateur, ce qui aide contre l’usurpation. Chaque session a sa clé : un enregistrement d’une connexion ne peut pas être rejoué."
+    },
+    {
+     "h": "Si le vérificateur est volé",
+     "b": "Un attaquant ne peut pas se faire passer pour toi sans d’abord deviner ton mot de passe par force brute. Un mot de passe faible est donc exposé à des essais hors ligne. 1Password dit que les données volées en novembre ne permettent pas d’accéder aux comptes."
+    },
+    {
+     "h": "Une technique vieillissante",
+     "b": "Le projet SRP a débuté en 1997, et la version SRP-3 a été publiée en 1998. Wikipédia (en anglais) la juge aujourd’hui largement dépassée et recommande OPAQUE pour les nouveaux besoins."
+    },
+    {
+     "q": "Que garde le serveur avec SRP?",
+     "o": [
+      "Un sel et un vérificateur",
+      "Le mot de passe en clair",
+      "Ton adresse IP seulement"
+     ],
+     "a": 0,
+     "w": "Un sel et un vérificateur dérivé du mot de passe."
+    },
+    {
+     "q": "Pourquoi un mot de passe faible reste-t-il un risque?",
+     "o": [
+      "Un vérificateur volé permet des essais hors ligne",
+      "Le serveur l’affiche",
+      "SRP l’envoie à tous"
+     ],
+     "a": 0,
+     "w": "Un voleur peut tester des mots de passe hors ligne."
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-chauffemoteur",
+   "date": "2026-12-23",
+   "prio": 2,
+   "cat": "Auto",
+   "t": "Chauffe-moteur ou ralenti : comment partir au chaud sans gaspiller",
+   "s": "Ce que disent CAA-Québec et Ressources naturelles Canada",
+   "maj": "À jour : 23 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.caaquebec.com/fr/conseils/entretenir-un-vehicule/chauffe-moteur-c-est-payant-d-etre-branche",
+    "https://ressources-naturelles.canada.ca/sites/nrcan/files/oee/files/pdf/winter_driving_tips_f.pdf"
+   ],
+   "cards": [
+    {
+     "big": "– 5 °C",
+     "b": "Selon CAA-Québec, on branche le chauffe-moteur dès que la température extérieure passe sous – 5 °C. C’est fortement recommandé à – 15 °C ou moins."
+    },
+    {
+     "h": "Combien de temps",
+     "b": "CAA-Québec : 3 à 4 heures suffisent, donc inutile de le brancher toute la nuit. Une minuterie réduit la facture. Ressources naturelles Canada suggère une minuterie réglée pour démarrer 2 heures avant le départ."
+    },
+    {
+     "h": "Ce que ça rapporte",
+     "b": "Jusqu’à 15 % de carburant en moins selon CAA-Québec, davantage pour les trajets de moins de 20 km. Il réduit aussi l’usure des composantes et préserve la batterie. Coût : une pièce d’environ 50 à 200 $, et une installation d’environ 100 à 350 $."
+    },
+    {
+     "h": "Le ralenti",
+     "b": "Même à – 20 °C, 2 ou 3 minutes suffisent pour réchauffer le véhicule, selon Ressources naturelles Canada. Dix minutes de ralenti consomment 0,25 à 0,50 litre de carburant. Le guide préfère réchauffer en roulant à vitesse modérée."
+    },
+    {
+     "h": "La batterie",
+     "b": "À – 30 °C, une batterie n’a qu’environ 25 % de sa puissance pour démarrer, selon CAA-Québec. Fais-la vérifier avant l’hiver et nettoie les bornes si elles sont corrodées."
+    },
+    {
+     "q": "À quelle température branche-t-on le chauffe-moteur?",
+     "o": [
+      "Sous – 5 °C",
+      "Sous 15 °C",
+      "Seulement l’été"
+     ],
+     "a": 0,
+     "w": "Dès que la température passe sous – 5 °C."
+    },
+    {
+     "q": "Combien de temps de ralenti suffit, même à – 20 °C?",
+     "o": [
+      "2 ou 3 minutes",
+      "20 minutes",
+      "Une heure"
+     ],
+     "a": 0,
+     "w": "2 ou 3 minutes, selon Ressources naturelles Canada."
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-lune",
+   "date": "2026-12-23",
+   "prio": 2,
+   "cat": "Science",
+   "t": "La superlune de Noël : la pleine lune la plus proche depuis 2018",
+   "s": "Maximum à 20 h 28 le 23 décembre, heure de l’Est",
+   "maj": "À jour : 23 déc. 2026",
+   "pic": "lune",
+   "src": [
+    "https://space.com/stargazing/december-full-moon-2026-when-where-and-how-to-see-the-cold-moon",
+    "https://starwalk.space/en/news/full-moon-december-cold-moon"
+   ],
+   "cards": [
+    {
+     "big": "20 h 28",
+     "b": "La pleine lune de décembre atteint son maximum le 23 décembre à 20 h 28 (heure de l’Est), soit le 24 décembre à 1 h 28 UTC. Elle se lève au coucher du soleil, quelques heures avant."
+    },
+    {
+     "h": "Une superlune",
+     "b": "La pleine lune tombe près du périgée, le point le plus proche de la Terre, qui survient plus tard le 24 décembre. Elle est à environ 356 740 km, soit la plus grosse pleine lune de 2026 et la dernière de trois superlunes cette année."
+    },
+    {
+     "h": "Un record récent",
+     "b": "Selon Star Walk, c’est la pleine lune la plus proche depuis le 2 janvier 2018 (environ 356 604 km, soit environ 136 km de moins que ce soir). Elle paraît environ 8 % plus large et 16 % plus brillante qu’une pleine lune à distance moyenne."
+    },
+    {
+     "h": "Dans le ciel",
+     "b": "Près de l’horizon, la Lune peut paraître orange ou dorée. Elle est aussi près des étoiles de l’hexagone d’hiver. Space.com compare à une micro-lune, la plus éloignée : une superlune peut paraître jusqu’à 14 % plus large et 30 % plus brillante."
+    },
+    {
+     "h": "Le nom",
+     "b": "« Lune froide » : on fait souvent remonter ce nom à la tradition mohawk. Un guide de la langue mohawk donne pour décembre Tsyothórha, « le temps du froid »."
+    },
+    {
+     "q": "Quand la pleine lune atteint-elle son maximum, en heure de l’Est?",
+     "o": [
+      "Le 23 décembre à 20 h 28",
+      "Le 25 décembre à midi",
+      "Le 1er janvier"
+     ],
+     "a": 0,
+     "w": "Le 23 décembre à 20 h 28."
+    },
+    {
+     "q": "Qu’est-ce que le périgée?",
+     "o": [
+      "Le point de l’orbite le plus proche de la Terre",
+      "Le point le plus éloigné",
+      "Une éclipse"
+     ],
+     "a": 0,
+     "w": "Le point où la Lune est le plus près de la Terre."
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-rpc27",
+   "date": "2026-12-23",
+   "prio": 2,
+   "cat": "Argent",
+   "t": "RPC 2027 : le taux de cotisation baisse à 5,75 %",
+   "s": "Hors Québec, où s’applique le RRQ",
+   "maj": "À jour : 23 déc. 2026",
+   "pic": "pareto",
+   "src": [
+    "https://www.investmentexecutive.com/news/cpp-maximum-pensionable-earnings-for-2027-posted/",
+    "https://www.wtwco.com/fr-ca/insights/2026/09/canada-pension-plan-cpp-contributions-to-be-reduced-beginning-in-2027"
+   ],
+   "cards": [
+    {
+     "big": "5,75 %",
+     "b": "En 2027, le taux de cotisation au Régime de pensions du Canada passe de 5,95 % à 5,75 % pour l’employé et pour l’employeur, selon Investment Executive et WTW. Le travailleur autonome paie 11,5 %."
+    },
+    {
+     "h": "Les plafonds",
+     "b": "Le maximum des gains ouvrant droit à pension (MGAP) passe de 74 600 $ à 76 700 $. Le deuxième plafond, pour le RPC2, passe de 85 000 $ à 87 400 $. L’exemption de base reste à 3 500 $."
+    },
+    {
+     "h": "Ce que ça donne",
+     "b": "La cotisation maximale d’un employé passe de 4 230,45 $ à 4 209 $. Au RPC2, le taux est de 4 % et le maximum passe de 416 $ à 428 $. Le gouvernement a estimé l’économie à environ 133 $ par an pour un salaire de 70 000 $."
+    },
+    {
+     "h": "Pourquoi une baisse",
+     "b": "Selon Investment Executive, un examen actuariel a conclu qu’un taux de base de 4,75 % à partir de 2027 suffit à financer le régime à long terme. La baisse a été annoncée dans la mise à jour économique du printemps 2026."
+    },
+    {
+     "h": "À retenir",
+     "b": "Les cotisations des travailleurs du Québec vont au RRQ, pas au RPC. Information générale, pas un conseil financier."
+    },
+    {
+     "q": "Quel est le taux de cotisation 2027 au RPC pour l’employé?",
+     "o": [
+      "5,75 %",
+      "5,95 %",
+      "11,5 %"
+     ],
+     "a": 0,
+     "w": "5,75 %, contre 5,95 % en 2026."
+    },
+    {
+     "q": "Quel est le nouveau MGAP?",
+     "o": [
+      "76 700 $",
+      "74 600 $",
+      "87 400 $"
+     ],
+     "a": 0,
+     "w": "76 700 $."
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-rrq27",
+   "date": "2026-12-23",
+   "prio": 2,
+   "cat": "Québec",
+   "t": "Régime de rentes du Québec : hausse de 2,7 % en janvier 2027",
+   "s": "Plus de 2,3 millions de bénéficiaires",
+   "maj": "À jour : 23 déc. 2026",
+   "pic": "courbe",
+   "src": [
+    "https://www.quebec.ca/nouvelles/actualites/details/regime-de-rentes-du-quebec-une-hausse-annoncee-pour-plus-de-23-millions-de-beneficiaires-en-janvier-2027-73079",
+    "https://www.narcity.com/fr/regime-rentes-quebec-montants-2027"
+   ],
+   "cards": [
+    {
+     "big": "2,7 %",
+     "b": "Retraite Québec a annoncé le 17 novembre 2026 que les prestations du Régime de rentes du Québec seront indexées de 2,7 % en janvier 2027."
+    },
+    {
+     "h": "Comment c’est calculé",
+     "b": "L’indexation est calculée chaque année à partir de l’indice des prix à la consommation de Statistique Canada. Elle touche les prestations de retraite, de conjoint survivant, d’invalidité et d’orphelin."
+    },
+    {
+     "h": "Combien",
+     "b": "Selon Retraite Québec, plus de 2,3 millions de personnes reçoivent des prestations. L’indexation représente environ 540 millions de dollars de plus, sur plus de 20 milliards versés chaque année."
+    },
+    {
+     "h": "Des exemples",
+     "b": "Pour une rente moyenne de 2026 : à 60 ans, de 490 $ à 503,23 $ par mois. À 65 ans, de 731 $ à 750,74 $. À 72 ans, de 1 161 $ à 1 192,35 $."
+    },
+    {
+     "h": "À distinguer",
+     "b": "Ce sont des moyennes, pas des maximums. Ton montant dépend de tes cotisations et de l’âge où tu commences ta rente. Pour ton cas, utilise le simulateur de Retraite Québec."
+    },
+    {
+     "q": "De combien les rentes du RRQ augmentent-elles en 2027?",
+     "o": [
+      "2,7 %",
+      "0,5 %",
+      "10 %"
+     ],
+     "a": 0,
+     "w": "2,7 %."
+    },
+    {
+     "q": "Sur quoi l’indexation est-elle calculée?",
+     "o": [
+      "L’indice des prix à la consommation",
+      "Le prix du pétrole",
+      "Le salaire du premier ministre"
+     ],
+     "a": 0,
+     "w": "L’IPC de Statistique Canada."
+    }
+   ]
+  },
+  {
+   "id": "d-20261223-gdansk",
+   "date": "2026-12-23",
+   "prio": 2,
+   "cat": "Monde",
+   "t": "Pologne : un complot russe d’incendie visant des pneus destinés à l’armée ukrainienne déjoué à Gdansk",
+   "s": "Quatre Polonais accusés d’espionnage",
+   "maj": "À jour : 23 déc. 2026 (annonce du 21 déc.)",
+   "pic": "loi",
+   "src": [
+    "https://www.thestar.com.my/news/world/2026/12/21/poland-foils-russian-ordered-arson-plot-in-gdansk",
+    "https://kyivindependent.com/poland-foils-russian-plot-to-set-fire-to-tires-destined-for-ukrainian-military-vehicles/"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 21 décembre, Tomasz Siemoniak, ministre coordonnateur des services spéciaux, a annoncé que l’Agence de sécurité intérieure (ABW) avait déjoué un incendie criminel commandé par la Russie contre un entrepôt de Gdansk, où l’on stockait des pneus pour l’armée ukrainienne."
+    },
+    {
+     "h": "Les suspects",
+     "b": "Quatre Polonais de 30 à 42 ans, arrêtés le 19 novembre et accusés notamment d’espionnage. Un tribunal a ordonné trois mois de détention. Deux d’entre eux auraient été pris en embuscade par l’ABW avant l’attaque."
+    },
+    {
+     "h": "La chaîne de commande",
+     "b": "Selon les autorités, les ordres venaient du GRU, le renseignement militaire russe, et passaient par un Italien qui servait d’intermédiaire, arrêté par la Sûreté lettone le 10 novembre. Les tâches étaient transmises par une messagerie. Les auteurs étaient payés ou promis des cryptomonnaies."
+    },
+    {
+     "h": "La Lettonie",
+     "b": "Deux des suspects auraient incendié en juillet, à Riga, des locaux d’un groupe qui aide des Ukrainiens et des réfugiés. Tous avaient des condamnations antérieures pour vol, vol qualifié ou drogue, selon le ministre."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Selon Siemoniak en novembre, près de 100 personnes sont soupçonnées d’espionnage ou de sabotage en Pologne depuis le début de 2024. La Russie nie ces accusations. La Pologne est une plaque tournante de l’aide militaire à l’Ukraine."
+    },
+    {
+     "q": "Que stockait l’entrepôt visé à Gdansk?",
+     "o": [
+      "Des pneus pour l’armée ukrainienne",
+      "Des armes",
+      "De la nourriture"
+     ],
+     "a": 0,
+     "w": "Des pneus pour l’armée ukrainienne."
+    },
+    {
+     "q": "Qui aurait commandé l’attaque, selon les autorités?",
+     "o": [
+      "Le GRU russe",
+      "L’OTAN",
+      "Un groupe étudiant"
+     ],
+     "a": 0,
+     "w": "Le renseignement militaire russe (GRU)."
     }
    ]
   }
