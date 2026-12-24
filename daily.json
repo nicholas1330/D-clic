@@ -1,278 +1,6 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "lessons": [
-  {
-   "id": "d-20261209-munichre",
-   "date": "2026-12-09",
-   "prio": 3,
-   "cat": "Cyber",
-   "t": "Munich Re coupe tout Internet",
-   "s": "Le géant de la réassurance victime d’une cyberattaque",
-   "maj": "À jour : 9 décembre 2026",
-   "pic": "cadenas",
-   "src": [
-    "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html"
-   ],
-   "cards": [
-    {
-     "h": "Un assureur d’assureurs touché",
-     "b": "Munich Re, l’un des plus grands réassureurs du monde, a annoncé que plusieurs entités du groupe ont subi des attaques. Par prudence, tous ses systèmes exposés à Internet ont été coupés à l’échelle mondiale."
-    },
-    {
-     "h": "ERGO et MEAG aussi",
-     "b": "La coupure a touché les filiales ERGO (assurance de personnes et de dommages) et MEAG (gestion d’actifs). Un redémarrage contrôlé a commencé le 7 décembre."
-    },
-    {
-     "h": "Pourquoi tout couper?",
-     "b": "Isoler les systèmes empêche l’attaquant de se déplacer d’un serveur à l’autre. Le prix : des services hors ligne pour les clients. C’est un arbitrage classique de gestion d’incident : mieux vaut une panne choisie qu’une intrusion qui s’étend."
-    },
-    {
-     "h": "Une ironie qui en dit long",
-     "b": "Munich Re est aussi un acteur majeur de l’assurance contre les cyberrisques. Si même un expert du risque numérique se fait frapper, personne n’est à l’abri. Les communiqués consultés ne précisent pas la nature de l’attaque."
-    },
-    {
-     "q": "Pourquoi un groupe coupe-t-il ses systèmes exposés à Internet après une attaque?",
-     "o": [
-      "Pour économiser de l’énergie",
-      "Pour empêcher l’attaquant de progresser dans le réseau",
-      "Pour effacer ses journaux"
-     ],
-     "a": 1,
-     "w": "L’isolement limite la propagation. C’est le réflexe de confinement, première étape d’une réponse à incident."
-    },
-    {
-     "q": "Que signifie « redémarrage contrôlé »?",
-     "o": [
-      "Tout rallumer d’un coup",
-      "Remettre les systèmes en ligne par étapes, après vérification",
-      "Remplacer tous les serveurs"
-     ],
-     "a": 1,
-     "w": "On rétablit les services graduellement, en vérifiant qu’ils sont propres, pour ne pas réintroduire l’attaque."
-    }
-   ]
-  },
-  {
-   "id": "d-20261209-afd",
-   "date": "2026-12-09",
-   "prio": 3,
-   "cat": "Politique",
-   "t": "Un premier ministre d’extrême droite en Allemagne",
-   "s": "L’AfD prend la Saxe-Anhalt",
-   "maj": "À jour : 9 décembre 2026",
-   "pic": "votes",
-   "src": [
-    "https://www.stuttgarter-zeitung.de/politik/wahl-sachsen-anhalt-ministerpraesident-liveticker-ulrich-siegmund-magdeburg-79828089.html",
-    "https://www.deutschland.de/en/news/afd-wins-state-election-in-saxony-anhalt"
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261209-afd.jpg",
-     "c": "Photo : Gerhard Kemme · CC BY 2.0"
-    }
-   ],
-   "cards": [
-    {
-     "h": "Ce qui s’est passé",
-     "b": "Le 8 décembre 2026, Ulrich Siegmund, de l’AfD, a été élu ministre-président de la Saxe-Anhalt, un Land de l’est de l’Allemagne. C’est la première fois qu’un parti d’extrême droite dirige un État fédéré depuis la Seconde Guerre mondiale."
-    },
-    {
-     "h": "Un vote en deux tours",
-     "b": "Aucun candidat n’a obtenu la majorité au premier tour. Au deuxième, Siegmund a recueilli 44 voix, deux de plus que les 42 requises. Ses rivaux : Tamara Zieschang (CDU) et Eva von Angern (Linke)."
-    },
-    {
-     "big": "6 sept.",
-     "b": "L’AfD avait remporté les élections du Land à cette date. Il a fallu trois mois pour que le parti arrive à former un gouvernement, et le cabinet a prêté serment le jour même de l’élection."
-    },
-    {
-     "h": "Pourquoi c’est important",
-     "b": "Les autres partis avaient longtemps refusé toute coopération avec l’AfD (le « cordon sanitaire »). Cette élection montre que ce mur tient moins bien. Le chancelier Merz a parlé d’un tournant profond."
-    },
-    {
-     "q": "Quel est le statut de la Saxe-Anhalt?",
-     "o": [
-      "Un pays indépendant",
-      "Un Land, c’est-à-dire un État fédéré allemand",
-      "Une ville-État"
-     ],
-     "a": 1,
-     "w": "L’Allemagne est une fédération de 16 Länder, chacun avec son propre gouvernement."
-    },
-    {
-     "q": "Qu’appelle-t-on le « cordon sanitaire » en politique?",
-     "o": [
-      "Une loi électorale",
-      "Le refus des autres partis de s’allier à un parti jugé extrême",
-      "Une zone de quarantaine"
-     ],
-     "a": 1,
-     "w": "C’est un engagement informel de ne pas gouverner ni voter avec un parti donné."
-    }
-   ]
-  },
-  {
-   "id": "d-20261209-seva",
-   "date": "2026-12-09",
-   "prio": 2,
-   "cat": "Fraude",
-   "t": "SEVA : la blanchisserie des rançongiciels",
-   "s": "Plus de 270 M€ gelés",
-   "maj": "À jour : 9 décembre 2026",
-   "pic": "hash",
-   "src": [
-    "https://helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down"
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261209-seva.jpg",
-     "c": "Photo : antanacoins · CC BY-SA 2.0"
-    }
-   ],
-   "cards": [
-    {
-     "h": "Blanchiment en libre-service",
-     "b": "SEVA offrait du « blanchiment en tant que service », surtout à des clients russophones recrutés sur des forums clandestins : échange de cryptomonnaies, virements, retraits d’argent comptant. Le service existait depuis au moins 2015."
-    },
-    {
-     "h": "Des clients bien connus",
-     "b": "La police fédérale allemande (BKA) compte parmi ses utilisateurs les groupes de rançongiciels Conti, Rhysida et Trickbot. Le groupe d’adresses Bitcoin liées à SEVA a brassé plus de 620 M$."
-    },
-    {
-     "big": "270 M€",
-     "b": "gelés lors de l’opération des 1er et 2 décembre. Les enquêteurs ont aussi saisi 30 téléphones, plus de 150 cartes bancaires et 12 millions de messages. Des arrestations ont eu lieu à Belgrade, en Allemagne et à Prague."
-    },
-    {
-     "h": "Ce que ça t’apprend",
-     "b": "Voler de l’argent est la moitié du travail. L’autre moitié, c’est le rendre utilisable. Cibler les blanchisseurs frappe toute la chaîne criminelle d’un coup, d’où l’intérêt des polices pour ces services."
-    },
-    {
-     "q": "À quoi sert un service de blanchiment de cryptomonnaies?",
-     "o": [
-      "À miner des bitcoins",
-      "À rendre l’origine des fonds difficile à retracer",
-      "À sécuriser un portefeuille"
-     ],
-     "a": 1,
-     "w": "Il brouille la trace entre le crime et l’argent propre, puis le convertit en espèces ou en monnaie ordinaire."
-    },
-    {
-     "q": "Quels groupes figurent parmi les utilisateurs de SEVA, selon le BKA?",
-     "o": [
-      "Conti, Rhysida, Trickbot",
-      "Visa, Mastercard",
-      "Aucun, le service était légal"
-     ],
-     "a": 0,
-     "w": "Ce sont des groupes de rançongiciels et de maliciels bancaires."
-    }
-   ]
-  },
-  {
-   "id": "d-20261209-variole",
-   "date": "2026-12-09",
-   "prio": 2,
-   "cat": "Histoire",
-   "t": "9 décembre 1979 : la variole est éradiquée",
-   "s": "Une maladie vieille de milliers d’années, vaincue",
-   "maj": "Ce jour-là, 9 décembre",
-   "pic": "courbe",
-   "src": [
-    "https://www.who.int/health-topics/smallpox"
-   ],
-   "cards": [
-    {
-     "h": "Le jour où une maladie a disparu",
-     "b": "Le 9 décembre 1979, la Commission mondiale de l’OMS a certifié l’éradication de la variole. L’Assemblée mondiale de la santé l’a proclamée officiellement en mai 1980. C’est la seule maladie humaine éradiquée à ce jour."
-    },
-    {
-     "h": "Une tueuse géante",
-     "b": "On estime que la variole a fait environ 300 millions de morts au XXe siècle seulement. Le premier vaccin de l’histoire, mis au point par Edward Jenner en 1796, venait de cette maladie."
-    },
-    {
-     "h": "La stratégie gagnante",
-     "b": "Le programme intensif lancé en 1967 n’a pas vacciné tout le monde. Il a repéré chaque cas et vacciné son entourage proche : la « vaccination en anneau ». Cela coupait la chaîne de transmission."
-    },
-    {
-     "big": "1977",
-     "b": "Dernier cas naturel connu : Ali Maow Maalin, en Somalie. En 1978, un accident de laboratoire à Birmingham a causé le dernier décès connu, ce qui a mené à resserrer la garde des échantillons du virus restants."
-    },
-    {
-     "q": "Comment appelle-t-on la stratégie qui consiste à vacciner l’entourage d’un cas?",
-     "o": [
-      "La vaccination en anneau",
-      "L’immunité de troupeau",
-      "La quarantaine"
-     ],
-     "a": 0,
-     "w": "On encercle le cas avec des personnes vaccinées pour empêcher le virus de se propager."
-    },
-    {
-     "q": "Quelle est la seule maladie humaine éradiquée à ce jour?",
-     "o": [
-      "La polio",
-      "La variole",
-      "La rougeole"
-     ],
-     "a": 1,
-     "w": "La polio n’est pas éradiquée, elle persiste dans quelques pays."
-    }
-   ]
-  },
-  {
-   "id": "d-20261209-nfc",
-   "date": "2026-12-09",
-   "prio": 2,
-   "cat": "Comment ça marche",
-   "t": "Comment fonctionne le paiement sans contact",
-   "s": "Ce qui se passe en une fraction de seconde",
-   "maj": "Explication de fond",
-   "pic": "cle",
-   "src": [],
-   "ph": [
-    {
-     "f": "img/d-20261209-nfc.jpg",
-     "c": "Photo : Ungry Young Man · CC BY 2.0"
-    }
-   ],
-   "cards": [
-    {
-     "h": "Une puce, pas de pile",
-     "b": "Ta carte contient une puce et une petite antenne. Le terminal émet un champ électromagnétique. Au contact, ce champ alimente la puce, qui répond. Il faut être à environ 4 cm, d’où le nom « communication en champ proche » (NFC)."
-    },
-    {
-     "h": "Un code différent chaque fois",
-     "b": "La puce ne se contente pas d’envoyer ton numéro. Elle produit un cryptogramme unique pour cette transaction, calculé avec une clé secrète qui ne quitte jamais la puce. Copier la transmission ne sert donc à rien."
-    },
-    {
-     "h": "Ton téléphone, un cran plus loin",
-     "b": "Avec Apple Pay ou Google Pay, le commerçant ne reçoit pas le vrai numéro de ta carte, mais un jeton (token) lié à ton appareil. Si le jeton fuit, il est inutile ailleurs."
-    },
-    {
-     "h": "Les vraies failles",
-     "b": "Le vol par « lecture à distance » est rare, car la portée est minuscule. Le vrai risque reste la carte perdue ou volée, d’où les plafonds de paiement sans NIP et la possibilité de bloquer la carte tout de suite."
-    },
-    {
-     "q": "Qu’est-ce qui rend inutile une transmission interceptée?",
-     "o": [
-      "Elle est chiffrée avec ton NIP",
-      "Le cryptogramme est valide pour une seule transaction",
-      "Elle passe par Internet"
-     ],
-     "a": 1,
-     "w": "Chaque paiement génère un code unique, qui ne peut pas être rejoué."
-    },
-    {
-     "q": "Que reçoit le commerçant quand tu paies avec ton téléphone?",
-     "o": [
-      "Ton vrai numéro de carte",
-      "Un jeton lié à ton appareil",
-      "Ton mot de passe"
-     ],
-     "a": 1,
-     "w": "La tokenisation remplace le numéro réel par un substitut."
-    }
-   ]
-  },
   {
    "id": "d-20261210-pspp",
    "date": "2026-12-10",
@@ -8248,6 +7976,566 @@
      ],
      "a": 0,
      "w": "Le renseignement militaire russe (GRU)."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-starship",
+   "date": "2026-12-24",
+   "prio": 3,
+   "cat": "Techno",
+   "t": "Starship : SpaceX rattrape le propulseur et le vaisseau lors d’un même vol, une première",
+   "s": "Le vol 16, du 21 au 22 décembre, à Starbase (Texas)",
+   "maj": "À jour : 24 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://abcnews.com/Technology/wireStory/spacex-scores-double-catch-of-starship-in-musks-drive-for-full-rocket-reusability-139128954",
+    "https://www.aerotime.aero/articles/spacex-starship-super-heavy-first-double-catch"
+   ],
+   "cards": [
+    {
+     "h": "Le double rattrapage",
+     "b": "Lancé le lundi 21 décembre de Starbase, au Texas, pour le 16e vol d’essai, le propulseur Super Heavy est rattrapé par les bras de la tour environ six minutes et demie après le décollage. Le vaisseau Starship l’est le 22 décembre, après 14 tours de la Terre, environ 22 heures plus tard."
+    },
+    {
+     "h": "Pourquoi c’est une première",
+     "b": "Selon l’Associated Press, c’est la première fois que toutes les grandes parties d’un système de lancement orbital sont récupérées, ce qui s’approche de la pleine réutilisabilité. La même tour a rattrapé les deux étages."
+    },
+    {
+     "h": "Ce qui avait raté",
+     "b": "Au vol 15, en novembre, le vaisseau avait été rattrapé, mais le propulseur, à court de carburant, avait été dévié en mer. Pour le vol 16, SpaceX a gardé plus de propergol en réserve pour les manœuvres de retour."
+    },
+    {
+     "h": "La charge utile",
+     "b": "Le vaisseau a mis en orbite 24 satellites Starlink V3. Trois d’entre eux portaient des caméras pour filmer le bouclier thermique après la séparation, afin d’aider à décider si le vaisseau peut rentrer. Des tuiles plus courbes et un matériel de fixation ont aussi été ajoutés."
+    },
+    {
+     "h": "La suite",
+     "b": "Le prochain vol pourrait partir de la Floride, visé vers la fin de janvier. La NASA prévoit, pour Artemis III en 2027, un exercice d’amarrage en orbite terrestre avec des versions d’essai des atterrisseurs de SpaceX et de Blue Origin. Un alunissage pourrait suivre dès 2028."
+    },
+    {
+     "q": "Que rattrape la tour lors du vol 16?",
+     "o": [
+      "Le propulseur et le vaisseau",
+      "Seulement le vaisseau",
+      "Aucun des deux"
+     ],
+     "a": 0,
+     "w": "Les deux étages, par les mêmes bras de la tour."
+    },
+    {
+     "q": "Combien de tours de la Terre le vaisseau fait-il?",
+     "o": [
+      "14",
+      "2",
+      "140"
+     ],
+     "a": 0,
+     "w": "14 tours, selon l’AP et AeroTime."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-cadres",
+   "date": "2026-12-24",
+   "prio": 3,
+   "cat": "Politique",
+   "t": "Québec : le gouvernement veut inciter des cadres de la fonction publique à partir à la retraite dès juin 2027",
+   "s": "Une première réduction visant les cadres, selon La Presse Canadienne",
+   "maj": "À jour : 24 déc. 2026 (annonce du 17 déc.)",
+   "pic": "pareto",
+   "src": [
+    "https://www.quebec.ca/nouvelles/actualites/details/le-gouvernement-du-quebec-veut-encourager-les-departs-anticipes-a-la-retraite-dans-la-fonction-publique-73574",
+    "https://www.noovo.info/nouvelles/politique/article/fonction-publique-retraite-anticipee-pour-des-cadres-a-partir-de-juin/"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 17 décembre, le cabinet d’Alain Therrien, président du Conseil du trésor, annonce des mesures pour encourager certains cadres de la fonction publique à partir plus tôt. Les départs pourraient avoir lieu dès juin 2027, avec une indemnité de départ. Les mesures sont encore en préparation."
+    },
+    {
+     "h": "Qui est visé",
+     "b": "Les cadres de la fonction publique, pas les réseaux de la santé et de l’éducation. Selon La Presse Canadienne, il y avait 4 307 cadres réguliers et occasionnels en mars 2025, sur près de 76 000 employés. Aucune cible n’est fixée."
+    },
+    {
+     "h": "Les conditions envisagées",
+     "b": "Propositions attendues en février ou mars 2027, avec une seule fenêtre de départ, en juin 2027. Le gouvernement envisage des pénalités allégées dès 55 ans (RRPE) ou 50 ans (RRAS) et un nombre de mois de salaire selon l’ancienneté. Aucune enveloppe n’est fixée."
+    },
+    {
+     "h": "L’objectif",
+     "b": "Réduire la masse salariale et aplatir certaines structures. Le ratio actuel est de 15,44 employés par cadre, pour une cible de 16,2. Selon Noovo, les économies commenceraient la deuxième année, car les postes ne seraient pas tous comblés."
+    },
+    {
+     "h": "Le contexte",
+     "b": "La mise à jour économique du 10 décembre vise une réduction ciblée de 2,5 % des dépenses de rémunération, soit 6,2 G$ d’économies sur cinq ans. Therrien dit qu’il y a « un surplus de cadres », sans plafond de départs. Les sources lues ne rapportent aucune réaction syndicale."
+    },
+    {
+     "q": "Quand les départs pourraient-ils avoir lieu?",
+     "o": [
+      "Dès juin 2027",
+      "En janvier 2026",
+      "Jamais"
+     ],
+     "a": 0,
+     "w": "La fenêtre de départ est juin 2027."
+    },
+    {
+     "q": "Quels réseaux ne sont pas visés?",
+     "o": [
+      "La santé et l’éducation",
+      "Les ministères",
+      "Le Conseil du trésor"
+     ],
+     "a": 0,
+     "w": "Le programme vise la fonction publique, pas la santé ni l’éducation."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-fauxappels",
+   "date": "2026-12-24",
+   "prio": 3,
+   "cat": "Fraude",
+   "t": "Faux appels de la banque pendant les Fêtes : le numéro affiché ne prouve rien",
+   "s": "Une vague d’usurpation de numéros annoncée pour Noël",
+   "maj": "À jour : 24 déc. 2026 (alerte du 17 déc.)",
+   "pic": "cadenas",
+   "src": [
+    "https://www.malwarebytes.com/ru/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
+    "https://home.treasury.gov/system/files/136/Treasury OCCIP 2026 Seasonal Scam Advisory.pdf"
+   ],
+   "cards": [
+    {
+     "h": "L’alerte",
+     "b": "Selon Malwarebytes (17 décembre), une vague de faux appels de banque est prévue pour la période de Noël. Resecurity dit suivre un groupe criminel derrière la campagne. Son PDG rappelle que le nom et le numéro affichés ne prouvent pas qui appelle."
+    },
+    {
+     "h": "Comment ça marche",
+     "b": "L’appelant parle d’un achat suspect ou d’un problème de compte et presse d’agir tout de suite. L’appel par Internet permet d’usurper presque n’importe quel numéro, même celui du service à la clientèle de ta banque. Certaines arnaques commencent par un texto."
+    },
+    {
+     "h": "Les signaux d’alarme",
+     "b": "Un appel inattendu au sujet d’un achat ou d’un compte. De la pression. Une demande de code de sécurité à usage unique, d’approuver une connexion que tu n’as pas lancée, ou de déplacer ton argent vers un compte « sûr »."
+    },
+    {
+     "h": "Le réflexe",
+     "b": "Raccroche. N’utilise ni le numéro ni le lien du correspondant. Joins ta banque toi-même, par l’appli ou le numéro au dos de ta carte. Ne donne jamais un code. Le Trésor américain donne le même conseil : passer par un canal connu et distinct."
+    },
+    {
+     "big": "20,9 G$ US",
+     "b": "Pertes déclarées au FBI (IC3) en 2025 aux États-Unis, en hausse de 26 % selon le Trésor américain. Si tu as déjà donné un code ou envoyé de l’argent, appelle tout de suite le service de fraude de ta banque, conseille Malwarebytes."
+    },
+    {
+     "q": "Que prouve un numéro affiché sur l’écran?",
+     "o": [
+      "Rien, il peut être usurpé",
+      "L’identité de l’appelant",
+      "Que l’appel est sécuritaire"
+     ],
+     "a": 0,
+     "w": "Le numéro peut être usurpé."
+    },
+    {
+     "q": "Que faire face à un appel suspect de la banque?",
+     "o": [
+      "Raccrocher et la joindre soi-même",
+      "Donner le code reçu",
+      "Rappeler le numéro donné"
+     ],
+     "a": 0,
+     "w": "Raccrocher et passer par l’appli ou le numéro sur la carte."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-treve",
+   "date": "2026-12-24",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "Noël 1914 : la trêve spontanée sur le front de l’Ouest",
+   "s": "Chants, poignées de main… et peut-être du football",
+   "maj": "Anniversaire, 24 décembre",
+   "pic": "double",
+   "src": [
+    "https://www.smithsonianmag.com/history/the-story-of-the-wwi-christmas-truce-11972213/",
+    "https://www.history.com/this-day-in-history/December-25/the-christmas-truce"
+   ],
+   "cards": [
+    {
+     "h": "Le début",
+     "b": "Le soir du 24 décembre 1914, premier Noël de la guerre, les Allemands illuminent leurs tranchées et chantent. Un « Stille Nacht » allemand reçoit en réponse un « The First Noel » britannique. Des éclaireurs se rencontrent prudemment dans le no man’s land."
+    },
+    {
+     "h": "Le jour de Noël",
+     "b": "Des soldats des deux camps se serrent la main et échangent cigarettes, schnaps et chocolat. Des Allemands posent de petits sapins sur les parapets. Les soldats saxons sont les plus susceptibles de participer. Selon Smithsonian, la trêve touche au moins les deux tiers de la ligne britannique en Belgique."
+    },
+    {
+     "h": "Et le football?",
+     "b": "Des matchs ont eu lieu, mais les récits divergent. Le plus connu oppose un régiment saxon à des Écossais, avec une victoire allemande de 3 à 2 selon le récit allemand. L’historique officiel d’un régiment britannique nie qu’une partie ait eu lieu."
+    },
+    {
+     "h": "La réaction des officiers",
+     "b": "Les états-majors des deux camps désapprouvent et prennent des mesures pour empêcher une répétition. Le combat reprend le 26 décembre, même si certains secteurs restent calmes jusqu’au Nouvel An."
+    },
+    {
+     "h": "Pas de deuxième trêve",
+     "b": "En 1915, les combats sont bien plus destructeurs, selon History.com, et une nouvelle trêve devient « impensable ». Il n’y a pas d’autre trêve générale avant l’armistice de novembre 1918."
+    },
+    {
+     "q": "Quelle chanson les Allemands entonnent-ils?",
+     "o": [
+      "Stille Nacht (Douce nuit)",
+      "La Marseillaise",
+      "Oh Canada"
+     ],
+     "a": 0,
+     "w": "Un « Stille Nacht », selon Smithsonian."
+    },
+    {
+     "q": "Quand les combats reprennent-ils?",
+     "o": [
+      "Le 26 décembre",
+      "Le 1er janvier",
+      "Jamais"
+     ],
+     "a": 0,
+     "w": "Le 26 décembre."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-stir",
+   "date": "2026-12-24",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment le système STIR/SHAKEN vérifie le numéro qui t’appelle",
+   "s": "Contre l’usurpation de l’afficheur",
+   "maj": "À jour : 24 déc. 2026",
+   "pic": "hash",
+   "src": [
+    "https://crtc.gc.ca/eng/phone/telemarketing/identit.htm",
+    "https://www.canada.ca/en/radio-television-telecommunications/news/2021/11/canadians-to-benefit-from-new-caller-id-technology-to-combat-spoofed-calls.html"
+   ],
+   "cards": [
+    {
+     "h": "Le problème",
+     "b": "L’usurpation de l’afficheur (« spoofing ») change le numéro que voit celui qui reçoit l’appel. Elle a des usages légitimes, comme un centre d’appels qui affiche le numéro de son client, et des usages frauduleux, comme se faire passer pour un organisme gouvernemental, selon le CRTC."
+    },
+    {
+     "h": "STIR/SHAKEN",
+     "b": "Cadre qui sert à authentifier et vérifier l’identité de l’appelant sur les appels par Internet (IP). Les fournisseurs de services certifient si l’identité de l’appelant est digne de confiance. L’acronyme signifie « Secure Telephony Identity Revisited / Signature-based Handling of Asserted information using toKENs »."
+    },
+    {
+     "h": "Depuis quand",
+     "b": "Le CRTC a annoncé son entrée en vigueur le 30 novembre 2021. Le résultat de la vérification s’affiche à l’écran, mais la façon varie selon le fournisseur."
+    },
+    {
+     "h": "Les limites",
+     "b": "Tous les appels ne peuvent pas être vérifiés : réseaux ou téléphones incompatibles, appels qui ne passent pas entièrement par Internet. Seuls les téléphones intelligents peuvent afficher l’information. Et l’usurpation a aussi des usages légitimes, comme la police ou les refuges."
+    },
+    {
+     "h": "Pourquoi ça compte",
+     "b": "Le système vise l’identité affichée, pas les intentions de l’appelant : il ne remplace pas le réflexe de rappeler toi-même ta banque. Les amendes pour usurpation trompeuse peuvent atteindre 1 500 $ par infraction pour un individu et 15 000 $ pour une entreprise."
+    },
+    {
+     "q": "À quoi sert STIR/SHAKEN?",
+     "o": [
+      "À vérifier l’identité de l’appelant",
+      "À bloquer tous les appels",
+      "À chiffrer ta voix"
+     ],
+     "a": 0,
+     "w": "À authentifier l’identité de l’appelant sur les appels IP."
+    },
+    {
+     "q": "Tous les appels sont-ils vérifiés?",
+     "o": [
+      "Non, il y a des limites techniques",
+      "Oui, tous",
+      "Seulement les appels de nuit"
+     ],
+     "a": 0,
+     "w": "Certains réseaux et téléphones ne le permettent pas."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-spengler",
+   "date": "2026-12-24",
+   "prio": 2,
+   "cat": "Sport",
+   "t": "Coupe Spengler 2026 : sans l’équipe du Canada, qui y jouait depuis 1984",
+   "s": "Du 26 au 31 décembre, à Davos",
+   "maj": "À jour : 24 déc. 2026",
+   "pic": "courbe",
+   "src": [
+    "https://www.tsn.ca/hockey-canada/article/team-canada-will-not-participate-in-2026-spengler-cup/",
+    "https://www.dailyfaceoff.com/news/hockey-canada-to-miss-2026-spengler-cup"
+   ],
+   "cards": [
+    {
+     "h": "L’événement",
+     "b": "La 98e Coupe Spengler se tient du 26 au 31 décembre 2026 à Davos, en Suisse. C’est le plus vieux tournoi de hockey sur invitation au monde, présenté pour la première fois en 1923. Il a été annulé six fois, en raison de guerres, de problèmes financiers et de la COVID-19."
+    },
+    {
+     "h": "Le Canada absent",
+     "b": "Hockey Canada a annoncé le 1er mai 2026 qu’il n’enverrait pas d’équipe. L’entente à long terme avec le tournoi a pris fin en 2025, et les deux parties n’ont pas trouvé de nouvel accord à temps. Le Canada participait depuis 1984."
+    },
+    {
+     "h": "Un bilan contesté",
+     "b": "Les dernières données divergent : TSN parle de 19 titres canadiens, Daily Faceoff de 16, en deuxième place de l’histoire. Les deux disent que le dernier remonte à 2019. HC Davos, champion 2025, a dépassé le Canada au nombre de titres, selon Daily Faceoff."
+    },
+    {
+     "h": "Qui joue",
+     "b": "Selon Daily Faceoff, les équipes confirmées sont HC Davos, les U.S. Collegiate Selects, Frölunda HC et les SCL Tigers, avec deux autres équipes à confirmer au moment de l’article."
+    },
+    {
+     "h": "Et après?",
+     "b": "Les deux parties disent rester en dialogue. TSN rapporte une croyance, selon Darren Dreger, que l’absence est ponctuelle, mais aucun calendrier de retour n’est annoncé."
+    },
+    {
+     "q": "Quand la Coupe Spengler a-t-elle été présentée pour la première fois?",
+     "o": [
+      "En 1923",
+      "En 1984",
+      "En 2019"
+     ],
+     "a": 0,
+     "w": "En 1923."
+    },
+    {
+     "q": "Pourquoi le Canada est-il absent?",
+     "o": [
+      "Aucun nouvel accord à temps",
+      "Un manque de joueurs",
+      "Une panne de glace"
+     ],
+     "a": 0,
+     "w": "L’entente a pris fin en 2025, sans nouvel accord."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-engelures",
+   "date": "2026-12-24",
+   "prio": 2,
+   "cat": "Santé",
+   "t": "Engelures : le froid, le vent et le temps qu’il faut pour geler la peau",
+   "s": "Le tableau de l’indice de refroidissement éolien",
+   "maj": "À jour : 24 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://www.quebec.ca/sante/problemes-de-sante/a-z/engelures",
+    "https://www.canada.ca/fr/services/environnement/meteo/conditionsdangereuses/indice-refroidissement-eolien.html"
+   ],
+   "cards": [
+    {
+     "h": "Ce que c’est",
+     "b": "Une engelure est une lésion de la peau causée par le froid. Les plus exposés : oreilles, nez, joues, doigts et orteils. Superficielle, la peau devient insensible et picote, rougit puis blanchit, avec parfois de petites cloques. Profonde, elle devient froide, blanche ou cireuse."
+    },
+    {
+     "h": "Le tableau",
+     "b": "Indice de refroidissement éolien de – 28 à – 39 : la peau exposée peut geler en 10 à 30 minutes. De – 40 à – 47 : 5 à 10 minutes. De – 48 à – 54 : 2 à 5 minutes. À – 55 et moins : moins de 2 minutes."
+    },
+    {
+     "h": "Le vent compte",
+     "b": "L’indice combine la température et le vent. Avec des vents soutenus de plus de 50 km/h, les engelures peuvent apparaître plus vite que prévu, selon Environnement Canada."
+    },
+    {
+     "h": "Les premiers gestes",
+     "b": "Se mettre à l’abri, retirer les vêtements humides, se réchauffer avec des couvertures ou le contact peau à peau, appliquer de l’eau tiède et éviter de frotter la peau. Ni fumer ni boire d’alcool pour se réchauffer, car cela peut abaisser la température du corps."
+    },
+    {
+     "h": "Quand consulter",
+     "b": "Si des symptômes apparaissent, appelle Info-Santé 811 : un médecin peut être nécessaire, surtout si l’engelure est profonde. Plus à risque : nourrissons, 65 ans et plus, sportifs d’hiver, travailleurs extérieurs, personnes itinérantes, et certaines personnes sous médicaments."
+    },
+    {
+     "q": "Quelles parties du corps gèlent en premier?",
+     "o": [
+      "Oreilles, nez, joues, doigts, orteils",
+      "Le dos",
+      "Les genoux"
+     ],
+     "a": 0,
+     "w": "Les extrémités et le visage."
+    },
+    {
+     "q": "Faut-il frotter la peau gelée?",
+     "o": [
+      "Non, on évite de frotter",
+      "Oui, très fort",
+      "Oui, avec de la neige"
+     ],
+     "a": 0,
+     "w": "On évite de frotter et on utilise de l’eau tiède."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-tourtiere",
+   "date": "2026-12-24",
+   "prio": 2,
+   "cat": "Cuisine",
+   "t": "Tourtière du réveillon : d’où vient ce plat, et qu’y met-on?",
+   "s": "Du porc, du gibier… et un mythe sur le pigeon",
+   "maj": "À jour : 24 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://www.thecanadianencyclopedia.ca/fr/article/tourtiere",
+    "https://nouvelles.ulaval.ca/2025/12/09/la-tourtiere-du-saguenay-lac-saint-jean-comme-patrimoine-immateriel-du-quebec-ccc076ef-905d-4f73-8e45-1f3e65fc38e8"
+   ],
+   "cards": [
+    {
+     "h": "Un plat de réveillon",
+     "b": "La tourtière est une tarte à la viande couverte. Elle est surtout associée au réveillon, le repas que prennent les catholiques québécois après la messe de minuit, la veille de Noël, selon L’Encyclopédie canadienne."
+    },
+    {
+     "h": "La garniture",
+     "b": "Typiquement du porc, mais elle peut combiner d’autres viandes, dont du gibier local comme le lapin, le faisan ou l’orignal. Les premiers colons utilisaient surtout du saindoux. Le bœuf est l’ingrédient principal des « pâtés de Noël », une variante mentionnée par la même source."
+    },
+    {
+     "h": "Le mythe du pigeon",
+     "b": "On dit parfois que « tourtière » vient de « tourte », le pigeon voyageur. L’Encyclopédie précise que c’est un mythe. Le nom viendrait plutôt du moule peu profond où l’on cuisait les tourtes en France."
+    },
+    {
+     "h": "Les variantes",
+     "b": "Au Saguenay–Lac-Saint-Jean, la tourtière est une tarte à plusieurs couches garnie de viande en cubes et de légumes. Chez les Acadiens des Maritimes, on parle de « pâté à viande ». Selon l’Université Laval, chaque famille a ses accompagnements."
+    },
+    {
+     "h": "Une reconnaissance en cours?",
+     "b": "En décembre 2025, une étudiante de l’Université Laval, Catherine Picard, voulait faire inscrire la tourtière du Saguenay–Lac-Saint-Jean au registre du patrimoine immatériel, qui relève du ministère de la Culture. Les sources lues n’indiquent pas la suite."
+    },
+    {
+     "q": "Que mange-t-on au réveillon?",
+     "o": [
+      "Après la messe de minuit, la veille de Noël",
+      "Le matin du 25",
+      "Le 1er janvier"
+     ],
+     "a": 0,
+     "w": "Le réveillon suit la messe de minuit."
+    },
+    {
+     "q": "Selon L’Encyclopédie, le pigeon voyageur explique le nom?",
+     "o": [
+      "Non, c’est un mythe",
+      "Oui, certainement",
+      "Seulement au Lac-Saint-Jean"
+     ],
+     "a": 0,
+     "w": "L’Encyclopédie canadienne parle d’un mythe."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-etias",
+   "date": "2026-12-24",
+   "prio": 2,
+   "cat": "Voyage",
+   "t": "ETIAS : l’autorisation de voyage pour l’Europe n’est toujours pas en vigueur",
+   "s": "Rien à demander pour l’instant",
+   "maj": "Dernières informations lues : août 2026",
+   "pic": "loi",
+   "src": [
+    "https://www.which.co.uk/news/article/etias-visa-waiver-europe-aUyAH7U3Hd2p",
+    "https://www.paxnews.com/news/airline/etias-no-longer-has-confirmed-launch-date"
+   ],
+   "cards": [
+    {
+     "h": "Le statut",
+     "b": "L’Union européenne a de nouveau reporté l’ETIAS. Aucune date de lancement n’est confirmée. Elle était prévue pour le dernier trimestre de 2026, avec une utilisation obligatoire au début de 2027. Selon le Financial Times, cité par PaxNews, un report à 2027 était probable."
+    },
+    {
+     "h": "Rien à faire pour l’instant",
+     "b": "Le site officiel Travel to Europe indique que l’ETIAS « n’est pas en service ». La date de lancement sera annoncée plusieurs mois avant le début."
+    },
+    {
+     "h": "Les modalités prévues",
+     "b": "Environ 20 € (près de 32 $ CA), soit environ le triple du montant proposé au départ. L’autorisation est valable trois ans ou jusqu’à l’expiration du passeport. Les moins de 19 ans, les plus de 69 ans et les membres de la famille de citoyens de l’UE seraient exemptés."
+    },
+    {
+     "h": "Le délai de traitement",
+     "b": "La plupart des demandes devraient prendre quelques minutes. Certaines peuvent prendre jusqu’à 14 jours, ou 30 si une entrevue est nécessaire, selon Which?."
+    },
+    {
+     "h": "Ne pas confondre avec l’EES",
+     "b": "L’EES est un système aux frontières qui enregistre l’image du visage et les empreintes. Son déploiement a causé des files d’attente et des pannes, et certains pays ont suspendu les contrôles en cas de congestion. Ces informations datent d’août 2026 : vérifie le site officiel avant de partir."
+    },
+    {
+     "q": "L’ETIAS est-il en vigueur aujourd’hui?",
+     "o": [
+      "Non, aucune date confirmée",
+      "Oui, depuis 2021",
+      "Oui, pour les enfants"
+     ],
+     "a": 0,
+     "w": "Il n’est pas en service."
+    },
+    {
+     "q": "Combien coûte l’autorisation prévue?",
+     "o": [
+      "Environ 20 €",
+      "Environ 200 €",
+      "Gratuit"
+     ],
+     "a": 0,
+     "w": "Environ 20 €."
+    }
+   ]
+  },
+  {
+   "id": "d-20261224-norad",
+   "date": "2026-12-24",
+   "prio": 2,
+   "cat": "Culture",
+   "t": "NORAD suit le père Noël : un faux numéro de 1955 à l’origine d’une tradition",
+   "s": "Une petite fille, un colonel, une ligne d’urgence",
+   "maj": "À jour : 24 déc. 2026",
+   "pic": "lune",
+   "src": [
+    "https://www.smithsonianmag.com/smart-news/how-the-north-american-aerospace-defense-command-got-into-the-business-of-tracking-santa-180948196/",
+    "https://www.history.com/news/the-wrong-number-that-launched-the-santa-tracker"
+   ],
+   "cards": [
+    {
+     "h": "1955 : le mauvais numéro",
+     "b": "Un numéro de téléphone erroné fait aboutir des appels d’enfants au centre du Commandement de la défense aérienne continentale (CONAD), au Colorado. Selon le Smithsonian, la faute venait d’une annonce de Sears. Selon History.com, un enfant avait inversé deux chiffres."
+    },
+    {
+     "h": "Le colonel",
+     "b": "Le colonel de l’armée de l’air Harry Shoup, directeur des opérations, répond. Une petite fille lui demande s’il est vraiment le père Noël. Il joue le jeu et continue de répondre aux appels toute la nuit."
+    },
+    {
+     "h": "Le début du suivi",
+     "b": "Selon History.com, des appels à des stations de radio annoncent un objet volant non identifié en forme de traîneau. Selon le Smithsonian, Shoup organise en 1958 un programme de suivi avec des collègues et des membres de leurs familles comme bénévoles."
+    },
+    {
+     "h": "De CONAD à NORAD",
+     "b": "Après la création du partenariat entre les États-Unis et le Canada pour la défense du continent, en 1958, la responsabilité passe du CONAD au NORAD. La tradition se poursuit chaque 24 décembre, en mémoire de Shoup, mort en 2009."
+    },
+    {
+     "h": "Aujourd’hui",
+     "b": "En 2024, selon History.com, plus de 500 personnes, militaires, civils et proches, se portent bénévoles la veille de Noël, avec un site, des applications et des lignes téléphoniques en huit langues. Des dizaines de milliers d’appels sont attendus."
+    },
+    {
+     "q": "Quel organisme suit le père Noël depuis 1958 environ?",
+     "o": [
+      "NORAD",
+      "La NASA",
+      "Postes Canada"
+     ],
+     "a": 0,
+     "w": "Le NORAD, qui a pris le relais du CONAD."
+    },
+    {
+     "q": "Comment l’histoire a-t-elle commencé?",
+     "o": [
+      "Par un numéro de téléphone erroné",
+      "Par une lettre au pôle Nord",
+      "Par un satellite"
+     ],
+     "a": 0,
+     "w": "Un faux numéro a mené des enfants au centre militaire."
     }
    ]
   }
