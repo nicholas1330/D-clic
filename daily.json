@@ -1,562 +1,6 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "lessons": [
-  {
-   "id": "d-20261210-pspp",
-   "date": "2026-12-10",
-   "prio": 3,
-   "cat": "Politique",
-   "t": "Ce que promet le gouvernement Plamondon",
-   "s": "Le discours inaugural du 2 décembre, mesure par mesure",
-   "maj": "À jour : 10 décembre 2026",
-   "pic": "votes",
-   "src": [
-    "https://www.quebec.ca/nouvelles/actualites/details/discours-inaugural-du-premier-ministre-du-quebec-paul-st-pierre-plamondon-73316",
-    "https://www.noovo.info/nouvelles/politique/article/ce-quil-faut-savoir-sur-le-nouveau-conseil-des-ministres-de-paul-st-pierre-plamondon/"
-   ],
-   "cards": [
-    {
-     "h": "Un gouvernement minoritaire, un discours chargé",
-     "b": "Le 2 décembre 2026, le premier ministre Paul St-Pierre Plamondon a prononcé son discours inaugural à l’Assemblée nationale. Constat de départ : « la maison est en désordre », avec un déficit persistant, une croissance faible et une cote de crédit dégradée."
-    },
-    {
-     "h": "Le coût de la vie en premier",
-     "b": "Baisse de 7 cents le litre d’essence, abolition de la TVQ sur les biens usagés, tarifs de garde plafonnés à l’inflation et trois semaines de vacances payées minimum, ce qui touche environ 275 000 personnes."
-    },
-    {
-     "big": "20 000",
-     "b": "logements sociaux de plus en quatre ans. Le gouvernement promet aussi un remboursement de la TVQ allant jusqu’à 45 000 $ sur une propriété neuve, et un projet de loi pour reconduire le moratoire sur les évictions."
-    },
-    {
-     "h": "Langue, santé, éducation",
-     "b": "Au programme : étendre la Charte de la langue française aux cégeps (« Loi 101 2.0 »), abolir Santé Québec, réduire les seuils d’immigration et tenir des états généraux sur l’éducation au début de 2027. Le conseil des ministres compte 23 membres, contre 30 sous Legault."
-    },
-    {
-     "q": "Combien de ministres compte le conseil du gouvernement Plamondon?",
-     "o": [
-      "30",
-      "23",
-      "40"
-     ],
-     "a": 1,
-     "w": "Il y en a 23, contre 30 sous le gouvernement de François Legault."
-    },
-    {
-     "q": "Quelle mesure vise directement le prix de l’essence?",
-     "o": [
-      "Une baisse de 7 cents le litre",
-      "Une taxe sur les véhicules",
-      "Un remboursement de la TVQ"
-     ],
-     "a": 0,
-     "w": "La baisse annoncée est de 7 cents le litre."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261210-pspp.jpg",
-     "c": "Photo : abdallahh · CC BY-SA 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261210-majeco",
-   "date": "2026-12-10",
-   "prio": 2,
-   "cat": "Argent",
-   "t": "Le point économique du Québec, ce matin",
-   "s": "Ce que la mise à jour dira, et comment la lire",
-   "maj": "À jour : 10 décembre 2026, avant la publication",
-   "pic": "jauge",
-   "src": [
-    "https://www.quebec.ca/nouvelles/actualites/details/invitation-aux-medias-le-point-sur-la-situation-economique-et-financiere-du-quebec-1-73302",
-    "https://www.quebec.ca/nouvelles/actualites/details/discours-inaugural-du-premier-ministre-du-quebec-paul-st-pierre-plamondon-73316"
-   ],
-   "cards": [
-    {
-     "h": "Aujourd’hui, 11 h 20",
-     "b": "Le ministre des Finances, Nicolas Marceau, présente à Québec le point sur la situation économique et financière du Québec. Les journalistes consultent les documents sous embargo à 9 h 30, puis la conférence de presse commence vers 11 h 20. Les chiffres ne sont pas encore publics au moment d’écrire."
-    },
-    {
-     "h": "Mise à jour n’est pas budget",
-     "b": "Une mise à jour économique met à jour les prévisions de revenus, de dépenses et de croissance. Le vrai budget, avec les nouvelles mesures, viendra quelques mois après les fêtes, selon le discours inaugural."
-    },
-    {
-     "h": "Trois chiffres à regarder",
-     "b": "Le déficit prévu, la croissance de l’économie et la cote de crédit. Ce sont les trois points faibles que le premier ministre a cités dans son discours. Ils diront si le « désordre » est plus grand ou plus petit que prévu."
-    },
-    {
-     "h": "Pourquoi ça te touche",
-     "b": "Les promesses du gouvernement (essence, logements, garderies) se paient avec ces marges de manœuvre. Si le déficit est plus gros que prévu, certaines mesures peuvent être étalées ou reportées."
-    },
-    {
-     "q": "Que signifie « sous embargo » pour des documents remis à la presse?",
-     "o": [
-      "Ils sont secrets pour toujours",
-      "Les journalistes les lisent mais ne peuvent rien publier avant l’heure fixée",
-      "Ils sont réservés au premier ministre"
-     ],
-     "a": 1,
-     "w": "L’embargo laisse le temps de lire, mais interdit de publier avant l’heure de levée."
-    },
-    {
-     "q": "Qu’est-ce qui distingue une mise à jour économique d’un budget?",
-     "o": [
-      "Elle met à jour les prévisions, sans le plan complet de mesures",
-      "Elle remplace le budget",
-      "Elle est faite par l’opposition"
-     ],
-     "a": 0,
-     "w": "Le budget présente les mesures de l’année. La mise à jour fait le point en cours de route."
-    }
-   ]
-  },
-  {
-   "id": "d-20261210-arkea",
-   "date": "2026-12-10",
-   "prio": 3,
-   "cat": "Fraude",
-   "t": "118 M€ envolés d’une banque française",
-   "s": "Crédit Mutuel Arkéa et les cryptomonnaies",
-   "maj": "À jour : 10 décembre 2026",
-   "pic": "courriel",
-   "src": [
-    "https://www.lemondeinformatique.fr/actualites/lire-credit-mutuel-arkea-victime-d-un-piratage-de-118-meteuro-100910.html",
-    "https://www.jechange.fr/banques/news/credit-mutuel-arkea-118-millions-une-partie-recuperee-reste-monero-intracable"
-   ],
-   "cards": [
-    {
-     "h": "Ce qui s’est passé",
-     "b": "Le 4 novembre 2026, Crédit Mutuel Arkéa (Crédit Mutuel de Bretagne, du Sud-Ouest, Fortuneo) a reconnu une cyberattaque ayant permis des opérations frauduleuses. Plus de 100 millions d’euros ont quitté ses comptes."
-    },
-    {
-     "big": "118 M€",
-     "b": "Environ 133 M$ US, selon l’enquêteur blockchain indépendant ZachXBT repris par l’AFP. La banque n’a confirmé que « plus de 100 millions ». L’estimation initiale de ZachXBT dépassait 106 M$, puis a été révisée à la hausse."
-    },
-    {
-     "h": "Pas les comptes des clients",
-     "b": "Selon la Confédération nationale du Crédit Mutuel, aucun compte de client n’a servi. Les attaquants ont fait partir les virements du compte de la banque elle-même. Les clients ne subissent pas de conséquence financière, selon la banque."
-    },
-    {
-     "h": "La fuite par la crypto",
-     "b": "Les fonds ont été dispersés vers d’autres comptes et des plateformes d’échange, puis convertis en actifs numériques. Selon des informations rapportées, Kraken et Crypto.com ont restreint des comptes liés. Une partie des fonds a été récupérée, sans montant précisé. Le reste serait passé en Monero, une cryptomonnaie qui masque l’expéditeur, le destinataire et le montant."
-    },
-    {
-     "h": "La leçon de cyber",
-     "b": "La méthode d’attaque n’a pas été détaillée publiquement. Le cas montre le rôle des enquêteurs blockchain indépendants, comme ZachXBT qui a repéré les flux, et la course contre la montre avant que les fonds passent dans une cryptomonnaie opaque."
-    },
-    {
-     "q": "Quels comptes ont servi aux virements frauduleux, selon le Crédit Mutuel?",
-     "o": [
-      "Ceux des clients",
-      "Le compte de la banque",
-      "Ceux des employés"
-     ],
-     "a": 1,
-     "w": "La confédération indique qu’aucun compte de client n’a été touché."
-    },
-    {
-     "q": "Pourquoi convertir de l’argent volé en Monero?",
-     "o": [
-      "Pour la rapidité",
-      "Pour masquer l’expéditeur, le destinataire et le montant",
-      "Pour payer moins de frais"
-     ],
-     "a": 1,
-     "w": "Le Monero rend la trace beaucoup plus difficile à suivre que d’autres cryptomonnaies."
-    }
-   ]
-  },
-  {
-   "id": "d-20261210-udhr",
-   "date": "2026-12-10",
-   "prio": 2,
-   "cat": "Histoire",
-   "t": "10 décembre 1948 : les droits humains sur papier",
-   "s": "La Déclaration universelle, adoptée à Paris",
-   "maj": "Ce jour-là, 10 décembre",
-   "pic": "loi",
-   "src": [
-    "https://www.un.org/en/about-us/udhr/history-of-the-declaration"
-   ],
-   "cards": [
-    {
-     "h": "Un texte né après la guerre",
-     "b": "Le 10 décembre 1948, l’Assemblée générale des Nations Unies, réunie à Paris, adopte la Déclaration universelle des droits de l’homme (résolution 217 A (III)). C’est un texte fondateur sur les droits de chaque personne."
-    },
-    {
-     "h": "Un vote sans opposition",
-     "b": "Aucun pays n’a voté contre. Huit se sont abstenus. Le texte n’est pas un traité contraignant, mais il sert de référence à de nombreuses constitutions et lois depuis."
-    },
-    {
-     "h": "Qui l’a écrit",
-     "b": "Le comité de rédaction était présidé par Eleanor Roosevelt, ancienne première dame des États-Unis. Le texte a été rédigé par des représentants de pays très différents."
-    },
-    {
-     "h": "Pourquoi le 10 décembre",
-     "b": "Cette date est devenue la Journée des droits de l’homme. Elle revient chaque année et rappelle que ces droits ont été écrits à un moment précis, après des événements qu’on voulait ne jamais revoir."
-    },
-    {
-     "q": "Combien de pays ont voté contre la Déclaration en 1948?",
-     "o": [
-      "Aucun",
-      "Huit",
-      "Une quarantaine"
-     ],
-     "a": 0,
-     "w": "Aucun n’a voté contre. Huit pays se sont abstenus."
-    },
-    {
-     "q": "Qui présidait le comité de rédaction?",
-     "o": [
-      "Winston Churchill",
-      "Eleanor Roosevelt",
-      "Charles de Gaulle"
-     ],
-     "a": 1,
-     "w": "Eleanor Roosevelt présidait le comité de rédaction."
-    }
-   ]
-  },
-  {
-   "id": "d-20261210-vpn",
-   "date": "2026-12-10",
-   "prio": 2,
-   "cat": "Comment ça marche",
-   "t": "Comment fonctionne un VPN",
-   "s": "Un tunnel chiffré, pas une cape d’invisibilité",
-   "maj": "Explication de fond",
-   "pic": "cadenas",
-   "src": [
-    "https://www.cyber.gc.ca/fr/orientation/les-reseaux-prives-virtuels-itsap80101"
-   ],
-   "cards": [
-    {
-     "h": "Un tunnel entre deux points",
-     "b": "Un réseau privé virtuel (VPN, ou RPV) chiffre les données qui voyagent entre ton appareil et un autre point, sur un réseau non fiable comme Internet. Il dissimule les données entrantes et sortantes. En entreprise, il sert à travailler à distance comme si on était au bureau."
-    },
-    {
-     "h": "Ce qu’il protège",
-     "b": "Les données dans le tunnel. Le Centre canadien pour la cybersécurité recommande d’exiger un VPN sur les réseaux non sécurisés, comme le Wi-Fi public."
-    },
-    {
-     "h": "Ce qu’il ne fait pas",
-     "b": "Il ne te protège pas si tu cliques sur un lien malveillant ou télécharges un fichier infecté. Et une mauvaise configuration peut annuler l’effet recherché."
-    },
-    {
-     "h": "Les pièges des entreprises",
-     "b": "Les failles d’un VPN servent à voler des identifiants ou à détourner des sessions. D’où les conseils : correctifs à jour, authentification multifacteur résistante à l’hameçonnage, accès surveillé. Le tunnel ne vaut que ce que vaut sa porte d’entrée."
-    },
-    {
-     "q": "Que protège surtout un VPN?",
-     "o": [
-      "Les fichiers téléchargés",
-      "Les données qui transitent dans le tunnel chiffré",
-      "Ton ordinateur contre les virus"
-     ],
-     "a": 1,
-     "w": "Il chiffre les données en transit. Il ne remplace pas un antivirus ni la prudence."
-    },
-    {
-     "q": "Un VPN te protège-t-il si tu cliques sur un lien d’hameçonnage?",
-     "o": [
-      "Oui, toujours",
-      "Non",
-      "Seulement sur le Wi-Fi public"
-     ],
-     "a": 1,
-     "w": "Le Centre canadien pour la cybersécurité précise qu’il ne protège pas contre les liens malveillants."
-    }
-   ]
-  },
-  {
-   "id": "d-20261210-marathon",
-   "date": "2026-12-10",
-   "prio": 1,
-   "cat": "Sport",
-   "t": "Pourquoi un marathon fait 42,195 km",
-   "s": "La faute à la famille royale britannique",
-   "maj": "Explication de fond",
-   "pic": "courbe",
-   "src": [
-    "https://www.britannica.com/sports/Why-Is-a-Marathon-26-2-Miles"
-   ],
-   "cards": [
-    {
-     "h": "La légende",
-     "b": "Un soldat grec aurait couru environ 40 km de Marathon à Athènes pour annoncer une victoire militaire. La course est entrée aux Jeux olympiques modernes en 1896, avec une distance d’environ 25 milles."
-    },
-    {
-     "h": "1908, Londres",
-     "b": "Le parcours des Jeux de Londres part du château de Windsor et finit devant la loge royale du stade, pour que la famille royale voie l’arrivée. Il mesure 26 milles et 385 verges, soit 42,195 km."
-    },
-    {
-     "big": "1921",
-     "b": "C’est l’année où la fédération internationale d’athlétisme (aujourd’hui World Athletics) adopte cette distance pour tous les futurs marathons olympiques."
-    },
-    {
-     "h": "Ce qu’on retient",
-     "b": "Le chiffre bizarre ne vient ni de la science ni de la légende, mais d’un emplacement de loge royale. D’autres distances ont existé avant 1921."
-    },
-    {
-     "q": "Où le marathon de 1908 commençait-il?",
-     "o": [
-      "Au château de Windsor",
-      "À Athènes",
-      "Au stade de Wembley"
-     ],
-     "a": 0,
-     "w": "Le départ était au château de Windsor, pour finir devant la loge royale."
-    },
-    {
-     "q": "Quelle est la distance officielle d’un marathon?",
-     "o": [
-      "40 km",
-      "42,195 km",
-      "45 km"
-     ],
-     "a": 1,
-     "w": "Soit 26 milles et 385 verges, adoptée en 1921."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261210-marathon.jpg",
-     "c": "Photo : Stewart Dawson · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261210-rhume",
-   "date": "2026-12-10",
-   "prio": 1,
-   "cat": "Santé",
-   "t": "Le rhume : pourquoi les antibiotiques ne servent à rien",
-   "s": "Un virus, pas une bactérie",
-   "maj": "Explication de fond",
-   "pic": "loupe",
-   "src": [
-    "https://www.canada.ca/fr/sante-canada/services/publications/medicaments-et-produits-sante/antimicrobiens-oui-non-feuillet-information.html"
-   ],
-   "cards": [
-    {
-     "h": "Un virus",
-     "b": "Le rhume est causé par des virus, dont le rhinovirus est un des plus fréquents. Il passe par les gouttelettes et par les mains qui touchent le visage."
-    },
-    {
-     "h": "Les antibiotiques visent les bactéries",
-     "b": "Santé Canada rappelle que les antibiotiques agissent contre les infections bactériennes, pas contre les virus. Ils ne guérissent pas un rhume, ni une grippe."
-    },
-    {
-     "h": "Le coût caché",
-     "b": "Chaque usage inutile favorise la résistance des bactéries. À long terme, des infections graves deviennent plus difficiles à traiter."
-    },
-    {
-     "h": "Ce qui aide vraiment",
-     "b": "Le repos, l’eau, et le temps. Si la fièvre est forte, dure plusieurs jours ou si un symptôme inquiète, on consulte. Le pharmacien est un bon premier appel."
-    },
-    {
-     "q": "Les antibiotiques agissent contre quoi?",
-     "o": [
-      "Les virus",
-      "Les bactéries",
-      "Les deux"
-     ],
-     "a": 1,
-     "w": "Ils visent les bactéries. Ils sont sans effet sur les virus."
-    },
-    {
-     "q": "Pourquoi l’usage inutile des antibiotiques est-il un problème?",
-     "o": [
-      "Il fait grossir",
-      "Il favorise la résistance des bactéries",
-      "Il rend les virus plus faibles"
-     ],
-     "a": 1,
-     "w": "La résistance rend certaines infections plus difficiles à soigner."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261210-rhume.jpg",
-     "c": "Photo : DaGoaty · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261210-maillard",
-   "date": "2026-12-10",
-   "prio": 1,
-   "cat": "Cuisine",
-   "t": "Pourquoi une viande saisie goûte meilleur",
-   "s": "La réaction de Maillard",
-   "maj": "Explication de fond",
-   "pic": "soleil",
-   "src": [
-    "https://www.alimentarium.org/en/fact-sheet/maillard-reaction",
-    "https://www.npr.org/blogs/thesalt/2012/10/10/162636059/100-years-ago-maillard-taught-us-why-our-food-tastes-better-cooked"
-   ],
-   "cards": [
-    {
-     "h": "Un chimiste, 1912",
-     "b": "Louis-Camille Maillard décrit en 1912 une réaction entre sucres et acides aminés quand on chauffe. Il pensait à la médecine, pas à la cuisine. C’est le chimiste John Hodge qui l’explique en trois étapes, en 1953."
-    },
-    {
-     "h": "Ça brunit, ça goûte",
-     "b": "La réaction crée la croûte brune et des arômes : steak grillé, pain, café. Cuit autrement (bouilli, à la vapeur), le même aliment goûte différent."
-    },
-    {
-     "big": "130 °C",
-     "b": "La réaction est lente à 90 °C, s’accélère au-dessus de 100 °C en surface et devient très rapide dès 130 °C. Au-dessus de 180 °C, elle cesse et la pyrolyse commence : c’est le goût de brûlé."
-    },
-    {
-     "h": "Le truc pratique",
-     "b": "Tant qu’il reste de l’eau en surface, elle s’évapore et garde la surface autour de 100 °C. Sécher la viande avec un papier absorbant avant de la mettre dans une poêle chaude aide donc la croûte à se former."
-    },
-    {
-     "q": "À partir de quelle température la réaction devient-elle très rapide?",
-     "o": [
-      "90 °C",
-      "130 °C",
-      "250 °C"
-     ],
-     "a": 1,
-     "w": "Elle est lente à 90 °C et très rapide dès 130 °C."
-    },
-    {
-     "q": "Pourquoi sécher la viande avant de la saisir?",
-     "o": [
-      "Pour la rendre plus tendre",
-      "Pour que la surface dépasse 100 °C et brunisse",
-      "Pour enlever le sel"
-     ],
-     "a": 1,
-     "w": "L’eau en surface garde la température près de 100 °C, trop bas pour bien brunir."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261210-maillard.jpg",
-     "c": "Photo : jeffreyw · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261210-horloge",
-   "date": "2026-12-10",
-   "prio": 1,
-   "cat": "Voyage",
-   "t": "Pourquoi le décalage horaire te démolit",
-   "s": "Ton horloge interne ne fait pas 24 heures",
-   "maj": "Explication de fond",
-   "pic": "lune",
-   "src": [
-    "https://news.harvard.edu/gazette/story/1999/07/human-biological-clock-set-back-an-hour",
-    "https://pubmed.ncbi.nlm.nih.gov/10381883/"
-   ],
-   "cards": [
-    {
-     "h": "Une horloge à 24 h 11",
-     "b": "En 1999, une étude de Harvard mesure la période de l’horloge interne humaine à partir des rythmes de température et d’hormones chez 24 adultes : en moyenne 24 heures et 11 minutes. Les estimations plus anciennes variaient de 13 à 65 heures."
-    },
-    {
-     "h": "La lumière la remet à l’heure",
-     "b": "Comme elle n’est pas pile à 24 h, ton horloge se recale chaque jour, surtout grâce à la lumière. De la lumière vive au bon moment peut la décaler."
-    },
-    {
-     "h": "Le décalage horaire",
-     "b": "En voyage, l’heure locale change d’un coup, mais ton horloge interne met des jours à suivre. Résultat : fatigue, sommeil à contretemps, digestion perturbée."
-    },
-    {
-     "h": "Ce que ça suggère",
-     "b": "L’article de Harvard avance que de la lumière vive, appliquée au bon moment, pourrait aider à traiter des troubles du sommeil comme le décalage horaire. Ton horloge se recale plus vite avec la lumière du jour à l’heure locale qu’en restant enfermé."
-    },
-    {
-     "q": "Quelle est la période moyenne de l’horloge interne humaine mesurée en 1999?",
-     "o": [
-      "Exactement 24 h",
-      "24 h 11 min",
-      "25 h 30 min"
-     ],
-     "a": 1,
-     "w": "L’étude mesure 24 heures et 11 minutes en moyenne."
-    },
-    {
-     "q": "Qu’est-ce qui recale surtout l’horloge interne chaque jour?",
-     "o": [
-      "La lumière",
-      "Le repas du midi",
-      "L’alcool"
-     ],
-     "a": 0,
-     "w": "La lumière est le principal signal qui remet l’horloge à l’heure."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261210-horloge.jpg",
-     "c": "Photo : Lenny K Photography · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261210-cine24",
-   "date": "2026-12-10",
-   "prio": 1,
-   "cat": "Culture",
-   "t": "Pourquoi les films sont à 24 images par seconde",
-   "s": "Un compromis qui date de 1927",
-   "maj": "Explication de fond",
-   "pic": "double",
-   "src": [
-    "https://www.britannica.com/technology/motion-picture-technology/Introduction-of-sound",
-    "https://www.redsharknews.com/technology-computing/item/3881-why-24-frames-per-second-is-still-the-gold-standard-for-film"
-   ],
-   "cards": [
-    {
-     "h": "Avant : le chaos",
-     "b": "À l’époque du muet, les caméras étaient actionnées à la manivelle. Le nombre d’images par seconde variait d’environ 14 à 26 selon l’opérateur."
-    },
-    {
-     "h": "Le son change tout",
-     "b": "Pour synchroniser image et son, la vitesse doit être constante. Avec le procédé Vitaphone et Le chanteur de jazz en 1927, on fixe la vitesse à 24 images par seconde."
-    },
-    {
-     "big": "90 pi/min",
-     "b": "C’est la quantité de pellicule 35 mm qui défile chaque minute à 24 images par seconde. La pellicule coûtait cher : 24 était un compromis entre le coût et un mouvement réaliste."
-    },
-    {
-     "h": "Un héritage resté",
-     "b": "Presque un siècle plus tard, 24 images par seconde reste la référence du cinéma, même quand rien ne l’impose plus techniquement. Beaucoup de gens y associent « le look film »."
-    },
-    {
-     "q": "Quand le cinéma a-t-il standardisé les 24 images par seconde?",
-     "o": [
-      "1895",
-      "1927",
-      "1960"
-     ],
-     "a": 1,
-     "w": "Le standard arrive avec le cinéma sonore, en 1927."
-    },
-    {
-     "q": "Pourquoi le cinéma sonore a-t-il exigé une vitesse fixe?",
-     "o": [
-      "Pour économiser l’électricité",
-      "Pour synchroniser l’image et le son",
-      "Pour réduire la taille des salles"
-     ],
-     "a": 1,
-     "w": "La synchronisation exige une vitesse constante à l’enregistrement et à la lecture."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261210-cine24.jpg",
-     "c": "Photo : Archives New Zealand · CC BY 2.0"
-    }
-   ]
-  },
   {
    "id": "d-20261211-majeco2",
    "date": "2026-12-11",
@@ -8536,6 +7980,570 @@
      ],
      "a": 0,
      "w": "Un faux numéro a mené des enfants au centre militaire."
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-cisco",
+   "date": "2026-12-25",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Cisco : une faille de gravité maximale (10,0) dans ses pare-feu est déjà exploitée",
+   "s": "CVE-2026-131524, visée par des attaques depuis novembre",
+   "maj": "À jour : 25 déc. 2026 (divulguée le 16 déc.)",
+   "pic": "cadenas",
+   "src": [
+    "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+    "https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
+   ],
+   "cards": [
+    {
+     "h": "La faille",
+     "b": "Cisco a divulgué le 16 décembre la faille CVE-2026-131524, notée 10,0 sur 10. Elle touche le serveur Web VPN des logiciels Cisco Secure Firewall ASA et FTD. Une mauvaise gestion d’une mémoire tampon permet à une personne non authentifiée d’envoyer des requêtes HTTP piégées."
+    },
+    {
+     "h": "Les dégâts possibles",
+     "b": "Selon Cisco, une attaque peut faire planter l’appareil ou exécuter du code arbitraire avec les droits « root », donc prendre le contrôle complet du pare-feu. Seuls les appareils où le VPN d’accès à distance IKEv2 (avec services client) ou le VPN SSL est activé sont visés."
+    },
+    {
+     "h": "Déjà exploitée",
+     "b": "Cisco dit avoir appris en novembre 2026 que la faille était exploitée. Des correctifs existaient depuis septembre, dans une version de renforcement de la sécurité. On ignore si elle visait cette faille. Cisco n’a pas dit qui est derrière les attaques ni combien d’appareils ont été compromis."
+    },
+    {
+     "h": "L’exposition",
+     "b": "Le 16 décembre, Censys comptait environ 132 000 appareils ASA ou FTD joignables sur Internet, dont près de 30 % aux États-Unis. Environ 88 000 montraient le serveur Web VPN. Censys ne pouvait pas confirmer l’état des correctifs pour la plupart. La CISA l’a ajoutée à son catalogue des failles exploitées le 16 décembre."
+    },
+    {
+     "h": "Que faire",
+     "b": "Aucune solution de contournement : il faut mettre à jour. Censys conseille de traiter tout appareil qui a utilisé une version vulnérable, avec ces VPN actifs, comme potentiellement compromis, même après la mise à jour."
+    },
+    {
+     "q": "Que peut faire un attaquant avec cette faille?",
+     "o": [
+      "Seulement lire des journaux",
+      "Planter l’appareil ou y exécuter du code en root",
+      "Changer le mot de passe du Wi-Fi"
+     ],
+     "a": 1,
+     "w": "Cisco parle d’un plantage ou d’une exécution de code avec les droits root."
+    },
+    {
+     "q": "Pourquoi traiter un appareil mis à jour comme potentiellement compromis?",
+     "o": [
+      "Il a pu être attaqué avant la mise à jour",
+      "Les correctifs sont toujours faux",
+      "Le VPN est interdit"
+     ],
+     "a": 0,
+     "w": "La faille était exploitée dès novembre, avant la divulgation publique."
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-redis",
+   "date": "2026-12-25",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Redis : des jetons GitHub volés servent à pirater des projets et viser la clé de signature des paquets",
+   "s": "Attaque sur la chaîne d’approvisionnement logicielle, du 13 au 16 décembre",
+   "maj": "À jour : 25 déc. 2026",
+   "pic": "cle",
+   "src": [
+    "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "https://bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups"
+   ],
+   "cards": [
+    {
+     "h": "Le début",
+     "b": "Selon Redis, l’attaquant s’est introduit le 13 décembre dans un service de gestion des résultats de tests, puis a utilisé une clé d’accès compromise pour lire des identifiants stockés. Le 14 décembre, des jetons GitHub liés à deux comptes d’ingénieurs ont servi à pousser du code malveillant."
+    },
+    {
+     "h": "Les « workflows » piégés",
+     "b": "En environ 15 minutes, 27 modifications ont été poussées dans neuf dépôts publics : une sonde inoffensive, puis 26 scripts conçus pour extraire des secrets. Redis a révoqué les jetons le jour même, puis a désactivé GitHub Actions sur 208 dépôts, selon The Hacker News."
+    },
+    {
+     "h": "La clé de signature",
+     "b": "Deux scripts visaient un environnement de compilation ayant accès à la clé privée qui signe les paquets APT de Redis. Redis a remplacé cette clé. Selon The Hacker News, on ignore si la clé a été copiée, et StepSecurity ne voyait aucune trace d’abus."
+    },
+    {
+     "h": "Les données touchées",
+     "b": "L’attaquant a récupéré 8,4 Mo de sauvegardes provenant de 26 bases de données d’entrée de gamme, achetées par des services tiers. Redis dit avoir contacté les propriétaires et qu’aucun autre palier n’est touché. Aucune version trafiquée n’a été trouvée jusqu’ici."
+    },
+    {
+     "h": "Ce qu’on conseille",
+     "b": "Si tu as installé ou mis à jour un logiciel Redis à partir du 14 décembre, suis les consignes de Redis. Les utilisateurs des dépôts APT et RPM doivent retirer l’ancienne clé de confiance et configurer la nouvelle. La date est une précaution : aucune altération n’est confirmée."
+    },
+    {
+     "q": "Que visaient surtout deux des scripts malveillants?",
+     "o": [
+      "Les sauvegardes clients",
+      "La clé qui signe les paquets APT",
+      "Le site public de Redis"
+     ],
+     "a": 1,
+     "w": "Ils visaient un environnement ayant accès à la clé de signature APT."
+    },
+    {
+     "q": "Qu’a-t-on trouvé de trafiqué jusqu’ici?",
+     "o": [
+      "Des paquets modifiés",
+      "Aucune altération confirmée",
+      "Les bibliothèques clientes"
+     ],
+     "a": 1,
+     "w": "Redis et StepSecurity n’ont confirmé aucune altération de paquets."
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-eastwood",
+   "date": "2026-12-25",
+   "prio": 2,
+   "cat": "Culture",
+   "t": "Clint Eastwood est mort à 96 ans",
+   "s": "Acteur, réalisateur, quatre Oscars pour deux films",
+   "maj": "À jour : 25 déc. 2026 (décès annoncé le 23 déc.)",
+   "pic": "loupe",
+   "src": [
+    "https://abc7.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/",
+    "https://wset.com/news/nation-world/clint-eastwood-dies-at-home-in-carmel-california-at-96"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Clint Eastwood est mort à 96 ans, à Carmel, en Californie. Selon WSET, qui cite une porte-parole de la famille, Susie Arons, il est mort le mardi 22 décembre. ABC News a confirmé le décès, annoncé dans un communiqué de la famille, qui évoque des causes naturelles."
+    },
+    {
+     "h": "L’acteur",
+     "b": "Il s’est fait connaître dans les westerns spaghettis, dont « Le Bon, la Brute et le Truand », puis dans la série des « Dirty Harry », où il tient le rôle-titre."
+    },
+    {
+     "h": "Le réalisateur",
+     "b": "Il a réalisé une quarantaine de films, à commencer par le thriller « Play Misty for Me », en 1971. On lui doit « Unforgiven », « Mystic River », « Million Dollar Baby », « Flags of Our Fathers », « Invictus » et « American Sniper »."
+    },
+    {
+     "h": "Les Oscars",
+     "b": "Selon ABC News, « Unforgiven » a remporté les Oscars du meilleur film et du meilleur réalisateur. « Million Dollar Baby » en a remporté deux autres : meilleur film et meilleur réalisateur. Cela fait quatre statuettes pour deux films."
+    },
+    {
+     "h": "Un artiste complet",
+     "b": "Il a aussi été producteur et, à l’occasion, compositeur. ABC News mentionne « Bird », en 1988, un hommage au saxophoniste Charlie Parker, et « Gran Torino », en 2008, où il réalise et joue. WSET précise que sa conjointe, Christina Sandera, est morte en juillet 2024."
+    },
+    {
+     "q": "Combien de films Eastwood a-t-il réalisés, environ?",
+     "o": [
+      "Une dizaine",
+      "Une quarantaine",
+      "Une centaine"
+     ],
+     "a": 1,
+     "w": "Environ 40 films, selon ABC News et WSET."
+    },
+    {
+     "q": "Pour quels films a-t-il gagné les Oscars du meilleur film et du meilleur réalisateur?",
+     "o": [
+      "Unforgiven et Million Dollar Baby",
+      "Dirty Harry et Bird",
+      "Gran Torino et Invictus"
+     ],
+     "a": 0,
+     "w": "Ces deux films ont remporté les deux prix chacun."
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-gorbatchev",
+   "date": "2026-12-25",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "25 décembre 1991 : Gorbatchev démissionne, l’URSS s’éteint",
+   "s": "Le drapeau rouge descend du Kremlin",
+   "maj": "Anniversaire, 25 décembre",
+   "pic": "hemi",
+   "src": [
+    "https://www.history.com/news/the-soviet-unions-final-hours",
+    "https://www.ksat.com/news/world/2021/12/25/gorbachevs-resignation-30-years-ago-marked-the-end-of-ussr/"
+   ],
+   "cards": [
+    {
+     "h": "Le discours",
+     "b": "Le 25 décembre 1991, lors d’une allocution télévisée d’environ dix minutes, Mikhaïl Gorbatchev annonce sa démission comme huitième et dernier dirigeant de l’Union soviétique. Selon l’AP, il met ainsi fin à 74 ans d’histoire soviétique."
+    },
+    {
+     "h": "Les codes nucléaires",
+     "b": "Peu après son discours, il remet le contrôle des armes nucléaires à Boris Eltsine : selon l’AP, il signe un décret à cet effet, au Kremlin. History.com ajoute qu’il lui transmet les codes."
+    },
+    {
+     "h": "Le drapeau",
+     "b": "Le soir même, le drapeau rouge soviétique est descendu du Kremlin et remplacé par le drapeau tricolore de la Russie, quelques minutes après l’annonce, selon l’AP."
+    },
+    {
+     "h": "Ce qui l’avait précédé",
+     "b": "Le 8 décembre, les dirigeants de la Russie, de la Biélorussie et de l’Ukraine avaient signé, dans une villa près de Minsk, un accord créant la Communauté des États indépendants. Huit autres républiques l’ont rejointe environ deux semaines plus tard, selon l’AP."
+    },
+    {
+     "h": "Le bilan",
+     "b": "Après 1991, on parle couramment de quinze républiques indépendantes issues de l’URSS. Les textes lus ne donnent pas ce nombre : à vérifier dans tes notes de cours."
+    },
+    {
+     "q": "Qui reçoit le contrôle des armes nucléaires?",
+     "o": [
+      "Boris Eltsine",
+      "Vladimir Poutine",
+      "Leonid Brejnev"
+     ],
+     "a": 0,
+     "w": "Gorbatchev le remet à Eltsine."
+    },
+    {
+     "q": "Quel drapeau remplace le drapeau soviétique au Kremlin?",
+     "o": [
+      "Le tricolore russe",
+      "Le drapeau de l’Ukraine",
+      "Le drapeau de l’ONU"
+     ],
+     "a": 0,
+     "w": "Le drapeau tricolore de la Russie."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261225-gorbatchev.jpg",
+     "c": "Photo : Leo Medvedev · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-apt",
+   "date": "2026-12-25",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment un système vérifie qu’un paquet logiciel est authentique (l’exemple d’APT)",
+   "s": "Signatures, empreintes et clés de confiance",
+   "maj": "À jour : 25 déc. 2026",
+   "pic": "hash",
+   "src": [
+    "https://www.debian.org/doc/manuals/debian-handbook/sect.package-authentication.en.html",
+    "https://manpages.debian.org/unstable/apt/apt-secure.8.en.html"
+   ],
+   "cards": [
+    {
+     "h": "Une chaîne de confiance",
+     "b": "APT, le gestionnaire de paquets de Debian et d’Ubuntu, ne se fie pas au site qui héberge les fichiers. Il vérifie plutôt une signature numérique. Le fichier signé est « InRelease » (ou « Release » avec une signature détachée dans « Release.gpg »)."
+    },
+    {
+     "h": "Des empreintes en cascade",
+     "b": "Le fichier Release contient les empreintes SHA256 des fichiers Packages. Chaque fichier Packages contient l’empreinte de chaque paquet. Si un paquet est modifié en chemin, son empreinte ne correspond plus à celle de la liste signée, et APT le refuse."
+    },
+    {
+     "h": "Les clés de confiance",
+     "b": "La signature est comparée aux clés GnuPG que le système a déjà. Pour un dépôt tiers, Debian recommande l’option « signed-by », qui limite la clé à ce dépôt. Sinon, une clé de confiance quelconque suffirait à faire passer un dépôt malveillant pour authentique."
+    },
+    {
+     "h": "Et si la vérification échoue?",
+     "b": "Par défaut, APT refuse de mettre à jour à partir d’un dépôt non signé ou dont la signature est invalide. Les options pour passer outre existent, mais le manuel les déconseille fortement. Un dépôt jusque-là signé qui devient non signé provoque une erreur."
+    },
+    {
+     "h": "La limite",
+     "b": "Selon la page de manuel, ce système protège contre l’interception du trafic et contre un miroir piraté, mais pas contre le vol de la clé de signature elle-même. D’où l’alerte de Redis : si la clé fuit, il faut la remplacer et faire confiance à la nouvelle."
+    },
+    {
+     "q": "Que contient le fichier Release signé?",
+     "o": [
+      "Les empreintes des fichiers Packages",
+      "Les mots de passe des usagers",
+      "Le code source complet"
+     ],
+     "a": 0,
+     "w": "Il liste les empreintes SHA256 des fichiers Packages."
+    },
+    {
+     "q": "Contre quoi ce système ne protège-t-il pas?",
+     "o": [
+      "Le vol de la clé de signature",
+      "L’interception du trafic",
+      "Un miroir piraté"
+     ],
+     "a": 0,
+     "w": "La page de manuel le dit expressément."
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-verglas",
+   "date": "2026-12-25",
+   "prio": 2,
+   "cat": "Auto",
+   "t": "Pluie verglaçante : les gestes qui comptent au volant",
+   "s": "Des avertissements étaient en vigueur autour de Noël",
+   "maj": "À jour : 25 déc. 2026 (avertissements du 22 déc.)",
+   "pic": "verglas",
+   "src": [
+    "https://www.caaquebec.com/fr/conseils/se-deplacer-sur-les-routes/conduire-sur-des-routes-glacees-un-art-a-maitriser",
+    "https://www.noovo.info/meteo/article/verglas-et-possibles-inondations-pour-noel-un-bulletin-meteo-special/"
+   ],
+   "cards": [
+    {
+     "h": "Le contexte",
+     "b": "Selon Noovo (22 décembre), Environnement Canada prévoyait de la pluie verglaçante du mercredi soir 23 décembre jusqu’au jour de Noël dans plusieurs régions, dont la Capitale-Nationale, les Laurentides et la Côte-Nord, avec des risques d’inondations locales. Vérifie les avertissements en vigueur chez toi."
+    },
+    {
+     "h": "Avant de partir",
+     "b": "CAA-Québec : déneige tout le véhicule, y compris le toit, et garde une trousse d’urgence d’hiver. Le ministère des Transports recommande de partir plus tôt, de consulter Québec 511 et de garder une bonne distance avec les déneigeuses, qui ne dépassent pas environ 40 km/h."
+    },
+    {
+     "h": "Ralentir et espacer",
+     "b": "Une vitesse plus faible raccourcit la distance de freinage et donne plus de temps pour réagir. En hiver, CAA-Québec conseille de laisser de 3 à 6 secondes avec le véhicule devant, mesurées à partir d’un point fixe qu’il dépasse. Désactive le régulateur de vitesse."
+    },
+    {
+     "h": "Ce que la technologie ne fait pas",
+     "b": "Selon CAA-Québec, l’ABS aide à garder la trajectoire, mais allonge la distance de freinage. La traction intégrale améliore l’accélération, mais n’empêche pas les dérapages ni ne raccourcit le freinage. Les pneus toutes saisons perdent de l’adhérence sous 7 °C, selon Transports Canada."
+    },
+    {
+     "h": "En cas de dérapage",
+     "b": "Relâche doucement l’accélérateur, évite les mouvements brusques du volant et des freins, et regarde où tu veux aller plutôt que l’obstacle. Si les roues avant continuent tout droit, ne freine pas à fond. Si l’arrière glisse, contre-braque avec un peu d’accélération."
+    },
+    {
+     "q": "Quelle distance de suivi CAA-Québec conseille-t-elle en hiver?",
+     "o": [
+      "1 seconde",
+      "3 à 6 secondes",
+      "10 secondes"
+     ],
+     "a": 1,
+     "w": "De 3 à 6 secondes."
+    },
+    {
+     "q": "Que fait la traction intégrale sur la glace?",
+     "o": [
+      "Elle raccourcit le freinage",
+      "Elle aide à accélérer, mais pas à freiner",
+      "Elle empêche tout dérapage"
+     ],
+     "a": 1,
+     "w": "Elle aide à l’accélération, pas au freinage ni aux dérapages."
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-newton",
+   "date": "2026-12-25",
+   "prio": 2,
+   "cat": "Science",
+   "t": "Isaac Newton est né le 25 décembre… ou le 4 janvier",
+   "s": "Deux calendriers, dix jours d’écart",
+   "maj": "Anniversaire, 25 décembre",
+   "pic": "loi",
+   "src": [
+    "https://www.johndcook.com/blog/2025/12/23/when-was-newton-born/",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/isaac-newton/"
+   ],
+   "cards": [
+    {
+     "h": "Deux dates",
+     "b": "Isaac Newton est né le 25 décembre 1642 selon le calendrier julien, utilisé en Angleterre à l’époque. Dans le calendrier grégorien, que nous utilisons, la date correspond au 4 janvier 1643. Ses registres de naissance donnent la première."
+    },
+    {
+     "h": "Pourquoi dix jours?",
+     "b": "L’année julienne est un peu plus longue que l’année astronomique : le calendrier prenait donc du retard sur les saisons. Les pays passés au calendrier grégorien ont supprimé les jours accumulés. En 1642, l’écart était de dix jours."
+    },
+    {
+     "h": "L’Angleterre en retard",
+     "b": "Elle a gardé le calendrier julien jusqu’en 1752, 25 ans après la mort de Newton. L’écart était alors de 11 jours : on est passé directement du 2 au 14 septembre 1752."
+    },
+    {
+     "h": "Un détail amusant",
+     "b": "En 1642, selon John D. Cook, les gens en Angleterre auraient dit que le solstice d’hiver tombait le 11 décembre, puisque leur date civile avait dix jours d’avance sur le calendrier astronomique."
+    },
+    {
+     "h": "L’œuvre",
+     "b": "Newton publie en 1687 les « Principes mathématiques de la philosophie naturelle » (Principia). Le livre contient sa loi de la gravitation universelle et ses lois du mouvement. Il est mort en 1727."
+    },
+    {
+     "q": "Quel est l’écart entre les calendriers julien et grégorien en 1642?",
+     "o": [
+      "10 jours",
+      "1 an",
+      "1 mois"
+     ],
+     "a": 0,
+     "w": "Dix jours."
+    },
+    {
+     "q": "Quand l’Angleterre passe-t-elle au calendrier grégorien?",
+     "o": [
+      "En 1582",
+      "En 1752",
+      "En 1900"
+     ],
+     "a": 1,
+     "w": "En 1752, du 2 au 14 septembre."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261225-newton.jpg",
+     "c": "Portrait : Godfrey Kneller (1689) · Domaine public · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-cartescadeaux",
+   "date": "2026-12-25",
+   "prio": 2,
+   "cat": "Argent",
+   "t": "Cartes-cadeaux au Québec : pas de date d’expiration, et d’autres règles utiles",
+   "s": "Ce que dit la Loi sur la protection du consommateur",
+   "maj": "Règles consultées en décembre 2026",
+   "pic": "pareto",
+   "src": [
+    "https://www.opc.gouv.qc.ca/en/consumer/good-service/prepaid-card/good-service/expiration",
+    "https://educaloi.qc.ca/capsules/les-cartes-prepayees/"
+   ],
+   "cards": [
+    {
+     "h": "Pas d’expiration",
+     "b": "Selon l’Office de la protection du consommateur, un commerçant ne peut fixer de date d’expiration pour une carte échangeable contre un bien ou un service précis. La somme payée ne peut jamais être « perdue » parce que la carte a expiré : le solde reste valide jusqu’à ce qu’il soit dépensé."
+    },
+    {
+     "h": "Les exceptions",
+     "b": "Les cartes prépayées de téléphonie cellulaire et les cartes donnant accès à un service illimité, comme un laissez-passer d’autobus mensuel, peuvent avoir une date d’expiration. Pour les cartes cellulaires, Éducaloi précise qu’on a au moins sept jours après l’échéance pour les recharger."
+    },
+    {
+     "h": "Les frais",
+     "b": "En général, aucun frais pour obtenir, activer ou utiliser une carte, selon Éducaloi. Exceptions : les cartes de crédit prépayées, la personnalisation et le remplacement d’une carte abîmée, perdue ou volée. Les cartes multicommerces peuvent avoir des frais d’activation (3,50 $ au plus) ou d’inutilisation (2,50 $ par mois au plus, selon des conditions précises)."
+    },
+    {
+     "h": "Le petit solde",
+     "b": "Sur demande, le commerçant doit rembourser en argent un solde de 5 $ ou moins, sauf pour les cartes de téléphonie cellulaire et les cartes de crédit prépayées, selon Éducaloi."
+    },
+    {
+     "h": "Le piège à surveiller",
+     "b": "Selon l’OPC, un commerçant peut imprimer sur la carte sa valeur à l’achat et une date après laquelle un supplément peut s’appliquer à l’échange. Si ce n’est pas imprimé sur la carte, aucun supplément ne peut être exigé. Lis donc la carte avant d’acheter."
+    },
+    {
+     "q": "Une carte-cadeau d’un restaurant peut-elle expirer au Québec?",
+     "o": [
+      "Non, pas de date d’expiration",
+      "Oui, après un an",
+      "Oui, après cinq ans"
+     ],
+     "a": 0,
+     "w": "Le solde reste valide jusqu’à ce qu’il soit dépensé."
+    },
+    {
+     "q": "Quel solde le commerçant doit-il rembourser en argent sur demande?",
+     "o": [
+      "5 $ ou moins",
+      "Tout solde",
+      "Aucun"
+     ],
+     "a": 0,
+     "w": "Un solde de 5 $ ou moins, sauf pour les cartes cellulaires et de crédit prépayées."
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-ministres",
+   "date": "2026-12-25",
+   "prio": 1,
+   "cat": "Québec",
+   "t": "Québec : deux ajustements au Conseil des ministres avant Noël",
+   "s": "L’intelligence artificielle passe à Alain Therrien; Marie-Claude Sarrazin reçoit les Laurentides",
+   "maj": "À jour : 25 déc. 2026 (annonces des 18 et 21 déc.)",
+   "pic": "votes",
+   "src": [
+    "https://www.quebec.ca/nouvelles/actualites/details/ajustement-a-la-composition-du-conseil-des-ministres-73620",
+    "https://www.quebec.ca/nouvelles/actualites/details/ajustement-a-la-composition-du-conseil-des-ministres-73633"
+   ],
+   "cards": [
+    {
+     "h": "Le 18 décembre",
+     "b": "Le cabinet du premier ministre Paul St-Pierre Plamondon annonce que les responsabilités liées à l’intelligence artificielle et au numérique seront assumées par Alain Therrien. Il est ministre responsable de l’Administration gouvernementale, président du Conseil du trésor et ministre responsable de l’Action communautaire."
+    },
+    {
+     "h": "Le 21 décembre",
+     "b": "Nouvel ajustement : Marie-Claude Sarrazin devient ministre responsable de la région des Laurentides. Cette responsabilité s’ajoute à ses portefeuilles : Justice, Affaires intergouvernementales, Relations avec les Québécois d’expression anglaise, Lutte contre le racisme, Accès à l’information et laïcité, notamment."
+    },
+    {
+     "h": "Ce que disent les communiqués",
+     "b": "Les deux textes sont courts. Ni l’un ni l’autre ne précise une date d’entrée en vigueur, ni qui exerçait auparavant ces responsabilités. Aucun lien n’y est fait avec d’autres événements : n’en déduis rien de plus."
+    },
+    {
+     "h": "Un même ministre, plusieurs dossiers",
+     "b": "Alain Therrien pilote aussi le plan d’incitation à la retraite anticipée de cadres de la fonction publique, annoncé le 17 décembre, dont on a parlé hier. Un même ministre peut cumuler plusieurs responsabilités."
+    },
+    {
+     "q": "Qui prend les dossiers de l’intelligence artificielle et du numérique?",
+     "o": [
+      "Alain Therrien",
+      "Marie-Claude Sarrazin",
+      "Paul St-Pierre Plamondon"
+     ],
+     "a": 0,
+     "w": "Selon le communiqué du 18 décembre."
+    },
+    {
+     "q": "Quelle région Marie-Claude Sarrazin reçoit-elle?",
+     "o": [
+      "Les Laurentides",
+      "La Gaspésie",
+      "L’Estrie"
+     ],
+     "a": 0,
+     "w": "Les Laurentides, annonce du 21 décembre."
+    }
+   ]
+  },
+  {
+   "id": "d-20261225-perou",
+   "date": "2026-12-25",
+   "prio": 2,
+   "cat": "Monde",
+   "t": "Pérou : au moins 34 morts dans un glissement de terrain lié à El Niño",
+   "s": "Une route vers le Brésil coupée à San Gabán, dans la région de Puno",
+   "maj": "À jour : 25 déc. 2026 (bilan du 23 déc.)",
+   "pic": "jauge",
+   "src": [
+    "https://aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+    "https://gmanetwork.com/news/topstories/world/1013551/death-toll-from-landslide-in-southern-peru-climbs-to-34/story"
+   ],
+   "cards": [
+    {
+     "h": "Le glissement",
+     "b": "Dans la nuit de lundi, des pluies abondantes provoquent un glissement de terrain à San Gabán, dans la région de Puno, dans le sud du Pérou. Plus de 200 mètres de route sont emportés et plusieurs véhicules, dont un autocar interprovincial, finissent dans le lit d’une rivière."
+    },
+    {
+     "h": "Le bilan",
+     "b": "Il passe de 23 morts mardi, selon les autorités, à au moins 34 mercredi, selon le chef du centre régional des opérations d’urgence de Puno, rapporte Reuters. Selon Al Jazeera, environ cent personnes ont été blessées, et cinq des morts sont des enfants, selon le ministre des Transports."
+    },
+    {
+     "h": "Les survivants",
+     "b": "Selon le maire de San Gabán, Antonio Escopa, cité par Al Jazeera, certains passagers ont pu s’échapper en brisant les vitres de l’autocar, d’autres ont été emportés par le courant."
+    },
+    {
+     "h": "Le contexte : El Niño",
+     "b": "Les autorités lient les pluies à El Niño, décrit comme le plus intense jamais enregistré. Le Pérou est en état d’urgence national. Le ministre des Finances prévoit un effet pouvant atteindre 1,5 % du PIB l’an prochain. Un autre glissement, la semaine précédente à Huancavelica, avait fait au moins 25 morts."
+    },
+    {
+     "q": "Où s’est produit le glissement de terrain?",
+     "o": [
+      "À San Gabán, région de Puno",
+      "À Lima",
+      "À Cusco"
+     ],
+     "a": 0,
+     "w": "Dans la région de Puno, sur une route reliant le Pérou au Brésil."
+    },
+    {
+     "q": "À quoi les autorités lient-elles les pluies?",
+     "o": [
+      "À El Niño",
+      "À un séisme",
+      "À un cyclone"
+     ],
+     "a": 0,
+     "w": "El Niño, décrit comme le plus intense jamais enregistré."
     }
    ]
   }
