@@ -1,572 +1,6 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "lessons": [
-  {
-   "id": "d-20261211-majeco2",
-   "date": "2026-12-11",
-   "prio": 3,
-   "cat": "Politique",
-   "t": "Mise à jour économique : ce que Québec a annoncé",
-   "s": "Déficit zéro repoussé à 2029-2030",
-   "maj": "À jour : 11 décembre 2026",
-   "pic": "jauge",
-   "src": [
-    "https://www.quebec.ca/nouvelles/actualites/details/le-point-sur-la-situation-economique-et-financiere-du-quebec-1-73465",
-    "https://www.finance-investissement.com/actualites/mise-a-jour-economique-du-quebec-2026-survol-pour-les-conseillers/"
-   ],
-   "cards": [
-    {
-     "h": "Le retour à l’équilibre glisse d’un an",
-     "b": "Présentée le 10 décembre par le ministre des Finances Nicolas Marceau, la mise à jour prévoit le déficit zéro en 2029-2030, un an après la promesse du Parti québécois. Sans l’harmonisation avec la Mégadéduction fédérale, l’équilibre aurait été atteint en 2028-2029."
-    },
-    {
-     "big": "+0,6 %",
-     "b": "C’est la croissance prévue du PIB réel en 2026, suivie de +1,2 % en 2027. Les deux chiffres sont revus à la baisse par rapport au dernier budget. Les sources consultées ne donnent pas le montant du déficit prévu."
-    },
-    {
-     "h": "Ce qui touche ton portefeuille",
-     "b": "La taxe sur l’essence et le diesel baisse de 7 ¢ le litre du 21 décembre 2026 au 31 décembre 2027. Le régime fiscal et les prestations sociales sont indexés à 3,15 %. L’indexation des tarifs de garde est plafonnée à 3 % en 2027."
-    },
-    {
-     "h": "Entreprises et autos électriques",
-     "b": "Le taux général d’impôt des sociétés baissera de 11,5 % à 9,5 %, selon un plan à venir au budget 2027-2028. Roulez vert : dès le 1er janvier 2027, le plafond de revenu d’admissibilité passe de 65 000 $ à 50 000 $."
-    },
-    {
-     "h": "Ce qui est reporté",
-     "b": "L’abolition de la TVQ sur les biens et véhicules usagés est renvoyée au prochain budget, avec un plan attendu dès janvier 2027. Le gouvernement prévoit aussi près de 4,5 G$ d’initiatives et plus de 7 G$ d’économies sur cinq ans."
-    },
-    {
-     "q": "En quelle année le déficit zéro est-il prévu?",
-     "o": [
-      "2028-2029",
-      "2029-2030",
-      "2031-2032"
-     ],
-     "a": 1,
-     "w": "Un an après la promesse du PQ, en raison de l’harmonisation avec la Mégadéduction fédérale."
-    },
-    {
-     "q": "De combien baisse la taxe sur l’essence à partir du 21 décembre 2026?",
-     "o": [
-      "3 cents le litre",
-      "7 cents le litre",
-      "15 cents le litre"
-     ],
-     "a": 1,
-     "w": "La baisse est de 7 ¢ le litre, jusqu’au 31 décembre 2027."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261211-majeco2.jpg",
-     "c": "Photo : elPadawan · CC BY-SA 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261211-madpot",
-   "date": "2026-12-11",
-   "prio": 3,
-   "cat": "Cyber",
-   "t": "Les systèmes d’IA, cible n° 1 des pirates",
-   "s": "Les données du réseau de leurres d’AWS",
-   "maj": "À jour : 11 décembre 2026",
-   "pic": "cle",
-   "src": [
-    "https://aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
-    "https://www.bankinfosecurity.com/breach-roundup-madpot-finds-attacks-on-ai-systems-grew-800-a-33599"
-   ],
-   "cards": [
-    {
-     "h": "Un piège pour attirer les attaques",
-     "b": "MadPot est le réseau de leurres (honeypots) d’Amazon Web Services : de faux serveurs qui enregistrent ce que font les attaquants. Le 3 décembre 2026, AWS a publié son analyse sur 12 mois, centrée sur les systèmes d’IA."
-    },
-    {
-     "big": "×9",
-     "b": "Les tentatives d’exploitation de failles connues visant des systèmes d’IA sont passées d’environ 680 000 au premier trimestre 2026 à 6,2 millions au troisième, soit environ +800 %. Pour les autres technologies suivies : environ +80 %."
-    },
-    {
-     "h": "De plus en plus vite",
-     "b": "Le délai médian avant qu’une exploitation visant l’IA atteigne un nouveau capteur est passé de 19,5 heures en 2024 à 107 minutes en 2026. Record : 87 secondes. Plus de 70 % des exploits observés n’apparaissaient pas auparavant dans les données d’AWS."
-    },
-    {
-     "h": "Une attaque d’un nouveau genre",
-     "b": "AWS rapporte du vol d’identifiants cloud, du détournement de puissance de calcul et des essais d’empoisonnement de serveurs MCP (outils d’agents IA piégés avec des instructions cachées). Une intrusion autonome attribuée, avec confiance modérée, à un agent IA : 94 actions en 12,7 minutes."
-    },
-    {
-     "h": "Ce qu’AWS recommande",
-     "b": "Sécuriser un service d’IA avant sa mise en production, authentifier chaque accès, traiter les outils d’agents comme du code non fiable et ne pas exposer à Internet les serveurs de modèles auto-hébergés. Les chiffres viennent d’AWS et n’ont pas été vérifiés par un tiers."
-    },
-    {
-     "q": "Qu’est-ce que MadPot?",
-     "o": [
-      "Un antivirus",
-      "Un réseau de faux serveurs qui piègent les attaquants",
-      "Un logiciel de sauvegarde"
-     ],
-     "a": 1,
-     "w": "Un honeypot enregistre les attaques pour les étudier."
-    },
-    {
-     "q": "Quel était le délai médian d’exploitation visant l’IA en 2026?",
-     "o": [
-      "19,5 heures",
-      "107 minutes",
-      "87 secondes"
-     ],
-     "a": 1,
-     "w": "19,5 heures était le chiffre de 2024. 87 secondes est le record."
-    }
-   ]
-  },
-  {
-   "id": "d-20261211-elnino",
-   "date": "2026-12-11",
-   "prio": 2,
-   "cat": "Actualité",
-   "t": "2027, la prochaine année record?",
-   "s": "Un El Niño de tous les records",
-   "maj": "À jour : 11 décembre 2026",
-   "pic": "soleil",
-   "src": [
-    "https://www.iflscience.com/2026-virtually-certain-to-be-warmest-or-second-warmest-year-on-record-with-2027-expected-to-be-even-hotter-85153",
-    "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/new-report-suggests-more-global-temperature-records-ahead"
-   ],
-   "cards": [
-    {
-     "h": "2026 est déjà dans le haut du classement",
-     "b": "Selon la compilation d’IFLScience, 2026 est « quasi certaine » d’être la plus chaude ou la deuxième plus chaude jamais mesurée. Berkeley Earth donne environ 95 % de chances qu’elle batte 2024, Copernicus environ 20 %. L’année 2024 a atteint 1,55 °C au-dessus du niveau préindustriel."
-    },
-    {
-     "h": "Un El Niño exceptionnel",
-     "b": "En septembre 2026, l’indice Niño 3.4, qui mesure la chaleur de l’océan Pacifique équatorial, a dépassé le record de 2,72 °C de novembre 2015. Le pic est attendu en novembre ou décembre."
-    },
-    {
-     "big": "96 %",
-     "b": "C’est la probabilité, selon Carbon Brief, que 2027 soit plus chaude que toute année précédente, 2026 incluse. Sa projection : 1,74 °C au-dessus du préindustriel (intervalle à 90 % : 1,54 à 1,95 °C)."
-    },
-    {
-     "h": "Pourquoi 2027 et pas 2026",
-     "b": "Les températures mondiales suivent El Niño avec environ trois mois de retard. L’effet se fait donc sentir surtout l’an prochain. Les émissions de gaz à effet de serre restent la cause principale du réchauffement à long terme. En mai, le Met Office estimait à 86 % la probabilité qu’une année de 2026 à 2030 dépasse 2024."
-    },
-    {
-     "q": "Combien de temps après le pic d’El Niño les températures mondiales réagissent-elles?",
-     "o": [
-      "Environ trois mois",
-      "Le jour même",
-      "Environ cinq ans"
-     ],
-     "a": 0,
-     "w": "Les températures suivent avec un retard d’environ trois mois, d’où l’effet sur 2027."
-    },
-    {
-     "q": "Quelle est la cause principale du réchauffement à long terme, selon l’article?",
-     "o": [
-      "El Niño",
-      "Les gaz à effet de serre",
-      "Le Soleil"
-     ],
-     "a": 1,
-     "w": "El Niño amplifie une année, mais les émissions de gaz à effet de serre expliquent la tendance."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261211-elnino.jpg",
-     "c": "Photo : Wonderlane · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261211-unicef",
-   "date": "2026-12-11",
-   "prio": 2,
-   "cat": "Histoire",
-   "t": "11 décembre 1946 : naissance de l’UNICEF",
-   "s": "Un fonds d’urgence pour les enfants de l’après-guerre",
-   "maj": "Ce jour-là, 11 décembre",
-   "pic": "hemi",
-   "src": [
-    "https://www.history.com/this-day-in-history/december-11/unicef-founded",
-    "https://www.unicef.org/documents/un-resolution-establishing-unicef"
-   ],
-   "cards": [
-    {
-     "h": "Une décision de l’Assemblée générale",
-     "b": "Le 11 décembre 1946, l’Assemblée générale des Nations unies vote la création d’un fonds pour venir en aide aux enfants des pays dévastés par la Seconde Guerre mondiale."
-    },
-    {
-     "h": "Un nom qui disait tout",
-     "b": "À l’origine, il s’appelle United Nations International Children’s Emergency Fund : un fonds d’urgence. Le mot « urgence » était dans le titre, parce que la mission devait répondre à une crise précise."
-    },
-    {
-     "h": "Le sigle est resté",
-     "b": "Le nom a ensuite été raccourci en United Nations Children’s Fund, mais le sigle UNICEF, tiré du nom d’origine, est resté."
-    },
-    {
-     "h": "Pourquoi ça compte",
-     "b": "L’UNICEF montre qu’une organisation créée pour une crise peut durer bien après elle. Le sigle garde la trace de cette origine, comme un fossile dans le langage."
-    },
-    {
-     "q": "Qui a créé l’UNICEF?",
-     "o": [
-      "L’Assemblée générale des Nations unies",
-      "La Croix-Rouge",
-      "L’UNESCO"
-     ],
-     "a": 0,
-     "w": "Le vote de l’Assemblée générale date du 11 décembre 1946."
-    },
-    {
-     "q": "Que signifiait le « E » du nom d’origine?",
-     "o": [
-      "Education",
-      "Emergency",
-      "Europe"
-     ],
-     "a": 1,
-     "w": "« Emergency » : le fonds était d’abord un fonds d’urgence."
-    }
-   ]
-  },
-  {
-   "id": "d-20261211-thermopompe",
-   "date": "2026-12-11",
-   "prio": 2,
-   "cat": "Comment ça marche",
-   "t": "Comment fonctionne une thermopompe",
-   "s": "Chauffer en déplaçant la chaleur, pas en la fabriquant",
-   "maj": "Explication de fond",
-   "pic": "jauge",
-   "src": [
-    "https://www.canada.ca/fr/environnement-changement-climatique/services/efficacite-energetique/thermopompes/principes-base-thermopompe.html"
-   ],
-   "cards": [
-    {
-     "h": "Déplacer plutôt que produire",
-     "b": "Même par temps froid, l’air extérieur contient de la chaleur. La thermopompe l’extrait, utilise de l’électricité pour élever sa température, puis la transfère à l’intérieur. Elle transfère la chaleur plutôt que d’en produire."
-    },
-    {
-     "h": "Pourquoi c’est efficace",
-     "b": "Selon Ressources naturelles Canada, une thermopompe à air est jusqu’à 2,5 fois plus efficace qu’un générateur au mazout ou au gaz, et deux fois plus qu’une résistance électrique. Ce sont des moyennes hivernales : la performance réelle varie."
-    },
-    {
-     "big": "−30 °C",
-     "b": "Les thermopompes à air pour climats froids peuvent fonctionner jusqu’à cette température. Elles sont jusqu’à 3 fois plus efficaces qu’un système au mazout ou au gaz, et 2,5 fois plus qu’une résistance électrique."
-    },
-    {
-     "h": "Et la géothermie?",
-     "b": "Les thermopompes géothermiques tirent leur chaleur de la terre ou de l’eau souterraine, dont la température varie moins que l’air. Elles peuvent fournir plus de chaleur en hiver qu’une thermopompe à air, jusqu’à 3,5 fois plus efficaces que le mazout, le gaz ou la résistance électrique."
-    },
-    {
-     "q": "Que fait une thermopompe?",
-     "o": [
-      "Elle brûle de l’électricité pour produire de la chaleur",
-      "Elle transfère la chaleur de l’extérieur vers l’intérieur",
-      "Elle fabrique de la chaleur avec un fluide inflammable"
-     ],
-     "a": 1,
-     "w": "Elle déplace la chaleur, en utilisant de l’électricité pour en élever la température."
-    },
-    {
-     "q": "Jusqu’à quelle température une thermopompe pour climats froids peut-elle fonctionner?",
-     "o": [
-      "0 °C",
-      "−15 °C",
-      "−30 °C"
-     ],
-     "a": 2,
-     "w": "Ressources naturelles Canada indique jusqu’à −30 °C."
-    }
-   ]
-  },
-  {
-   "id": "d-20261211-pneus",
-   "date": "2026-12-11",
-   "prio": 1,
-   "cat": "Auto",
-   "t": "Pneus d’hiver : ce que dit vraiment la loi",
-   "s": "Du 1er décembre au 15 mars",
-   "maj": "Explication de fond",
-   "pic": "verglas",
-   "src": [
-    "https://www.quebec.ca/transports/circulation-securite-routiere/periode-hivernale/pneus-hiver",
-    "https://www.caaquebec.com/fr/conseils/entretenir-un-vehicule/pneus-d-hiver-obligatoires-des-precisions-importantes"
-   ],
-   "cards": [
-    {
-     "h": "Les dates",
-     "b": "Du 1er décembre au 15 mars, les véhicules de promenade et les taxis immatriculés au Québec doivent avoir des pneus conçus pour l’hiver. Après le 15 mars, il est recommandé d’attendre quelques semaines avant de reposer des pneus quatre-saisons ou d’été."
-    },
-    {
-     "big": "200 à 300 $",
-     "b": "C’est l’amende pour un pneu non conforme. Aucun point d’inaptitude n’est associé à cette infraction."
-    },
-    {
-     "h": "Pourquoi ce n’est pas un caprice",
-     "b": "Selon CAA-Québec, sous 7 °C, les pneus quatre-saisons perdent de leur élasticité, ce qui réduit la traction, la tenue de route et le freinage. Les systèmes comme l’ABS et l’ESP ont aussi besoin d’une bonne adhérence."
-    },
-    {
-     "h": "Exceptions et clous",
-     "b": "Les pneus à crampons sont permis du 15 octobre au 1er mai. Parmi les exceptions : véhicules immatriculés hors Québec, plaque X, habitations motorisées. Un certificat d’exemption de 7 jours existe, par exemple à l’achat d’un véhicule chez un concessionnaire."
-    },
-    {
-     "q": "À partir de quelle température les pneus quatre-saisons perdent-ils de leur élasticité?",
-     "o": [
-      "Sous 7 °C",
-      "Sous −10 °C",
-      "Sous 15 °C"
-     ],
-     "a": 0,
-     "w": "Selon CAA-Québec, sous 7 °C."
-    },
-    {
-     "q": "Quand les pneus à crampons sont-ils permis?",
-     "o": [
-      "Toute l’année",
-      "Du 15 octobre au 1er mai",
-      "Du 1er décembre au 15 mars seulement"
-     ],
-     "a": 1,
-     "w": "Les crampons sont permis du 15 octobre au 1er mai."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261211-pneus.jpg",
-     "c": "Photo : Uncle Ariel · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261211-r72",
-   "date": "2026-12-11",
-   "prio": 1,
-   "cat": "Argent",
-   "t": "La règle de 72",
-   "s": "En combien d’années ton argent double",
-   "maj": "Explication de fond",
-   "pic": "pareto",
-   "src": [
-    "https://nbc.ca/personal/advice/savings-investment/the-rule-of-72-and-the-magic-of-compound-interest.html"
-   ],
-   "cards": [
-    {
-     "h": "Un calcul de tête",
-     "b": "Pour estimer le nombre d’années qu’il faut pour doubler un placement, divise 72 par le taux de rendement annuel, en pourcentage. C’est une approximation, pas un calcul exact."
-    },
-    {
-     "big": "7 %",
-     "b": "À 7 %, il faut environ 10 ans pour doubler (72 ÷ 7). À 2 %, environ 36 ans. À 1 %, environ 72 ans. Pour doubler en 12 ans, il faut un taux d’environ 6 %."
-    },
-    {
-     "h": "Elle marche dans les deux sens",
-     "b": "Pour trouver le taux nécessaire, divise 72 par le nombre d’années souhaité. Pour doubler en 12 ans : 72 ÷ 12 = 6 % environ."
-    },
-    {
-     "h": "Ses limites",
-     "b": "La précision baisse quand le taux est très élevé ou la période très courte. À 72 % de rendement, un an ne suffit pas pour doubler : il faudrait environ 100 %. Pour des taux réalistes, elle sert surtout à comparer vite deux taux : un point d’écart pèse lourd à long terme."
-    },
-    {
-     "q": "Combien d’années faut-il pour doubler un placement à 6 %?",
-     "o": [
-      "6 ans",
-      "12 ans",
-      "36 ans"
-     ],
-     "a": 1,
-     "w": "72 ÷ 6 = 12 ans, environ."
-    },
-    {
-     "q": "La règle de 72 est…",
-     "o": [
-      "Un calcul exact",
-      "Une approximation",
-      "Une loi fiscale"
-     ],
-     "a": 1,
-     "w": "Elle donne une estimation rapide, moins précise aux taux extrêmes."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261211-r72.jpg",
-     "c": "Photo : aag_photos · CC BY-SA 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261211-hydro",
-   "date": "2026-12-11",
-   "prio": 1,
-   "cat": "Québec",
-   "t": "Pourquoi ton électricité est quasi 100 % renouvelable",
-   "s": "L’eau fait presque tout le travail",
-   "maj": "Données de 2023",
-   "pic": "jauge",
-   "src": [
-    "https://cer-rec.gc.ca/fr/donnees-analyse/marches-energetiques/energie-renouvelable-canada/provinces/electricite-renouvelable-canada-quebec.html",
-    "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/energie/sources-energie/hydroelectricite"
-   ],
-   "cards": [
-    {
-     "big": "94 %",
-     "b": "C’est la part de l’hydroélectricité dans la production d’électricité du Québec en 2023, selon la Régie de l’énergie du Canada. La production totale était de 195,5 TWh."
-    },
-    {
-     "h": "Renouvelable à 99,6 %",
-     "b": "En ajoutant les autres sources renouvelables, 194,8 TWh sur 195,5 étaient d’origine renouvelable en 2023, soit 99,6 %. Ce chiffre était de 97,6 % en 2010."
-    },
-    {
-     "h": "Une centaine de centrales",
-     "b": "Selon le gouvernement du Québec, l’hydroélectricité fournit la quasi-totalité de l’électricité de la province, avec plus d’une centaine de centrales publiques et privées."
-    },
-    {
-     "h": "Un exportateur",
-     "b": "Le Québec est le plus grand exportateur d’électricité du Canada. Il alimente l’Ontario, les provinces maritimes, l’État de New York et la Nouvelle-Angleterre. Sa capacité installée était de 46 343 MW en 2023."
-    },
-    {
-     "q": "Quelle part de l’électricité québécoise provenait de l’hydroélectricité en 2023?",
-     "o": [
-      "94 %",
-      "60 %",
-      "30 %"
-     ],
-     "a": 0,
-     "w": "94,0 % de la production totale, selon la Régie de l’énergie du Canada."
-    },
-    {
-     "q": "Le Québec est…",
-     "o": [
-      "Importateur net d’électricité",
-      "Le plus grand exportateur d’électricité du Canada",
-      "Dépendant du charbon"
-     ],
-     "a": 1,
-     "w": "Il exporte vers l’Ontario, les Maritimes et le nord-est des États-Unis."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261211-hydro.jpg",
-     "c": "Photo : archer10 (Dennis) · CC BY-SA 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261211-aurores",
-   "date": "2026-12-11",
-   "prio": 1,
-   "cat": "Science",
-   "t": "Comment se forment les aurores boréales",
-   "s": "Du vent solaire au spectacle de lumière",
-   "maj": "Explication de fond",
-   "pic": "hemi",
-   "src": [
-    "https://asc-csa.gc.ca/eng/astronomy/auroramax/sun-aurora.asp"
-   ],
-   "cards": [
-    {
-     "h": "Le vent solaire",
-     "b": "Le Soleil envoie dans l’espace des particules chargées, des électrons et des protons : le vent solaire."
-    },
-    {
-     "h": "Le bouclier magnétique",
-     "b": "Le champ magnétique de la Terre dévie le vent solaire autour de la planète. Ses lignes de champ sont étirées, puis claquent comme un élastique et projettent des particules chargées vers la Terre, le long de ces lignes."
-    },
-    {
-     "h": "Des éclairs minuscules",
-     "b": "En heurtant les gaz de la haute atmosphère, les particules produisent de minuscules éclairs de lumière, comme dans une lampe au néon. Des milliards d’éclairs à la suite donnent l’impression d’un mouvement qui danse."
-    },
-    {
-     "h": "Quand regarder",
-     "b": "Les aurores forment deux ovales autour des pôles. Elles sont plus fréquentes autour des équinoxes et plus faciles à voir en hiver. Plus l’activité solaire est forte, plus elles sont intenses et plus l’ovale descend vers le sud."
-    },
-    {
-     "q": "Qu’est-ce qui dévie le vent solaire autour de la Terre?",
-     "o": [
-      "L’atmosphère",
-      "Le champ magnétique",
-      "La Lune"
-     ],
-     "a": 1,
-     "w": "Le champ magnétique agit comme un bouclier invisible."
-    },
-    {
-     "q": "Quand les aurores sont-elles plus faciles à voir?",
-     "o": [
-      "En été",
-      "En hiver",
-      "À midi"
-     ],
-     "a": 1,
-     "w": "Elles sont plus communes autour des équinoxes et plus faciles à observer en hiver, car les nuits sont longues."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261211-aurores.jpg",
-     "c": "Photo : Billy Idle · CC BY-SA 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261211-onu",
-   "date": "2026-12-11",
-   "prio": 1,
-   "cat": "Monde",
-   "t": "Qui siège au Conseil de sécurité de l’ONU?",
-   "s": "5 permanents, 10 élus",
-   "maj": "À jour : décembre 2026",
-   "pic": "votes",
-   "src": [
-    "https://main.un.org/securitycouncil/en/content/current-members"
-   ],
-   "cards": [
-    {
-     "h": "15 membres",
-     "b": "Le Conseil de sécurité compte 15 membres : 5 permanents et 10 non permanents."
-    },
-    {
-     "h": "Les cinq permanents",
-     "b": "La Chine, la France, la Fédération de Russie, le Royaume-Uni et les États-Unis. Ils sont membres en permanence, sans élection."
-    },
-    {
-     "h": "Les dix élus",
-     "b": "Les membres non permanents sont élus par l’Assemblée générale pour un mandat de deux ans. Mandats qui se terminent en 2026 : Danemark, Grèce, Pakistan, Panama et Somalie. En 2027 : Bahreïn, Colombie, République démocratique du Congo, Lettonie et Libéria."
-    },
-    {
-     "h": "Ce qu’il faut retenir",
-     "b": "Chaque année, cinq sièges non permanents sont renouvelés. La composition change donc sans cesse, mais le noyau des cinq permanents reste fixe."
-    },
-    {
-     "q": "Combien de membres non permanents siègent au Conseil de sécurité?",
-     "o": [
-      "5",
-      "10",
-      "15"
-     ],
-     "a": 1,
-     "w": "Dix, élus pour deux ans par l’Assemblée générale."
-    },
-    {
-     "q": "Lequel de ces pays est un membre permanent?",
-     "o": [
-      "L’Allemagne",
-      "La France",
-      "L’Inde"
-     ],
-     "a": 1,
-     "w": "La France fait partie des cinq membres permanents."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261211-onu.jpg",
-     "c": "Photo : JasonParis · CC BY 2.0"
-    }
-   ]
-  },
   {
    "id": "d-20261212-eisenkot",
    "date": "2026-12-12",
@@ -8544,6 +7978,572 @@
      ],
      "a": 0,
      "w": "El Niño, décrit comme le plus intense jamais enregistré."
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-onu",
+   "date": "2026-12-26",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "ONU : Catherine Pollard dirigera l’organisation par intérim, faute d’accord sur un successeur à Guterres",
+   "s": "Une première depuis 1961, et la première femme à ce poste",
+   "maj": "À jour : 26 déc. 2026 (vote du 23 déc.)",
+   "pic": "votes",
+   "src": [
+    "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+    "https://www.timesofisrael.com/un-approves-caretaker-secretary-general-after-failing-to-pick-new-leader/amp/"
+   ],
+   "cards": [
+    {
+     "h": "Le vote",
+     "b": "Le Conseil de sécurité a recommandé Catherine Pollard lundi 21 décembre. L’Assemblée générale, qui compte 193 membres, l’a approuvée le mercredi 23 décembre par acclamation, donc sans vote formel. Elle a prêté serment au siège de l’ONU, à New York. Son mandat va du 1er janvier au 28 février 2027."
+    },
+    {
+     "h": "Qui est-elle?",
+     "b": "Diplomate du Guyana, âgée de 66 ans, elle travaille à l’ONU depuis 1989. Elle est sous-secrétaire générale à la stratégie, aux politiques et à la conformité de la gestion, et supervise le budget de l’organisation, selon le Times of Israel. Ce serait la première femme à diriger l’ONU en 81 ans."
+    },
+    {
+     "h": "Pourquoi une intérimaire?",
+     "b": "Le mandat de dix ans d’Antonio Guterres se termine le 31 décembre. En onze tours de scrutin depuis juillet, aucun des sept derniers candidats n’a obtenu l’appui des cinq membres permanents (Chine, États-Unis, France, Royaume-Uni, Russie). Le Conseil n’avait pas échoué ainsi depuis 1961."
+    },
+    {
+     "h": "Qui a bloqué qui?",
+     "b": "Selon une source diplomatique citée par CNN, le Royaume-Uni s’opposait à l’Émiratie Lana Nusseibeh, et les États-Unis et la Russie à la Costaricienne Rebeca Grynspan. Selon Susana Malcorra, citée par Reuters, les membres permanents n’ont pas senti l’échéance assez urgente pour faire des compromis."
+    },
+    {
+     "h": "Et ensuite?",
+     "b": "Pollard aura l’autorité complète du poste, mais le Conseil précise qu’elle ne sera pas candidate à la succession. Des représentants d’Amérique latine et des Caraïbes veulent que le prochain secrétaire général vienne de leur région. Richard Gowan juge « très optimiste » le délai de deux mois."
+    },
+    {
+     "q": "Combien de temps durera le mandat de Pollard?",
+     "o": [
+      "Deux mois, jusqu’au 28 février 2027",
+      "Dix ans",
+      "Jusqu’en 2030"
+     ],
+     "a": 0,
+     "w": "Du 1er janvier au 28 février 2027."
+    },
+    {
+     "q": "Comment l’Assemblée générale l’a-t-elle approuvée?",
+     "o": [
+      "Par acclamation",
+      "Par un vote serré",
+      "Elle ne l’a pas approuvée"
+     ],
+     "a": 0,
+     "w": "Par acclamation, c’est-à-dire sans vote formel."
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-malaisie",
+   "date": "2026-12-26",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Malaisie : l’UMNO quitte le gouvernement d’Anwar Ibrahim, et le roi demande à ses ministres de rester",
+   "s": "Une crise politique à moins de deux ans des élections prévues",
+   "maj": "À jour : 26 déc. 2026 (situation au 24 déc.)",
+   "pic": "double",
+   "src": [
+    "https://abcnews.com/International/wireStory/key-partner-malaysia-anwars-government-pulls-support-ministers-139084236",
+    "https://aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row"
+   ],
+   "cards": [
+    {
+     "h": "Le coup de théâtre",
+     "b": "Le 21 décembre, Ahmad Zahid Hamidi, chef de la coalition Barisan Nasional (BN, dirigée par l’UMNO) et vice-premier ministre, annonce que tous les ministres et vice-ministres de la coalition démissionnent. Il invoque une perte de confiance. Il a aussi parlé d’une tentative d’Anwar de le remplacer au poste de vice-premier ministre, selon l’AP."
+    },
+    {
+     "h": "La réponse du roi",
+     "b": "Le roi Sultan Ibrahim Iskandar a approuvé la démission de Zahid et nommé son remplaçant, le ministre de la Défense Mohamed Khaled Nordin, de l’UMNO. Le 24 décembre, il a demandé aux autres ministres démissionnaires de rester en poste pour la stabilité."
+    },
+    {
+     "h": "L’UMNO tient bon",
+     "b": "Selon Al Jazeera, l’UMNO dit que sept ministres et vice-ministres ont déjà remis leur démission et se considère dans l’opposition. Un congrès extraordinaire aura lieu le 9 janvier. Un vice-président, Johari Abdul Ghani, dit qu’il respectera la directive du roi et restera ministre du Commerce."
+    },
+    {
+     "h": "Les chiffres",
+     "b": "Anwar affirme avoir l’appui de 126 des 218 députés, soit 16 de plus que la majorité simple. Avant le départ du BN, il disposait d’une supermajorité de 156 sièges. Son parti, Pakatan Harapan, en détient 75. Il a remanié son cabinet, prenant lui-même l’Intérieur; un nouveau ministre des Finances a été nommé."
+    },
+    {
+     "h": "La suite",
+     "b": "Les prochaines élections générales doivent avoir lieu d’ici février 2028. Le BN réclame un scrutin plus tôt. Selon l’AP, sa coopération avec le parti islamiste d’opposition dans trois élections d’États cette année avait tendu ses relations avec le parti d’Anwar."
+    },
+    {
+     "q": "Quel est le nombre de députés qui soutiennent Anwar, selon lui?",
+     "o": [
+      "126 sur 218",
+      "75 sur 218",
+      "156 sur 218"
+     ],
+     "a": 0,
+     "w": "Il dit avoir 126 appuis, soit 16 de plus que la majorité simple."
+    },
+    {
+     "q": "Quand les prochaines élections générales doivent-elles avoir lieu au plus tard?",
+     "o": [
+      "En février 2028",
+      "En juin 2027",
+      "En décembre 2026"
+     ],
+     "a": 0,
+     "w": "D’ici février 2028."
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-kepco",
+   "date": "2026-12-26",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Corée du Sud : une fuite chez KEPCO expose six plans militaires confidentiels",
+   "s": "Piratage du 19 novembre, rendu public les 23 et 24 décembre",
+   "maj": "À jour : 26 déc. 2026",
+   "pic": "cadenas",
+   "src": [
+    "https://www.thestar.com.my/news/world/2026/12/24/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents",
+    "https://www.ibtimes.sg/A000PUG"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui a fuité",
+     "b": "Selon KEPCO (Korea Electric Power Corp.), six documents non publics liés à des projets d’électricité menés avec l’armée de l’air ont fuité. Selon Yonhap, cinq sont des plans d’implantation d’installations de réception électrique et un est un plan de conception d’installation électrique."
+    },
+    {
+     "h": "Plus de 460 fichiers",
+     "b": "En tout, plus de 460 documents sont touchés. Le reste est surtout du matériel d’appel d’offres pour la modernisation d’installations électriques militaires : avis, cahiers des charges, documents d’évaluation des fournisseurs. Yonhap compte 466 fichiers dont le nom contient des termes militaires."
+    },
+    {
+     "h": "La chronologie",
+     "b": "L’attaque date du 19 novembre. Les médias sud-coréens l’ont rapportée tard le 23 décembre, et KEPCO l’a confirmée le 24. Selon Yonhap, elle a visé sa plateforme de service à la clientèle et son système d’approvisionnement électronique, d’où auraient aussi fui les données personnelles de quelque 1,52 million de clients."
+    },
+    {
+     "h": "La réponse de KEPCO",
+     "b": "L’entreprise s’est excusée et parle d’« une grave atteinte à la sécurité ». Selon Yonhap, elle a bloqué l’accès depuis l’étranger au système d’approvisionnement, ajouté une détection d’anomalies par IA et promis d’enquêter sur les causes et les responsabilités."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "Les sources lues ne disent pas qui est responsable ni quelle méthode a été utilisée. Le gouvernement sud-coréen dit vouloir durcir les peines pour cybercrime et utiliser l’IA contre les cyberattaques, selon Reuters. La fuite montre un risque classique : des documents sensibles confiés à des systèmes d’appels d’offres."
+    },
+    {
+     "q": "Quand l’attaque contre KEPCO a-t-elle eu lieu?",
+     "o": [
+      "Le 19 novembre",
+      "Le 24 décembre",
+      "En 2025"
+     ],
+     "a": 0,
+     "w": "L’attaque date du 19 novembre; elle n’a été confirmée que le 24 décembre."
+    },
+    {
+     "q": "Combien de documents militaires sensibles (plans) ont fuité?",
+     "o": [
+      "Six",
+      "Plus de 460",
+      "Un seul"
+     ],
+     "a": 0,
+     "w": "Six plans; le total dépasse 460 fichiers."
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-tsunami",
+   "date": "2026-12-26",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "26 décembre 2004 : le tsunami de l’océan Indien",
+   "s": "Le plus meurtrier de l’histoire, il y a 22 ans",
+   "maj": "Anniversaire, 26 décembre",
+   "pic": "courbe",
+   "src": [
+    "https://www.usgs.gov/news/indian-ocean-tsunami-remembered-scientists-reflect-2004-indian-ocean-killed-thousands",
+    "https://www.noaa.gov/jetstream/2004tsu_max"
+   ],
+   "cards": [
+    {
+     "h": "Le séisme",
+     "b": "Aux petites heures du 26 décembre 2004, un séisme de magnitude 9,1 secoue le large du nord-ouest de Sumatra, en Indonésie. Selon la NOAA, c’est le troisième plus puissant mesuré dans le monde depuis 1900. La rupture mesurait environ 1 300 km, à 30 km sous le plancher océanique."
+    },
+    {
+     "h": "Les vagues",
+     "b": "L’Indonésie et les îles Andaman-et-Nicobar de l’Inde sont touchées en moins de 20 minutes. Selon l’USGS, la Thaïlande l’est environ 1 h 30 à 2 h après le séisme, et le Sri Lanka 2 à 3 h après. La Somalie l’est environ sept heures plus tard, selon la NOAA."
+    },
+    {
+     "h": "Le bilan",
+     "b": "Selon la NOAA, 227 899 personnes sont mortes ou disparues et présumées mortes : c’est le tsunami le plus meurtrier de l’histoire. Dix-sept pays sont touchés. L’Indonésie perd plus de 167 000 personnes. Environ 1,7 million de personnes sont déplacées."
+    },
+    {
+     "h": "L’ampleur",
+     "b": "À Aceh, les vagues atteignent jusqu’à 51 m de hauteur et l’eau s’enfonce jusqu’à 5 km dans les terres, selon la NOAA. L’onde est enregistrée par plus de 100 stations de niveau d’eau côtières dans les océans Atlantique et Pacifique."
+    },
+    {
+     "h": "Aucune alerte",
+     "b": "La NOAA précise qu’il n’existait aucun système officiel d’alerte aux tsunamis dans l’océan Indien : le dernier tsunami majeur de la région datait de 1883. Un système existait déjà pour le Pacifique. Les chercheurs appliquent depuis les leçons de 2004 et de 2011."
+    },
+    {
+     "q": "Quelle était la magnitude du séisme de 2004?",
+     "o": [
+      "9,1",
+      "6,5",
+      "7,2"
+     ],
+     "a": 0,
+     "w": "9,1, selon l’USGS et la NOAA."
+    },
+    {
+     "q": "Qu’est-ce qui manquait dans l’océan Indien en 2004?",
+     "o": [
+      "Un système d’alerte aux tsunamis",
+      "Des cartes marines",
+      "Des abris"
+     ],
+     "a": 0,
+     "w": "Il n’y avait pas de système officiel d’alerte dans l’océan Indien."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261226-tsunami.jpg",
+     "c": "Carte : Robin Lacassin (CNRS-IPGP), 2005 · CC BY-SA 2.5 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-alerte",
+   "date": "2026-12-26",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne une alerte de tsunami : capteurs, bouées et centres d’alerte",
+   "s": "Des sismographes aux bouées DART",
+   "maj": "À jour : 26 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.noaa.gov/explainers/us-tsunami-warning-system",
+    "https://www.ndbc.noaa.gov/dart/dart.shtml"
+   ],
+   "cards": [
+    {
+     "h": "1. Le séisme",
+     "b": "Des réseaux sismiques communiquent l’emplacement, la profondeur et la magnitude d’un séisme. S’il répond à certains critères, les centres d’alerte évaluent s’il a pu générer un tsunami. Mais un séisme n’est que le signal de départ : il faut confirmer en mer."
+    },
+    {
+     "h": "2. La confirmation",
+     "b": "Les bouées DART détectent et rapportent en temps réel les tsunamis en haute mer. Des stations de niveau d’eau côtières confirment l’heure d’arrivée et la hauteur de la vague. Des modèles estiment ensuite la hauteur, l’heure d’arrivée et l’étendue de l’inondation."
+    },
+    {
+     "h": "3. Une station DART",
+     "b": "Un capteur de pression, ancré au fond de l’océan, transmet par liaison acoustique à une bouée de surface. Il mesure pression et température toutes les 15 secondes. Si son logiciel détecte un événement, la station passe en mode « événement » et envoie davantage de données par satellite."
+    },
+    {
+     "h": "4. Les alertes",
+     "b": "Deux centres, ouverts en tout temps, émettent les messages. Le National Tsunami Warning Center couvre les États-Unis continentaux, l’Alaska et le Canada. Il y a quatre niveaux : information, veille, avis et alerte. Ils sont diffusés par la radio, la télévision, les alertes sans fil et Tsunami.gov."
+    },
+    {
+     "h": "5. Le piège",
+     "b": "En haute mer, la vague mesure moins d’un mètre, mais file à plus de 800 km/h. Un tsunami local peut arriver quelques minutes après sa formation. La première vague n’est pas forcément la plus grande, et l’inondation peut durer des heures, selon la NOAA."
+    },
+    {
+     "q": "Que mesure le capteur d’une station DART?",
+     "o": [
+      "La pression au fond de l’océan",
+      "La température de l’air",
+      "La vitesse du vent"
+     ],
+     "a": 0,
+     "w": "La pression, convertie en hauteur de la surface."
+    },
+    {
+     "q": "La première vague est-elle toujours la plus grande?",
+     "o": [
+      "Non, pas forcément",
+      "Oui, toujours",
+      "Seulement en haute mer"
+     ],
+     "a": 0,
+     "w": "La NOAA précise qu’elle peut ne pas être la plus grande."
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-wjc27",
+   "date": "2026-12-26",
+   "prio": 2,
+   "cat": "Sport",
+   "t": "Mondial junior : le Canada ouvre contre la Suisse après une préparation parfaite",
+   "s": "Match d’ouverture ce soir, à Edmonton",
+   "maj": "À jour : 26 déc. 2026 (avant le match d’ouverture)",
+   "pic": "pareto",
+   "src": [
+    "https://www.tsn.ca/world-juniors/article/canada-carries-momentum-into-wjc-after-perfect-pre-tournament-run/",
+    "https://dailyfaceoff.com/news/2027-world-juniors-pre-tournament-canada-beats-sweden-top-standouts-lawrence-genborg-dupont"
+   ],
+   "cards": [
+    {
+     "h": "Le calendrier",
+     "b": "Le tournoi se joue du 26 décembre au 5 janvier, à Edmonton et à Red Deer. Le Canada est dans le groupe B : Suisse le 26 (18 h HE, à TSN), Lettonie le 28, Norvège le 29 et Tchéquie le 31. Groupe A : Suède (championne en titre), Finlande, Allemagne, Slovaquie, États-Unis."
+    },
+    {
+     "h": "La préparation",
+     "b": "Selon TSN, le Canada a gagné ses trois matchs préparatoires : 4–3 contre la Finlande, puis deux victoires contre la Suède, dont 3–2 mardi. Ce soir-là, les buts sont de Tommy Lafrenière, Brady Martin et Mathis Preston, ces deux derniers en avantage numérique."
+    },
+    {
+     "h": "Les joueurs à suivre",
+     "b": "Le défenseur Landon DuPont, de Calgary, un candidat possible au premier choix du prochain repêchage de la LNH, a récolté trois passes en trois matchs. Daily Faceoff cite aussi le défenseur Daxon Rudolph et les centres Jack Nesbitt et Tynan Lawrence. L’entraîneur est Misha Donskov."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Le Canada a terminé troisième en 2026, à Minneapolis et St. Paul, et n’a pas gagné l’or depuis 2023. DuPont résume ainsi la force de l’équipe : Il dit à TSN, en substance, que la plus grande force de l’équipe est la façon dont elle défend."
+    },
+    {
+     "h": "La suite",
+     "b": "Le 2 janvier : match de relégation et quarts de finale. Le 4 janvier : demi-finales. Le 5 janvier : matchs pour les médailles, au Rogers Place d’Edmonton. Les résultats d’aujourd’hui ne sont pas encore connus au moment d’écrire cette leçon."
+    },
+    {
+     "q": "Contre qui le Canada ouvre-t-il le tournoi?",
+     "o": [
+      "La Suisse",
+      "La Suède",
+      "La Finlande"
+     ],
+     "a": 0,
+     "w": "Contre la Suisse, le 26 décembre à Edmonton."
+    },
+    {
+     "q": "Quand ont lieu les matchs pour les médailles?",
+     "o": [
+      "Le 5 janvier",
+      "Le 26 décembre",
+      "Le 28 décembre"
+     ],
+     "a": 0,
+     "w": "Le 5 janvier, au Rogers Place."
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-rougeole",
+   "date": "2026-12-26",
+   "prio": 2,
+   "cat": "Santé",
+   "t": "Rougeole à Bâle : 73 personnes en quarantaine après trois cas",
+   "s": "Comment fonctionne une quarantaine préventive",
+   "maj": "À jour : 26 déc. 2026 (bilan du 23 déc.)",
+   "pic": "loupe",
+   "src": [
+    "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
+    "https://www.swissinfo.ch/eng/prevention/basel-quarantines-73-people-over-measles-outbreak/92588670"
+   ],
+   "cards": [
+    {
+     "h": "Les faits",
+     "b": "Trois cas de rougeole ont été signalés à Bâle, en Suisse, le 15 décembre. Au 23 décembre, 73 personnes sont en quarantaine dans les deux demi-cantons de Bâle, dont neuf nourrissons de moins de six mois. Selon swissinfo, il n’y a pas de nouveau cas depuis, et les cas suspects vérifiés étaient surtout des grippes."
+    },
+    {
+     "h": "Le traçage",
+     "b": "Plus de 350 contacts ont été retrouvés : plus de 300 dans la région de Bâle, 17 en France, 12 en Allemagne et 22 ailleurs en Suisse, selon Al Jazeera. Seules les personnes non vaccinées ou qui n’ont jamais eu la maladie sont mises en quarantaine."
+    },
+    {
+     "h": "Qui est présumé protégé?",
+     "b": "Les personnes nées avant 1964 sont présumées immunisées, car la maladie circulait beaucoup. Les nourrissons sont inclus dans la quarantaine, car le vaccin est possible à partir de six mois, selon swissinfo."
+    },
+    {
+     "h": "Le contexte vaccinal",
+     "b": "En Suisse, le vaccin n’est pas obligatoire et la couverture est d’environ 90 %, selon Infovac. L’OMS estime qu’au moins 95 % de couverture avec deux doses est nécessaire pour arrêter la transmission, rapporte Al Jazeera."
+    },
+    {
+     "h": "Les consignes",
+     "b": "Les rassemblements des Fêtes sont possibles si tous les participants sont immunisés. Les parents de nourrissons non vaccinés doivent vérifier l’immunité des invités. En cas de symptômes : appeler avant de consulter et porter un masque FFP2. L’incubation peut durer jusqu’à 21 jours; prochain bilan en janvier."
+    },
+    {
+     "q": "Qui est mis en quarantaine à Bâle?",
+     "o": [
+      "Les contacts non vaccinés ou sans antécédent de rougeole",
+      "Tous les habitants",
+      "Seulement les enfants"
+     ],
+     "a": 0,
+     "w": "Seuls les contacts non immunisés."
+    },
+    {
+     "q": "Quelle couverture vaccinale l’OMS juge-t-elle nécessaire?",
+     "o": [
+      "Au moins 95 % avec deux doses",
+      "50 %",
+      "70 % avec une dose"
+     ],
+     "a": 0,
+     "w": "Au moins 95 % de couverture à deux doses."
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-restes",
+   "date": "2026-12-26",
+   "prio": 2,
+   "cat": "Cuisine",
+   "t": "Restes du réveillon : combien de temps les garder, et comment les réchauffer",
+   "s": "Les règles de Santé Canada et du gouvernement du Québec",
+   "maj": "Règles consultées en décembre 2026",
+   "pic": "jauge",
+   "src": [
+    "https://www.canada.ca/fr/sante-canada/services/conseils-generaux-salubrite/conseils-salubrite-restes-alimentaires.html",
+    "https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/preparation-aliments-cuisson-securitaires/cuisson-temperatures-internes/dinde-repas-fetes"
+   ],
+   "cards": [
+    {
+     "h": "La règle des deux heures",
+     "b": "Selon Santé Canada, il faut réfrigérer ou congeler les restes dans les deux heures, ou dans l’heure s’il fait chaud. Les aliments périssables laissés plus longtemps à la température ambiante sont à jeter. Ils se trouvent alors dans la « zone dangereuse », entre 4 °C et 60 °C."
+    },
+    {
+     "h": "Bien les ranger",
+     "b": "Répartis les aliments chauds dans plusieurs contenants propres et peu profonds. Laisse-les à découvert un court moment, jusqu’à ce que la vapeur disparaisse, puis couvre-les. Pour la dinde, désosse la viande et conserve-la dans de petits contenants, selon Québec.ca."
+    },
+    {
+     "h": "Combien de temps?",
+     "b": "Selon Québec.ca, la dinde cuite se garde de 3 à 4 jours au réfrigérateur sans sauce et de 1 à 2 jours avec sauce. Santé Canada donne 2 à 4 jours pour les restes en général. Le réfrigérateur doit être à 4 °C ou moins, et le congélateur à –18 °C ou moins."
+    },
+    {
+     "h": "Réchauffer",
+     "b": "Santé Canada demande d’atteindre une température interne de 74 °C (165 °F). Les sauces, soupes et jus de cuisson doivent bouillir à gros bouillons. Réchauffe seulement la quantité que tu vas manger, Un aliment décongelé se réchauffe et se mange tout de suite : on ne le recongèle pas."
+    },
+    {
+     "h": "La farce",
+     "b": "Québec.ca recommande de cuire la farce séparément de la volaille, de la réfrigérer et de ne l’ajouter à la dinde que juste avant la cuisson. Ne farcis pas l’oiseau la veille. Pour décongeler, utilise le réfrigérateur, l’eau froide (changée aux 30 minutes) ou le micro-ondes."
+    },
+    {
+     "q": "Dans quel délai faut-il réfrigérer les restes?",
+     "o": [
+      "Dans les deux heures",
+      "Dans les six heures",
+      "Le lendemain"
+     ],
+     "a": 0,
+     "w": "Dans les deux heures, ou une heure s’il fait chaud."
+    },
+    {
+     "q": "À quelle température interne réchauffer les restes?",
+     "o": [
+      "74 °C",
+      "50 °C",
+      "40 °C"
+     ],
+     "a": 0,
+     "w": "74 °C (165 °F), selon Santé Canada."
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-droitsvol",
+   "date": "2026-12-26",
+   "prio": 2,
+   "cat": "Voyage",
+   "t": "Vol annulé ou retardé au Canada : ce qui dépend de la cause de la perturbation",
+   "s": "Les trois catégories de l’Office des transports du Canada",
+   "maj": "Règles consultées en décembre 2026",
+   "pic": "loi",
+   "src": [
+    "https://otc-cta.gc.ca/fra/publication/guide-sur-types-et-categories-perturbations-vol",
+    "https://www.noovo.info/nouvelles/societe/article/interruption-de-vols-connaitre-ses-droits-en-tant-que-passagers/"
+   ],
+   "cards": [
+    {
+     "h": "Trois catégories",
+     "b": "Selon l’Office des transports du Canada, les droits dépendent de la cause : perturbation attribuable au transporteur, attribuable au transporteur mais nécessaire pour la sécurité, ou indépendante de sa volonté. Ce qu’on te doit varie selon la catégorie."
+    },
+    {
+     "h": "Dans le contrôle du transporteur",
+     "b": "Exemples : surréservation, regroupement de vols par manque de demande, horaires d’équipage, entretien planifié. Le transporteur doit informer, aider (repas, moyens de communication, hébergement de nuit au besoin), te réacheminer ou te rembourser, et verser une indemnité pour les inconvénients."
+    },
+    {
+     "h": "Nécessaire pour la sécurité",
+     "b": "Exemples : une panne mécanique trouvée hors entretien planifié, une ceinture de sécurité brisée avant le départ. Le transporteur informe, aide et te réachemine ou te rembourse, mais l’OTC ne mentionne pas d’indemnité dans cette catégorie."
+    },
+    {
+     "h": "Hors de son contrôle",
+     "b": "Exemples : météo violente, guerre, instructions du contrôle aérien, urgence médicale, grève chez un fournisseur de services essentiels. Le transporteur informe et te réachemine, ou te rembourse si c’est impossible dans un délai raisonnable."
+    },
+    {
+     "h": "Un cas récent",
+     "b": "En novembre 2026, un ordre d’immobilisation de la FAA a fait annuler environ 250 vols d’Air Canada, touchant 27 000 passagers. Selon Gabor Lukacs, cité par La Presse Canadienne, c’était une circonstance extraordinaire : pas d’obligation de rembourser hôtel et repas. Garde une trace écrite de tes échanges."
+    },
+    {
+     "q": "Qu’est-ce qui détermine tes droits en cas de perturbation?",
+     "o": [
+      "La cause de la perturbation",
+      "La couleur du billet",
+      "Le prix du billet seulement"
+     ],
+     "a": 0,
+     "w": "La catégorie de la cause : transporteur, sécurité ou hors contrôle."
+    },
+    {
+     "q": "La météo violente relève de quelle catégorie?",
+     "o": [
+      "Hors du contrôle du transporteur",
+      "Attribuable au transporteur",
+      "Aucune"
+     ],
+     "a": 0,
+     "w": "Elle figure parmi les exemples hors de son contrôle."
+    }
+   ]
+  },
+  {
+   "id": "d-20261226-boxing",
+   "date": "2026-12-26",
+   "prio": 2,
+   "cat": "Culture",
+   "t": "Boxing Day : d’où vient le nom du lendemain de Noël?",
+   "s": "Boîtes de dons, domestiques et saint Étienne",
+   "maj": "Tradition, 26 décembre",
+   "pic": "lune",
+   "src": [
+    "https://www.history.com/news/why-is-the-day-after-christmas-called-boxing-day",
+    "https://thecanadianencyclopedia.ca/fr/article/lapres-noel-boxing-day"
+   ],
+   "cards": [
+    {
+     "h": "Le 26 décembre",
+     "b": "C’est un jour férié appelé Boxing Day au Royaume-Uni et dans d’autres pays du Commonwealth, dont l’Australie, le Canada et la Nouvelle-Zélande. C’est aussi la fête de saint Étienne, premier martyr chrétien : l’Irlande appelle ce jour la Saint-Étienne."
+    },
+    {
+     "h": "Première théorie : les domestiques",
+     "b": "Des aristocrates offraient des « boîtes de Noël » (de petits cadeaux, de l’argent, des restes du repas) aux domestiques et aux employés qui avaient travaillé le 25. C’étaient en quelque sorte des primes des Fêtes."
+    },
+    {
+     "h": "Deuxième théorie : les troncs",
+     "b": "Les troncs placés dans les églises pendant l’Avent étaient ouverts le 26 décembre, et leur contenu servait à aider les pauvres. L’Encyclopédie canadienne ajoute que l’étymologie reste incertaine."
+    },
+    {
+     "h": "Les premières traces",
+     "b": "Selon History.com, la plus ancienne mention imprimée du terme dans l’Oxford English Dictionary date de 1833, et Charles Dickens le mentionne dans « Les Papiers posthumes du Club Pickwick » quatre ans plus tard."
+    },
+    {
+     "h": "Au Canada",
+     "b": "Selon L’Encyclopédie canadienne, le Canada en fait un jour férié depuis 1871 et le Code canadien du travail le reconnaît. Aujourd’hui, le jour est associé aux emplettes à rabais. À Terre-Neuve, le « mumming » (déguisements et visites de maison en maison) y est associé, et a repris vers 1970."
+    },
+    {
+     "q": "Que sont les « boîtes de Noël » de la première théorie?",
+     "o": [
+      "Des cadeaux offerts aux domestiques",
+      "Des boîtes de chocolats",
+      "Des boîtes aux lettres"
+     ],
+     "a": 0,
+     "w": "De petits cadeaux, de l’argent et des restes offerts aux domestiques."
+    },
+    {
+     "q": "Quel saint fête-t-on le 26 décembre?",
+     "o": [
+      "Saint Étienne",
+      "Saint Nicolas",
+      "Saint Jean"
+     ],
+     "a": 0,
+     "w": "Saint Étienne, premier martyr chrétien."
     }
    ]
   }
