@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "lessons": [
   {
    "id": "d-20261212-eisenkot",
@@ -8544,6 +8544,572 @@
      ],
      "a": 0,
      "w": "Saint Étienne, premier martyr chrétien."
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-iss",
+   "date": "2026-12-27",
+   "prio": 3,
+   "cat": "Techno",
+   "t": "Station spatiale : une sortie de 6 h 20 pour réparer le refroidissement, avec l’astronaute canadien Joshua Kutryk",
+   "s": "Une boucle de refroidissement externe est tombée en panne le 21 décembre",
+   "maj": "À jour : 27 déc. 2026 (sortie du 24 déc.)",
+   "pic": "jauge",
+   "src": [
+    "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+    "https://aa.com.tr/en/science-technology/nasa-plans-second-spacewalk-after-christmas-eve-repairs-fall-short/4170804"
+   ],
+   "cards": [
+    {
+     "h": "La panne",
+     "b": "Selon l’agence Anadolu, une des deux boucles de refroidissement externes de la Station spatiale internationale s’est arrêtée de façon inattendue lundi 21 décembre. La seconde boucle fonctionne normalement. Réparer la première redonnerait à la station une capacité de secours. La NASA dit que l’équipage est en sécurité."
+    },
+    {
+     "h": "La sortie",
+     "b": "Le 24 décembre, l’astronaute de la NASA Anil Menon et l’astronaute de l’Agence spatiale canadienne Joshua Kutryk ont passé 6 heures 20 minutes à l’extérieur, jusqu’à 13 h 42 (heure de l’Est)."
+    },
+    {
+     "h": "Ce qu’ils ont fait",
+     "b": "Ils ont retiré deux des quatre conduites de fluide à raccord rapide du module de pompe défaillant. Elles transportent de l’ammoniac. Ils ont aussi débranché trois des cinq connecteurs électriques, desserré des boulons sur les modules de pompe défaillant et de rechange, et déplacé une barre de préhension."
+    },
+    {
+     "h": "Le blocage",
+     "b": "Un dispositif de positionnement coincé, une bride qui devait être retirée avant le quatrième raccord, a empêché de finir. Les astronautes n’ont pas tenté de retirer ce raccord. Les équipes au sol utilisent leurs photos pour préparer la prochaine tentative."
+    },
+    {
+     "h": "La suite",
+     "b": "Il reste à retirer les deux derniers raccords pour remplacer le module par la pièce de rechange. Selon Anadolu, les travaux pourraient reprendre dès dimanche 27 décembre à 7 h 30 (heure de l’Est), avec une sortie supplémentaire possible. La NASA dit réévaluer les dates."
+    },
+    {
+     "q": "Que transportent les conduites débranchées?",
+     "o": [
+      "De l’ammoniac",
+      "De l’oxygène",
+      "De l’eau potable"
+     ],
+     "a": 0,
+     "w": "Les conduites à raccord rapide transportent de l’ammoniac."
+    },
+    {
+     "q": "Combien de temps a duré la sortie?",
+     "o": [
+      "6 h 20",
+      "2 h 10",
+      "12 h"
+     ],
+     "a": 0,
+     "w": "Six heures et vingt minutes, selon la NASA."
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-douane",
+   "date": "2026-12-27",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Corée du Sud : un piratage soupçonné d’utiliser l’IA expose les données de 860 000 voyageurs",
+   "s": "Le service des douanes a annoncé la fuite le 25 décembre",
+   "maj": "À jour : 27 déc. 2026",
+   "pic": "cadenas",
+   "src": [
+    "https://scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+    "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le service des douanes sud-coréen (Korea Customs Service) a annoncé vendredi 25 décembre qu’un piratage soupçonné d’être mené avec l’aide de l’IA avait touché le système de déclaration en ligne des voyageurs. L’estimation est d’environ 860 000 personnes. Reuters a diffusé l’information."
+    },
+    {
+     "h": "Les données en jeu",
+     "b": "Selon SCMP, il s’agit possiblement de noms, de dates de naissance et de numéros de passeport partiels. Selon The Next Web, seuls les trois premiers caractères du numéro de passeport auraient fuité, le reste étant masqué. Des déclarations en douane et le nombre de proches voyageant ensemble sont aussi cités. Les données remonteraient jusqu’à 2021."
+    },
+    {
+     "h": "La chronologie",
+     "b": "Selon les douanes, un accès anormal a été détecté mardi 22 décembre. Selon The Next Web, il s’agissait d’un accès extérieur rapide et automatisé, repéré vers 17 h. L’accès a été bloqué aussitôt. Des avis ont été envoyés aux personnes concernées, selon cette source."
+    },
+    {
+     "h": "Pourquoi l’IA?",
+     "b": "L’agence juge que l’attaque est probablement assistée par l’IA, mais n’a pas expliqué pourquoi, ni nommé de suspect. On ignore encore comment les pirates sont entrés et combien de personnes sont réellement touchées. L’enquête est en cours, avec l’aide de l’agence de renseignement nationale et de l’agence de cybersécurité KISA."
+    },
+    {
+     "h": "Une série noire",
+     "b": "SCMP relie cet incident à une vague récente de cyberattaques contre des banques et des entreprises financières, l’entreprise d’électricité d’État (KEPCO, vue hier) et le ministère de la Justice. Retiens que « soupçonné d’IA » est l’hypothèse des autorités, pas une conclusion vérifiée."
+    },
+    {
+     "q": "Combien de personnes sont touchées, selon l’estimation?",
+     "o": [
+      "Environ 860 000",
+      "Environ 8 600",
+      "Plus de 50 millions"
+     ],
+     "a": 0,
+     "w": "L’estimation est d’environ 860 000 voyageurs."
+    },
+    {
+     "q": "Pourquoi faut-il rester prudent sur « piratage par IA »?",
+     "o": [
+      "Les autorités n’ont pas expliqué ce soupçon",
+      "L’IA ne peut pas pirater",
+      "Il n’y a eu aucune fuite"
+     ],
+     "a": 0,
+     "w": "L’agence n’a pas donné la raison de ce soupçon."
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-puces",
+   "date": "2026-12-27",
+   "prio": 3,
+   "cat": "Techno",
+   "t": "Puces d’IA : Trump dit qu’il signera la loi qui resserre les exportations vers la Chine",
+   "s": "L’Export Controls Modernization Act, adopté à l’unanimité",
+   "maj": "À jour : 27 déc. 2026 (pas encore signée au moment de lire les sources)",
+   "pic": "hash",
+   "src": [
+    "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+    "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"
+   ],
+   "cards": [
+    {
+     "h": "Le projet de loi",
+     "b": "Le Congrès américain a adopté à l’unanimité l’Export Controls Modernization Act : le Sénat dimanche, puis la Chambre lundi, par 331 voix contre 0, selon SiliconANGLE. Trump a reçu le texte lundi et a jusqu’au 1er janvier pour le signer ou y opposer son veto. Il dit à NBC qu’il le signera."
+    },
+    {
+     "h": "Ce qu’il exige",
+     "b": "Selon Al Jazeera, les fabricants devront fixer un mécanisme de suivi aux puces les plus avancées et vérifier leur emplacement, et les exportateurs devront rapporter les détournements. Les amendes passent de 300 000 à 1,2 M$ et le délai de poursuite double, à 10 ans."
+    },
+    {
+     "h": "Le nuage et les machines",
+     "b": "Selon SiliconANGLE, l’accès de certains fournisseurs infonuagiques étrangers aux cartes graphiques dépendrait d’une approbation du gouvernement américain. Le texte restreint aussi l’exportation de machines de lithographie avancées. Al Jazeera ajoute que les fabricants d’équipement, y compris à l’étranger, devront s’aligner."
+    },
+    {
+     "h": "Les réactions",
+     "b": "Pékin demande à Trump de ne pas signer et promet des « contre-mesures résolues ». Selon Reuters, cité par SiliconANGLE, elle pourrait imposer de larges restrictions sur les terres rares. Le Japon et les Pays-Bas ont émis des objections. L’Association de l’industrie des semi-conducteurs parle de « législation extrême »."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Mercredi 23 décembre, Washington et Pékin ont convenu de prolonger de six mois leur trêve commerciale, selon Al Jazeera. Des élus disent que la loi vise Nvidia. Les sources lues ne confirmaient pas encore la signature : vérifie la suite avant de répéter qu’elle est en vigueur."
+    },
+    {
+     "q": "Jusqu’à quand Trump peut-il signer ou opposer son veto?",
+     "o": [
+      "Jusqu’au 1er janvier",
+      "Jusqu’au 1er mars",
+      "Il n’y a pas de délai"
+     ],
+     "a": 0,
+     "w": "La date limite est le 1er janvier, selon Al Jazeera."
+    },
+    {
+     "q": "Comment le Congrès a-t-il adopté la loi?",
+     "o": [
+      "À l’unanimité",
+      "De justesse",
+      "Par décret"
+     ],
+     "a": 0,
+     "w": "Elle a été adoptée à l’unanimité, selon les sources."
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-beagle",
+   "date": "2026-12-27",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "27 décembre 1831 : le HMS Beagle appareille avec Charles Darwin",
+   "s": "Cinq ans de voyage autour du monde",
+   "maj": "Anniversaire, 27 décembre",
+   "pic": "hemi",
+   "src": [
+    "https://www.history.com/this-day-in-history/december-27/hms-beagle-departs-england",
+    "https://www.smithsonianmag.com/smart-news/on-this-day-in-1831-charles-darwin-embarked-on-a-journey-that-led-to-his-groundbreaking-theory-of-evolution-by-natural-selection-180985740/"
+   ],
+   "cards": [
+    {
+     "h": "Le départ",
+     "b": "Le 27 décembre 1831, le HMS Beagle, un brick à dix canons, quitte l’Angleterre pour une expédition de cartographie des océans Atlantique Sud et Pacifique. History.com situe le départ à Plymouth, Smithsonian à Devonport. Le navire avait été repoussé deux fois par de forts vents du sud-ouest."
+    },
+    {
+     "h": "Le capitaine",
+     "b": "Il est commandé par le lieutenant Robert FitzRoy, le nouveau capitaine du navire, selon le Smithsonian."
+    },
+    {
+     "h": "Le naturaliste",
+     "b": "Charles Darwin a 22 ans et vient de terminer ses études à Christ’s College, à Cambridge. Il embarque comme « gentleman naturaliste ». Selon History.com, il acquerra une connaissance approfondie de la flore, de la faune et de la géologie de nombreuses régions."
+    },
+    {
+     "h": "Le parcours",
+     "b": "Le voyage dure environ cinq ans. Le Beagle atteint les îles Galápagos en septembre 1835, puis rentre en Angleterre en octobre 1836. Selon History.com, le périple passe aussi par la Nouvelle-Zélande."
+    },
+    {
+     "h": "L’après",
+     "b": "Selon le Smithsonian, il faudra encore 23 ans après le retour pour que Darwin élabore pleinement sa théorie dans « De l’origine des espèces ». History.com donne 1859 comme année de publication."
+    },
+    {
+     "q": "Quel âge Darwin a-t-il à l’appareillage?",
+     "o": [
+      "22 ans",
+      "45 ans",
+      "60 ans"
+     ],
+     "a": 0,
+     "w": "Il a 22 ans, selon le Smithsonian."
+    },
+    {
+     "q": "Quand le Beagle atteint-il les Galápagos?",
+     "o": [
+      "En septembre 1835",
+      "En 1831",
+      "En 1859"
+     ],
+     "a": 0,
+     "w": "En septembre 1835."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261227-beagle.jpg",
+     "c": "Aquarelle : Owen Stanley · Domaine public · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-refroidissement",
+   "date": "2026-12-27",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment la Station spatiale se refroidit : boucles d’eau, boucles d’ammoniac et radiateurs",
+   "s": "Pourquoi une pompe en panne est un gros problème",
+   "maj": "À jour : 27 déc. 2026 (document NASA d’époque, voir la dernière carte)",
+   "pic": "jauge",
+   "src": [
+    "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf",
+    "https://www.space.com/21059-space-station-cooling-system-explained-infographic.html"
+   ],
+   "cards": [
+    {
+     "h": "Le problème",
+     "b": "La chaleur produite par les équipements et les astronautes doit être évacuée vers l’espace. Selon NASA, la station y arrive avec des fluides pompés en circuit fermé, qui transportent la chaleur jusqu’à des radiateurs."
+    },
+    {
+     "h": "À l’intérieur : l’eau",
+     "b": "Des boucles d’eau recueillent la chaleur des modules. NASA en décrit deux : une à basse température (environ 4 °C) et une à température moyenne (environ 17 °C). L’eau est efficace pour transporter la chaleur et sans danger dans un module habité."
+    },
+    {
+     "h": "Le passage à l’ammoniac",
+     "b": "Des échangeurs de chaleur transfèrent la chaleur de l’eau à l’ammoniac. Ils sont installés à l’extérieur des modules pressurisés, à cause de la toxicité de l’ammoniac. Celui-ci a une grande capacité thermique et ne gèle qu’à environ –77 °C."
+    },
+    {
+     "h": "Deux boucles externes",
+     "b": "Deux boucles d’ammoniac indépendantes, A et B, refroidissent aussi du matériel de distribution d’électricité. Chacune a un module de pompe et un radiateur. La séparation fait qu’une panne ne coupe pas tout, mais la capacité baisse. Les radiateurs libèrent la chaleur vers l’espace."
+    },
+    {
+     "h": "Les limites de cette leçon",
+     "b": "Le document NASA date de l’assemblage de la station : des détails ont pu changer. Il sert ici à comprendre le principe. Space.com rappelle qu’une pompe à ammoniac est déjà tombée en panne en 2010 et a été remplacée lors de sorties dans l’espace."
+    },
+    {
+     "q": "Pourquoi les échangeurs sont-ils à l’extérieur des modules habités?",
+     "o": [
+      "L’ammoniac est toxique",
+      "Il manque de place",
+      "Ils sont trop chauds"
+     ],
+     "a": 0,
+     "w": "À cause de la toxicité de l’ammoniac."
+    },
+    {
+     "q": "Combien de boucles externes d’ammoniac la station a-t-elle?",
+     "o": [
+      "Deux",
+      "Une",
+      "Dix"
+     ],
+     "a": 0,
+     "w": "Deux boucles indépendantes, A et B."
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-pneus",
+   "date": "2026-12-27",
+   "prio": 2,
+   "cat": "Auto",
+   "t": "Pression des pneus par grand froid : comment la vérifier, et pourquoi",
+   "s": "Le froid fait baisser la pression sans que ça paraisse",
+   "maj": "Conseils de CAA-Québec et de Transports Canada",
+   "pic": "jauge",
+   "src": [
+    "https://www.caaquebec.com/fr/conseils/entretenir-un-vehicule/tout-savoir-sur-la-pression-des-pneus",
+    "https://tc.canada.ca/fr/transport-routier/securite-vehicules-automobiles/gonflage-pneus"
+   ],
+   "cards": [
+    {
+     "h": "Où trouver la bonne pression",
+     "b": "Dans le manuel du propriétaire, ou sur une étiquette dans l’encadrement de la portière, près du bouchon du réservoir ou dans la boîte à gants, selon CAA-Québec et Transports Canada. Transports Canada précise de vérifier aussi le pneu de rechange."
+    },
+    {
+     "h": "Vérifier à froid",
+     "b": "Selon Transports Canada, un pneu est froid si le véhicule est immobile depuis au moins 3 heures ou a roulé moins de 2 km. CAA-Québec conseille de vérifier le matin, avec un manomètre fiable, au moins une fois par mois. Un manomètre de poche est généralement plus précis que celui des pompes de stations-service."
+    },
+    {
+     "h": "L’effet du froid",
+     "b": "Selon CAA-Québec, une baisse de 6 °C fait perdre environ 1 lb/po² (PSI). Transports Canada donne environ 7 kPa (1 lb/po²) pour chaque baisse de 5 °C. Exemple de CAA-Québec : un pneu gonflé à 10 °C peut perdre 5 lb/po² à –20 °C."
+    },
+    {
+     "h": "La perte naturelle",
+     "b": "Même sans froid, un pneu perd environ 14 kPa (2 lb/po²) par mois, par perméabilité, selon Transports Canada. Un sous-gonflage jusqu’à 20 % peut passer inaperçu à l’œil."
+    },
+    {
+     "h": "Pourquoi ça compte",
+     "b": "Sous-gonflé, un pneu allonge la distance de freinage, nuit à la tenue de route, augmente la consommation et l’usure et accroît le risque d’éclatement. Selon Transports Canada, un seul pneu à 56 kPa (8 lb/po²) sous la norme peut perdre 15 000 km de durée de vie."
+    },
+    {
+     "q": "Dans quel état doit être le pneu pour mesurer sa pression?",
+     "o": [
+      "Froid",
+      "Après une longue route",
+      "Chaud"
+     ],
+     "a": 0,
+     "w": "À froid, par exemple le matin."
+    },
+    {
+     "q": "À quelle fréquence vérifier la pression?",
+     "o": [
+      "Au moins une fois par mois",
+      "Une fois par an",
+      "Seulement avant un long voyage"
+     ],
+     "a": 0,
+     "w": "Au moins une fois par mois."
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-elnino",
+   "date": "2026-12-27",
+   "prio": 2,
+   "cat": "Science",
+   "t": "El Niño : ce que c’est, et pourquoi on en parle dans les nouvelles du Pérou et du Congo",
+   "s": "Un réchauffement du Pacifique qui change la météo mondiale",
+   "maj": "Notions de NOAA et de NASA",
+   "pic": "soleil",
+   "src": [
+    "https://www.noaa.gov/understanding-el-nino",
+    "https://science.nasa.gov/earth/explore/el-nino/"
+   ],
+   "cards": [
+    {
+     "h": "Définition",
+     "b": "El Niño est la phase chaude de l’ENSO (oscillation australe El Niño) : un réchauffement des eaux de surface du centre et de l’est du Pacifique tropical. Son pendant froid s’appelle La Niña. Selon NOAA, il revient en moyenne tous les 2 à 7 ans et dure en général de 9 à 12 mois."
+    },
+    {
+     "h": "Comment ça se forme",
+     "b": "Les alizés faiblissent, et l’eau chaude se déplace de l’ouest du Pacifique vers l’est. Selon NASA, cela réduit la remontée d’eaux profondes froides et riches en nutriments. L’atmosphère réagit : la circulation et le courant-jet changent. Ce qui déclenche le phénomène reste inconnu."
+    },
+    {
+     "h": "Comment on le déclare",
+     "b": "NOAA surveille la zone Niño 3.4 : l’eau doit y rester au moins 0,5 °C plus chaude que la normale, de façon persistante, avec une réaction de l’atmosphère. NASA donne 2,0 °C de plus en 2023-2024 et plus de 2,5 °C en 1997-1998 et 2015-2016."
+    },
+    {
+     "h": "Les effets",
+     "b": "Selon NOAA, des précipitations records touchent souvent le Pérou, le Chili et l’Équateur, tandis que des sécheresses peuvent frapper l’Australie, l’Indonésie et l’Asie du Sud. NASA précise qu’El Niño n’est pas causé par les changements climatiques, mais produit souvent des années parmi les plus chaudes."
+    },
+    {
+     "h": "Dans l’actualité",
+     "b": "Les reportages décrivent l’El Niño actuel comme le plus intense jamais enregistré. Au Pérou, les autorités le lient aux glissements de terrain. À Kinshasa, le gouvernement avait prévenu qu’il toucherait la ville, selon Al Jazeera. Un phénomène naturel ne fait pas tout : le drainage et l’urbanisation comptent aussi."
+    },
+    {
+     "q": "Que signifie « El Niño »?",
+     "o": [
+      "Un réchauffement des eaux du Pacifique tropical",
+      "Un refroidissement du Pacifique",
+      "Un cyclone"
+     ],
+     "a": 0,
+     "w": "C’est la phase chaude de l’ENSO."
+    },
+    {
+     "q": "Tous les combien d’années revient-il, en moyenne?",
+     "o": [
+      "2 à 7 ans",
+      "Tous les ans",
+      "Tous les 50 ans"
+     ],
+     "a": 0,
+     "w": "Environ tous les 2 à 7 ans, selon NOAA et NASA."
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-reer",
+   "date": "2026-12-27",
+   "prio": 2,
+   "cat": "Argent",
+   "t": "REER : date limite le 1er mars 2027, plafond de 33 810 $ pour 2026",
+   "s": "Et ce qui se joue avant le 31 décembre",
+   "maj": "Dates de l’ARC consultées en décembre 2026",
+   "pic": "pareto",
+   "src": [
+    "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/dates-importantes-reer-reei-reep.html",
+    "https://www.fidelity.ca/fr/insights/articles/rrsp-contribution-limit/"
+   ],
+   "cards": [
+    {
+     "h": "La date limite",
+     "b": "Selon l’Agence du revenu du Canada, les cotisations à un REER qui comptent pour l’année d’imposition 2026 peuvent être versées jusqu’au 1er mars 2027. Fidelity note que l’ARC peut déplacer cette date si le 60e jour de l’année tombe un jour de fin de semaine."
+    },
+    {
+     "h": "Le plafond",
+     "b": "Selon Fidelity, le plafond de 2026 est de 33 810 $ ou 18 % du revenu gagné de l’année précédente, selon le moindre des deux. Celui de 2025 était de 32 490 $. Ton montant exact figure sur ton avis de cotisation ou dans Mon dossier de l’ARC."
+    },
+    {
+     "h": "Les droits inutilisés",
+     "b": "Selon Fidelity, les droits de cotisation inutilisés se reportent indéfiniment et s’ajoutent au plafond de l’année en cours. Ils sont mis à jour une fois par an, quand tu produis ta déclaration de revenus."
+    },
+    {
+     "h": "Le dépassement",
+     "b": "Un excédent cumulatif de 2 000 $ est toléré, mais seulement à partir de 19 ans. Au-delà, une pénalité de 1 % par mois s’applique sur l’excédent, selon Fidelity."
+    },
+    {
+     "h": "Avant le 31 décembre",
+     "b": "Selon l’ARC, le 31 décembre 2026 est la date limite pour ouvrir un REEI, cotiser et demander les subventions pour 2026. C’est aussi la date pour les cotisations de 2026 au CELIAPP. Vérifie ton cas dans les règles de l’ARC avant d’agir."
+    },
+    {
+     "q": "Quelle est la date limite des cotisations REER pour 2026?",
+     "o": [
+      "Le 1er mars 2027",
+      "Le 31 décembre 2026",
+      "Le 30 avril 2027"
+     ],
+     "a": 0,
+     "w": "Le 1er mars 2027."
+    },
+    {
+     "q": "Que se passe-t-il avec les droits de cotisation inutilisés?",
+     "o": [
+      "Ils se reportent indéfiniment",
+      "Ils disparaissent",
+      "Ils expirent après 5 ans"
+     ],
+     "a": 0,
+     "w": "Ils se reportent indéfiniment, selon Fidelity."
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-pannes",
+   "date": "2026-12-27",
+   "prio": 2,
+   "cat": "Québec",
+   "t": "Panne de courant : les consignes du gouvernement et d’Hydro-Québec",
+   "s": "Le 24 décembre, jusqu’à environ 59 600 adresses étaient sans électricité",
+   "maj": "À jour : 27 déc. 2026 (panne du 24 déc.)",
+   "pic": "courbe",
+   "src": [
+    "https://www.quebec.ca/securite-situations-urgence/urgences-sinistres-risques-naturels/quoi-faire-avant-pendant-apres-urgence-sinistre/panne-courant",
+    "https://pannes.hydroquebec.com/pannes/en-cas-de-panne/pendant-une-panne.html"
+   ],
+   "cards": [
+    {
+     "h": "Le 24 décembre",
+     "b": "Selon Noovo, de la pluie et de forts vents ont causé des pannes à la veille de Noël : environ 59 600 adresses privées étaient sans courant vers 12 h 20, et environ 44 700 vers 15 h. La page ne nomme pas de régions."
+    },
+    {
+     "h": "Les aliments",
+     "b": "Selon Québec.ca, les aliments restent froids environ 4 à 6 heures dans le réfrigérateur, et un congélateur plein en bon état conserve les aliments jusqu’à 48 heures. Hydro-Québec parle de 24 à 36 heures pour un congélateur plein. Garde les portes fermées. Après plus de 6 heures, vérifie la qualité des aliments."
+    },
+    {
+     "h": "Le monoxyde de carbone",
+     "b": "Les génératrices, chauffages à combustible et barbecues ne s’utilisent qu’à l’extérieur : à l’intérieur, ils dégagent du monoxyde de carbone. Si un détecteur sonne, sors, appelle le 911 et attends l’autorisation d’un pompier avant de rentrer, selon Québec.ca."
+    },
+    {
+     "h": "Les génératrices",
+     "b": "Selon Québec.ca, éteins-la une heure toutes les huit heures et laisse-la refroidir avant de la remplir. Place-la loin des portes et fenêtres, avec des rallonges approuvées CSA. Hydro-Québec précise qu’une génératrice doit être installée par un maître électricien."
+    },
+    {
+     "h": "Les appareils",
+     "b": "Selon Hydro-Québec, éteins les appareils qui fonctionnaient (cuisinière, sécheuse, chauffage d’appoint) et débranche l’électronique pour éviter une surtension au retour du courant. Baisse les thermostats et évite l’eau chaude. Pour signaler une panne : 1 800 790-2424."
+    },
+    {
+     "q": "Quelle est la règle d’or pour une génératrice?",
+     "o": [
+      "L’utiliser seulement à l’extérieur",
+      "L’installer dans le garage",
+      "L’utiliser près d’une fenêtre"
+     ],
+     "a": 0,
+     "w": "Elle dégage du monoxyde de carbone."
+    },
+    {
+     "q": "Que faire des portes du réfrigérateur et du congélateur?",
+     "o": [
+      "Les garder fermées",
+      "Les ouvrir souvent",
+      "Les débrancher"
+     ],
+     "a": 0,
+     "w": "Les garder fermées pour conserver le froid."
+    }
+   ]
+  },
+  {
+   "id": "d-20261227-kinshasa",
+   "date": "2026-12-27",
+   "prio": 2,
+   "cat": "Monde",
+   "t": "Kinshasa : au moins 115 morts dans des inondations",
+   "s": "Plus de 5 600 ménages touchés",
+   "maj": "À jour : 27 déc. 2026 (bilan du 24 déc.)",
+   "pic": "courbe",
+   "src": [
+    "https://aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+    "https://www.wsbtv.com/news/world/authorities-congo/MZIA2XHLME6HLPXW6PEKHJGTH4/"
+   ],
+   "cards": [
+    {
+     "h": "Le bilan",
+     "b": "Selon les autorités locales, au moins 115 personnes sont mortes à Kinshasa, la capitale de la République démocratique du Congo, après des jours de pluies. Un rapport du ministère de la Santé fait état de 81 décès mercredi et jeudi, et de 34 lundi et mardi. Douze personnes sont portées disparues."
+    },
+    {
+     "h": "Les dégâts",
+     "b": "Au moins 5 600 ménages sont touchés. Selon Al Jazeera, au moins dix établissements de santé ont été endommagés, ainsi que des infrastructures d’assainissement comme les puits et les latrines. Les inondations ont commencé lundi et se sont poursuivies jusqu’à jeudi 24 décembre."
+    },
+    {
+     "h": "Les causes",
+     "b": "De fortes pluies et un drainage urbain déficient ont fait déborder la rivière Ndjili et un affluent. L’urbanisation rapide pousse des gens à s’installer le long des berges. Le gouverneur Daniel Bumba cite « l’effondrement de murs, des glissements de terrain et le débordement des rivières »."
+    },
+    {
+     "h": "La réaction",
+     "b": "Le drapeau national sera en berne, selon l’AP. Selon Al Jazeera, le président a demandé la mise sur pied d’un groupe de travail pour nettoyer et préparer la ville. Le service météorologique national prévient que de fortes pluies pourraient durer au moins jusqu’en février."
+    },
+    {
+     "h": "Un drame qui se répète",
+     "b": "Au moins 120 personnes sont mortes dans des inondations semblables en décembre 2022, et environ 30 en avril 2025. Kinshasa compte près de 17 millions d’habitants. Selon Al Jazeera, le gouvernement avait prévenu que l’El Niño de cette année toucherait la ville."
+    },
+    {
+     "q": "Combien de morts au moins, selon les autorités?",
+     "o": [
+      "115",
+      "15",
+      "1 150"
+     ],
+     "a": 0,
+     "w": "Au moins 115 morts."
+    },
+    {
+     "q": "Quelle rivière a débordé?",
+     "o": [
+      "La Ndjili",
+      "Le Saint-Laurent",
+      "Le Nil"
+     ],
+     "a": 0,
+     "w": "La rivière Ndjili et un affluent."
     }
    ]
   }
