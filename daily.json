@@ -1,1129 +1,6 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "lessons": [
-  {
-   "id": "d-20261212-eisenkot",
-   "date": "2026-12-12",
-   "prio": 3,
-   "cat": "Actualité",
-   "t": "Israël : Gadi Eisenkot devient premier ministre",
-   "s": "58 voix contre 50 à la Knesset",
-   "maj": "À jour : 12 déc. 2026",
-   "pic": "votes",
-   "src": [
-    "https://ynetnews.com/article/sy9fswug7e",
-    "https://www.ctvnews.ca/world/article/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
-   ],
-   "cards": [
-    {
-     "big": "58–50",
-     "b": "Jeudi soir (10 déc.), la Knesset a voté la confiance au gouvernement de Gadi Eisenkot, son parti s’appelle Yashar. Il devient le 15e premier ministre d’Israël."
-    },
-    {
-     "h": "La fin d’une ère",
-     "b": "Le vote met fin au dernier mandat de Benjamin Netanyahu, commencé à la fin de 2022. C’est le 38e gouvernement du pays."
-    },
-    {
-     "h": "Ses engagements",
-     "b": "Eisenkot promet une loi sur le service militaire, une commission d’enquête d’État sur l’attaque du 7 octobre et un gouvernement d’unité nationale."
-    },
-    {
-     "h": "La critique",
-     "b": "Netanyahu affirme que le nouveau gouvernement dépend des votes de partis arabes. C’est son affirmation, pas un fait établi par les sources consultées."
-    },
-    {
-     "h": "À surveiller",
-     "b": "La composition précise de la coalition et la suite de la politique envers Gaza et l’Iran. Les sources lues ne détaillent pas encore ces points."
-    },
-    {
-     "q": "Quel a été le résultat du vote de confiance à la Knesset?",
-     "o": [
-      "58 contre 50",
-      "61 contre 59",
-      "70 contre 30"
-     ],
-     "a": 0,
-     "w": "58 voix pour, 50 contre, jeudi 10 décembre."
-    },
-    {
-     "q": "Quel engagement Eisenkot a-t-il pris?",
-     "o": [
-      "Dissoudre l’armée",
-      "Une commission d’enquête d’État sur le 7 octobre",
-      "Quitter l’ONU"
-     ],
-     "a": 1,
-     "w": "Il promet une commission d’enquête d’État sur l’attaque du 7 octobre."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261212-eisenkot.jpg",
-     "c": "Photo : ChrisYunker · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261212-nvidia",
-   "date": "2026-12-12",
-   "prio": 3,
-   "cat": "Techno",
-   "t": "Nvidia change sa façon de vendre ses puces à l’étranger",
-   "s": "Fin des ventes aux fournisseurs infonuagiques régionaux",
-   "maj": "À jour : 12 déc. 2026",
-   "pic": "hash",
-   "src": [
-    "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/"
-   ],
-   "cards": [
-    {
-     "h": "L’annonce",
-     "b": "Le 10 décembre, le PDG Jensen Huang a dit à un comité du Congrès (à huis clos) que Nvidia cessera de vendre des puces aux fournisseurs infonuagiques régionaux hors des États-Unis."
-    },
-    {
-     "h": "Le nouveau modèle",
-     "b": "Nvidia fournira plutôt des systèmes complets, et elle en restera propriétaire pendant toute leur vie utile. L’objectif affiché : empêcher le détournement des puces."
-    },
-    {
-     "h": "Le contexte",
-     "b": "Mardi, la justice américaine a accusé un homme d’affaires chinois, Shuwei Shao, d’avoir fait passer des serveurs Nvidia en Chine via Megaspeed, à Singapour. Megaspeed elle-même n’est pas accusée."
-    },
-    {
-     "h": "Pourquoi c’est important",
-     "b": "Les États-Unis limitent l’export de puces d’IA avancées vers la Chine. Contrôler le matériel jusqu’au bout, c’est fermer la porte à la contrebande, mais ça change aussi le modèle d’affaires de Nvidia."
-    },
-    {
-     "q": "Que fera Nvidia au lieu de vendre des puces à ces fournisseurs?",
-     "o": [
-      "Les louer à la minute seulement",
-      "Fournir des systèmes complets dont elle reste propriétaire",
-      "Arrêter de vendre à l’étranger"
-     ],
-     "a": 1,
-     "w": "Des systèmes intégrés qu’elle garde en propriété pendant leur vie utile."
-    },
-    {
-     "q": "Pourquoi ce changement?",
-     "o": [
-      "Pour baisser les prix",
-      "Pour empêcher le détournement des puces",
-      "Pour réduire la consommation d’énergie"
-     ],
-     "a": 1,
-     "w": "L’objectif affiché est d’arrêter le détournement vers des pays visés par les restrictions."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261212-nvidia.jpg",
-     "c": "Photo : FritzchensFritz · CC0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261212-hokkaido",
-   "date": "2026-12-12",
-   "prio": 2,
-   "cat": "Monde",
-   "t": "Le Japon déploie un missile hypersonique près des îles Kouriles",
-   "s": "Russie et Chine protestent",
-   "maj": "À jour : 12 déc. 2026",
-   "pic": "hemi",
-   "src": [
-    "https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands",
-    "https://www.nationthailand.com/news/40074461"
-   ],
-   "cards": [
-    {
-     "h": "Le déploiement",
-     "b": "Le Japon a déployé son missile Type 25 (projectile planeur à hypervitesse) au camp Kamifurano, au centre de Hokkaido. Une nouvelle unité de 90 personnes le soutient."
-    },
-    {
-     "h": "Pourquoi ça irrite Moscou",
-     "b": "Le site est à environ 200 km de Kounachir, une île contrôlée par la Russie et revendiquée par le Japon. Moscou parle d’une menace directe et promet des « contre-mesures »."
-    },
-    {
-     "h": "Le point de vue japonais",
-     "b": "Tokyo parle d’une capacité de contre-frappe, un minimum de légitime défense, dans une politique « exclusivement défensive »."
-    },
-    {
-     "h": "La suite",
-     "b": "C’est le deuxième déploiement, après le camp Fuji en mars 2026. Un troisième est prévu à Ebino d’ici mars 2027. La Chine critique aussi."
-    },
-    {
-     "q": "Où le missile a-t-il été déployé?",
-     "o": [
-      "Okinawa",
-      "Hokkaido",
-      "Kyushu"
-     ],
-     "a": 1,
-     "w": "Au camp Kamifurano, dans le centre de Hokkaido."
-    },
-    {
-     "q": "Pourquoi la Russie proteste-t-elle?",
-     "o": [
-      "Le site est tout près d’une île qu’elle contrôle",
-      "Le Japon a testé une bombe nucléaire",
-      "Le missile a survolé son territoire"
-     ],
-     "a": 0,
-     "w": "Le site est à environ 200 km de Kounachir, île contrôlée par la Russie."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261212-hokkaido.jpg",
-     "c": "Photo : Chalky Lives · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261212-marconi",
-   "date": "2026-12-12",
-   "prio": 1,
-   "cat": "Histoire",
-   "t": "12 décembre 1901 : Marconi capte un « S » à travers l’Atlantique",
-   "s": "Trois points en morse, 3 500 km",
-   "maj": "Anniversaire, 12 décembre",
-   "pic": "soleil",
-   "src": [
-    "https://thecanadianencyclopedia.ca/en/article/guglielmo-marconi",
-    "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission"
-   ],
-   "cards": [
-    {
-     "big": "S",
-     "b": "Le 12 décembre 1901, à Signal Hill (Terre-Neuve), Guglielmo Marconi dit avoir reçu la lettre S en morse, trois points, envoyée de Poldhu, en Cornouailles, à environ 3 500 km."
-    },
-    {
-     "h": "Un cerf-volant comme antenne",
-     "b": "Son antenne, longue d’environ 150 m, est soulevée par un cerf-volant."
-    },
-    {
-     "h": "Les sceptiques",
-     "b": "Plusieurs disaient que la courbure de la Terre limiterait les ondes à environ 200 milles. Selon History.com, le signal aurait rebondi sur l’ionosphère."
-    },
-    {
-     "h": "Un doute persiste",
-     "b": "Certains physiciens doutent qu’il ait vraiment reçu le signal : ce type d’onde porte surtout la nuit, et il parlait d’une réception de jour."
-    },
-    {
-     "h": "La suite",
-     "b": "Marconi est devenu célèbre mondialement, a partagé le prix Nobel de physique 1909 avec Ferdinand Braun et est mort en 1937."
-    },
-    {
-     "q": "Quelle lettre Marconi a-t-il dit avoir reçue?",
-     "o": [
-      "A",
-      "S",
-      "M"
-     ],
-     "a": 1,
-     "w": "La lettre S, trois points en morse."
-    },
-    {
-     "q": "Qu’utilisait-il comme support d’antenne?",
-     "o": [
-      "Un cerf-volant",
-      "Un ballon dirigeable",
-      "Une tour en acier"
-     ],
-     "a": 0,
-     "w": "Un cerf-volant soulevait l’antenne d’environ 150 m."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261212-marconi.jpg",
-     "c": "Photo : BiblioArchives / LibraryArchives · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261212-mfa",
-   "date": "2026-12-12",
-   "prio": 1,
-   "cat": "Comment ça marche",
-   "t": "Authentification multifacteur : pourquoi un mot de passe seul ne suffit plus",
-   "s": "Quelque chose que tu sais, as ou es",
-   "maj": "Explication de fond",
-   "pic": "cadenas",
-   "src": [
-    "https://www.cisa.gov/MFA"
-   ],
-   "cards": [
-    {
-     "h": "Le principe",
-     "b": "On te demande au moins deux preuves de nature différente : quelque chose que tu sais (mot de passe), que tu as (téléphone, clé) ou que tu es (empreinte). Même si ton mot de passe fuite, l’attaquant bloque à la deuxième."
-    },
-    {
-     "h": "Tous les facteurs ne se valent pas",
-     "b": "Selon la CISA, tout MFA vaut mieux que rien. Mais le standard à viser est le MFA résistant à l’hameçonnage, comme FIDO/WebAuthn (clés de sécurité, clés d’accès)."
-    },
-    {
-     "h": "Pourquoi FIDO résiste",
-     "b": "La clé vérifie le site avant de répondre. Sur un faux site, la connexion échoue, même si tu te fais piéger par un courriel convaincant."
-    },
-    {
-     "h": "Le piège des notifications",
-     "b": "Les alertes « Approuver? » peuvent être spammées jusqu’à ce que tu cèdes. La CISA recommande la comparaison de numéros comme étape minimale."
-    },
-    {
-     "q": "Selon la CISA, quel MFA vise-t-on idéalement?",
-     "o": [
-      "Par SMS",
-      "Résistant à l’hameçonnage (FIDO/WebAuthn)",
-      "Une question secrète"
-     ],
-     "a": 1,
-     "w": "FIDO bloque les connexions sur de faux sites."
-    },
-    {
-     "q": "Pourquoi la comparaison de numéros aide-t-elle?",
-     "o": [
-      "Elle chiffre le mot de passe",
-      "Elle bloque les approbations à répétition faites par réflexe",
-      "Elle remplace le MFA"
-     ],
-     "a": 1,
-     "w": "Elle empêche d’approuver une alerte à l’aveugle."
-    }
-   ]
-  },
-  {
-   "id": "d-20261212-rondelle",
-   "date": "2026-12-12",
-   "prio": 1,
-   "cat": "Sport",
-   "t": "La rondelle de la LNH est congelée avant le match",
-   "s": "7,6 cm de diamètre, 6 onces",
-   "maj": "Fun fact",
-   "pic": "jauge",
-   "src": [
-    "https://www.nhl.com/news/professor-of-the-puck/c-308491498"
-   ],
-   "cards": [
-    {
-     "h": "Les mesures",
-     "b": "Une rondelle réglementaire mesure 3 pouces de diamètre (environ 7,6 cm), 1 pouce d’épaisseur, et pèse 6 onces (environ 170 g)."
-    },
-    {
-     "h": "Matière",
-     "b": "Du caoutchouc vulcanisé, durci pour résister à l’usure. Elle est noire pour qu’on la voie sur la glace blanche."
-    },
-    {
-     "h": "Pourquoi on la congèle",
-     "b": "Froide, elle glisse mieux et rebondit beaucoup moins, donc elle est plus facile à contrôler."
-    },
-    {
-     "h": "Température",
-     "b": "La LNH les garde entre 14 et 20 °F (environ -10 à -7 °C). L’équipe locale doit les congeler et les fournir."
-    },
-    {
-     "q": "Pourquoi congèle-t-on les rondelles?",
-     "o": [
-      "Pour qu’elles pèsent plus",
-      "Moins de friction et moins de rebonds",
-      "Pour qu’elles soient plus visibles"
-     ],
-     "a": 1,
-     "w": "Elles glissent mieux et rebondissent moins."
-    },
-    {
-     "q": "Combien pèse une rondelle?",
-     "o": [
-      "6 onces",
-      "1 livre",
-      "3 onces"
-     ],
-     "a": 0,
-     "w": "Six onces, environ 170 g."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261212-rondelle.jpg",
-     "c": "Photo : DVIDSHUB · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261212-mains",
-   "date": "2026-12-12",
-   "prio": 1,
-   "cat": "Santé",
-   "t": "Se laver les mains : eau chaude ou froide, 20 secondes",
-   "s": "Ce qui compte vraiment",
-   "maj": "Selon les CDC",
-   "pic": "loupe",
-   "src": [
-    "https://www.cdc.gov/clean-hands/faq",
-    "https://kqed.org/science/1960866/why-washing-your-hands-works-so-well-and-how-to-do-it-right"
-   ],
-   "cards": [
-    {
-     "big": "20 s",
-     "b": "Frotte tes mains avec du savon pendant 20 secondes : paumes, dos des mains, entre les doigts, sous les ongles. Moins de temps enlève moins de microbes."
-    },
-    {
-     "h": "La température ne change rien",
-     "b": "Selon les CDC, l’eau chaude et l’eau froide enlèvent autant de microbes. L’eau ne tue presque rien à moins d’être assez chaude pour te brûler."
-    },
-    {
-     "h": "Comment le savon agit",
-     "b": "Une extrémité de la molécule s’accroche à la membrane grasse des virus à enveloppe, l’autre à l’eau. En frottant, la membrane se défait."
-    },
-    {
-     "h": "Et le gel?",
-     "b": "Au moins 60 % d’alcool, et seulement s’il n’y a ni savon ni eau, et que les mains ne sont pas visiblement sales."
-    },
-    {
-     "q": "Quelle durée de lavage recommandent les CDC?",
-     "o": [
-      "5 secondes",
-      "20 secondes",
-      "2 minutes"
-     ],
-     "a": 1,
-     "w": "Vingt secondes avec du savon."
-    },
-    {
-     "q": "Eau chaude ou froide?",
-     "o": [
-      "Chaude tue plus de microbes",
-      "Froide est inefficace",
-      "Pas de différence"
-     ],
-     "a": 2,
-     "w": "Selon les CDC, même nombre de microbes enlevés."
-    }
-   ]
-  },
-  {
-   "id": "d-20261212-poulet",
-   "date": "2026-12-12",
-   "prio": 1,
-   "cat": "Cuisine",
-   "t": "Ne lave pas ton poulet cru",
-   "s": "Santé Canada est formel",
-   "maj": "Selon Santé Canada",
-   "pic": "cle",
-   "src": [
-    "https://www.canada.ca/fr/sante-canada/services/salubrite-viandes-volailles-poissons-et-fruits-mer/conseils-salubrite-volaille.html"
-   ],
-   "cards": [
-    {
-     "h": "Le conseil",
-     "b": "Santé Canada dit de ne jamais rincer la volaille avant la cuisson."
-    },
-    {
-     "h": "Pourquoi",
-     "b": "L’eau qui gicle peut transporter des bactéries vers les aliments, les surfaces et les ustensiles autour de l’évier."
-    },
-    {
-     "h": "Les températures",
-     "b": "Volaille entière : 82 °C (180 °F) dans la partie la plus épaisse de la poitrine. Morceaux : 74 °C (165 °F). Farce cuite à part : 74 °C aussi."
-    },
-    {
-     "h": "L’outil",
-     "b": "Un thermomètre numérique, qui ne touche pas l’os."
-    },
-    {
-     "q": "Que dit Santé Canada sur le rinçage de la volaille crue?",
-     "o": [
-      "Rincer à l’eau froide",
-      "Ne jamais rincer",
-      "Rincer avec du vinaigre"
-     ],
-     "a": 1,
-     "w": "Le rinçage peut propager les bactéries."
-    },
-    {
-     "q": "Température à atteindre pour des morceaux de poulet?",
-     "o": [
-      "60 °C",
-      "74 °C",
-      "95 °C"
-     ],
-     "a": 1,
-     "w": "74 °C (165 °F)."
-    }
-   ]
-  },
-  {
-   "id": "d-20261212-terreneuve",
-   "date": "2026-12-12",
-   "prio": 1,
-   "cat": "Voyage",
-   "t": "Pourquoi Terre-Neuve a une demi-heure de décalage",
-   "s": "UTC−3:30",
-   "maj": "Fun fact",
-   "pic": "courbe",
-   "src": [
-    "https://www.cbc.ca/news/canada/newfoundland-labrador/newfoundland-half-hour-time-zone-1.7001193"
-   ],
-   "cards": [
-    {
-     "big": "3 h 30",
-     "b": "Terre-Neuve retarde de 3 heures et demie sur le temps de Greenwich (UTC−3:30), soit une demi-heure d’avance sur l’heure de l’Atlantique."
-    },
-    {
-     "h": "L’héritage de St. John’s",
-     "b": "St. John’s est le point le plus à l’est de l’île. À la fin du 19e siècle, son heure solaire locale servait d’heure officielle (en 1899 : 3 h 30 min 49,5 s derrière Greenwich)."
-    },
-    {
-     "h": "Une loi de 1935",
-     "b": "La Commission de gouvernement a adopté la loi sur l’heure normale, pour être le plus proche possible de l’heure solaire de St. John’s."
-    },
-    {
-     "h": "Tentatives de changement",
-     "b": "Des propositions de passer à l’heure de l’Atlantique ont échoué en 1951 et 1963, à cause de l’opposition du public."
-    },
-    {
-     "q": "Quel est le décalage horaire de Terre-Neuve par rapport à Greenwich?",
-     "o": [
-      "UTC−4",
-      "UTC−3:30",
-      "UTC−3"
-     ],
-     "a": 1,
-     "w": "Trois heures et demie de retard."
-    },
-    {
-     "q": "Sur quoi se base cette heure?",
-     "o": [
-      "Un vote populaire",
-      "L’heure solaire de St. John’s",
-      "L’heure de Halifax"
-     ],
-     "a": 1,
-     "w": "La loi de 1935 colle à l’heure solaire de St. John’s."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261212-terreneuve.jpg",
-     "c": "Photo : manumilou · CC BY-SA 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261212-norad",
-   "date": "2026-12-12",
-   "prio": 1,
-   "cat": "Culture",
-   "t": "NORAD suit le Père Noël à cause d’une faute d’impression",
-   "s": "Depuis 1955",
-   "maj": "Fun fact",
-   "pic": "courriel",
-   "src": [
-    "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport",
-    "https://www.smithsonianmag.com/smart-news/how-the-north-american-aerospace-defense-command-got-into-the-business-of-tracking-santa-180948196/"
-   ],
-   "cards": [
-    {
-     "big": "1955",
-     "b": "Une annonce de Sears dans un journal de Colorado Springs imprime un mauvais numéro pour joindre le Père Noël. C’était la ligne rouge secrète du colonel Harry Shoup, du commandement de la défense aérienne."
-    },
-    {
-     "h": "L’appel",
-     "b": "En décembre, une petite voix demande : « Est-ce le Père Noël? » Shoup croit à une blague, mais le garçon pleure. Il joue le jeu."
-    },
-    {
-     "h": "Ça continue",
-     "b": "Les enfants rappellent. Shoup demande à ses militaires de répondre au téléphone et de jouer le Père Noël."
-    },
-    {
-     "h": "Aujourd’hui",
-     "b": "Chaque décembre, NORAD suit le Père Noël. En 2009, ses bénévoles avaient traité plus de 70 000 appels de plus de 200 pays et territoires. Shoup est mort en 2009."
-    },
-    {
-     "q": "Comment tout a commencé?",
-     "o": [
-      "Un concours à la radio",
-      "Un numéro mal imprimé dans une annonce de Sears",
-      "Une mission de l’ONU"
-     ],
-     "a": 1,
-     "w": "Le numéro de l’annonce menait à la ligne rouge de Shoup."
-    },
-    {
-     "q": "Qui a répondu au premier appel?",
-     "o": [
-      "Le colonel Harry Shoup",
-      "Le président Eisenhower",
-      "Un employé de Sears"
-     ],
-     "a": 0,
-     "w": "Le colonel Harry Shoup."
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-taux",
-   "date": "2026-12-13",
-   "prio": 3,
-   "cat": "Argent",
-   "t": "La Banque du Canada hausse son taux directeur à 2,75 %",
-   "s": "Une hausse de 0,25 point, le 9 décembre",
-   "maj": "À jour : 13 déc. 2026",
-   "pic": "jauge",
-   "src": [
-    "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-    "https://www.bnnbloomberg.ca/business/economics/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/"
-   ],
-   "cards": [
-    {
-     "big": "2,75 %",
-     "b": "Le 9 décembre, la Banque du Canada a relevé son taux cible du financement à un jour de 25 points de base, à 2,75 %. Le taux d’escompte est à 3 %. BNN Bloomberg parle d’une deuxième hausse cette année."
-    },
-    {
-     "h": "Pourquoi",
-     "b": "La banque dit que « l’inflation est trop élevée » et que les pressions sur les coûts restent fortes. La hausse retire un stimulus dont l’économie n’a plus besoin."
-    },
-    {
-     "h": "Les chiffres cités",
-     "b": "Inflation à 3,1 % en octobre (2,2 % sans l’essence). Croissance de 2,2 % au troisième trimestre, 2,4 % sur les trois premiers trimestres de 2026. Chômage autour de 6,5 %."
-    },
-    {
-     "h": "La suite",
-     "b": "La croissance devrait ralentir au quatrième trimestre à cause des nouveaux tarifs américains, puis reprendre début 2027. Prochaine décision : le 27 janvier 2027."
-    },
-    {
-     "h": "Ce que ça change pour toi",
-     "b": "Un taux directeur plus haut fait monter, avec un certain délai, les taux des prêts à taux variable et les marges de crédit. Les nouveaux emprunts coûtent plus cher."
-    },
-    {
-     "q": "Quel est le nouveau taux cible de la Banque du Canada?",
-     "o": [
-      "2,25 %",
-      "2,75 %",
-      "3,50 %"
-     ],
-     "a": 1,
-     "w": "Hausse de 0,25 point à 2,75 %, le 9 décembre."
-    },
-    {
-     "q": "Selon la banque, pourquoi hausser le taux?",
-     "o": [
-      "L’inflation est trop élevée",
-      "Le chômage a chuté à zéro",
-      "Le dollar est trop faible"
-     ],
-     "a": 0,
-     "w": "Elle juge l’inflation trop élevée et les coûts encore sous pression."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261213-taux.jpg",
-     "c": "Photo : BiblioArchives / LibraryArchives · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-lges",
-   "date": "2026-12-13",
-   "prio": 3,
-   "cat": "Cyber",
-   "t": "LG Energy Solution : une cyberattaque arrête ses 15 usines",
-   "s": "Production relancée par étapes",
-   "maj": "À jour : 13 déc. 2026",
-   "pic": "cadenas",
-   "src": [
-    "https://www.aljazeera.com/amp/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
-    "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
-   ],
-   "cards": [
-    {
-     "h": "Ce qui s’est passé",
-     "b": "Le 6 décembre, LG Energy Solution (LGES), plus grand fabricant coréen de batteries, a détecté une attaque externe. Elle a arrêté la production dans le monde et coupé ses réseaux par précaution."
-    },
-    {
-     "big": "10 sur 15",
-     "b": "Le 7 décembre à 22 h (heure de Séoul), 10 des 15 usines avaient repris leur production. Les autres devaient suivre par étapes, après des vérifications."
-    },
-    {
-     "h": "Ce qu’on ignore",
-     "b": "L’entreprise n’a pas dit quel type d’attaque c’était, ni comment les pirates sont entrés. Aucun groupe n’a revendiqué l’attaque. Elle juge une fuite de données peu probable."
-    },
-    {
-     "h": "Un incident lié?",
-     "b": "LG CNS, son fournisseur informatique, a détecté une intrusion présumée dans ses systèmes infonuagiques et les a coupés. Rien ne confirme un lien entre les deux incidents."
-    },
-    {
-     "h": "Pourquoi c’est important",
-     "b": "LGES fournit notamment Tesla, Hyundai et GM. Une seule intrusion peut arrêter une chaîne d’approvisionnement mondiale : c’est le risque de concentration."
-    },
-    {
-     "q": "Combien d’usines LGES exploite-t-elle?",
-     "o": [
-      "8",
-      "15",
-      "30"
-     ],
-     "a": 1,
-     "w": "Quinze installations de production, dans six pays."
-    },
-    {
-     "q": "Qu’est-ce qui est confirmé sur les pirates?",
-     "o": [
-      "Rien : aucun groupe n’a revendiqué l’attaque",
-      "Ils viennent de Russie",
-      "Ils ont réclamé 10 M$"
-     ],
-     "a": 0,
-     "w": "Aucun responsable n’a été nommé et le point d’entrée est inconnu."
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-fitzgibbon",
-   "date": "2026-12-13",
-   "prio": 2,
-   "cat": "Québec",
-   "t": "Septième enquête de la commissaire à l’éthique visant Pierre Fitzgibbon",
-   "s": "Un emploi chez Domtar après la politique?",
-   "maj": "À jour : 13 déc. 2026",
-   "pic": "loi",
-   "src": [
-    "https://www.noovo.info/nouvelles/politique/article/la-commissaire-a-lethique-ouvre-une-septieme-enquete-visant-pierre-fitzgibbon/",
-    "https://ctvnews.ca/montreal/article/quebec-ethics-watchdog-opens-new-investigation-into-former-minister-pierre-fitzgibbon"
-   ],
-   "cards": [
-    {
-     "h": "L’annonce",
-     "b": "Le 10 décembre, la commissaire à l’éthique et à la déontologie de l’Assemblée nationale, Ariane Mignolet, a ouvert une septième enquête visant l’ex-ministre de l’Économie Pierre Fitzgibbon."
-    },
-    {
-     "h": "Ce qu’on vérifie",
-     "b": "L’article 60(1) du Code d’éthique interdit à un ancien membre du Conseil exécutif de travailler, pendant deux ans, pour une entreprise avec qui il a eu des rapports « officiels, directs et importants » dans l’année précédant son départ."
-    },
-    {
-     "h": "Le contexte",
-     "b": "Selon Noovo, Radio-Canada (Enquête) a rapporté en novembre que M. Fitzgibbon était devenu conseiller externe du propriétaire de Domtar, Jackson Wijaya. M. Fitzgibbon nie avoir enfreint des règles."
-    },
-    {
-     "h": "La suite",
-     "b": "L’enquête se tient à huis clos et la commissaire ne commente pas pendant le processus. M. Fitzgibbon a quitté la politique en septembre 2024. Rien n’est encore établi."
-    },
-    {
-     "q": "Qui mène l’enquête?",
-     "o": [
-      "Le Vérificateur général",
-      "La commissaire à l’éthique de l’Assemblée nationale",
-      "La Sûreté du Québec"
-     ],
-     "a": 1,
-     "w": "Ariane Mignolet, commissaire à l’éthique et à la déontologie."
-    },
-    {
-     "q": "Combien de temps l’article 60(1) restreint-il un ancien ministre?",
-     "o": [
-      "Six mois",
-      "Deux ans",
-      "Dix ans"
-     ],
-     "a": 1,
-     "w": "Pendant deux ans après son départ."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261213-fitzgibbon.jpg",
-     "c": "Photo : Me in ME · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-tasman",
-   "date": "2026-12-13",
-   "prio": 1,
-   "cat": "Histoire",
-   "t": "13 décembre 1642 : Abel Tasman aperçoit la Nouvelle-Zélande",
-   "s": "Premier Européen à la voir",
-   "maj": "Anniversaire, 13 décembre",
-   "pic": "pareto",
-   "src": [
-    "https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz",
-    "https://www.yahoo.com/news/blogs/compass/dec-13-1642-abel-tasman-becomes-first-european-195110071.html"
-   ],
-   "cards": [
-    {
-     "big": "1642",
-     "b": "Le 13 décembre 1642, vers midi, le navigateur néerlandais Abel Tasman aperçoit « une grande terre, très haute ». Il est le premier Européen à voir la Nouvelle-Zélande."
-    },
-    {
-     "h": "Une expédition de la Compagnie",
-     "b": "Il travaillait pour la Compagnie néerlandaise des Indes orientales. Parti de Batavia le 14 août 1642 avec deux navires, le Heemskerck et le Zeehaen, et 110 hommes."
-    },
-    {
-     "h": "Une rencontre qui tourne mal",
-     "b": "Dans une baie où il cherchait de l’eau douce, des Māori attaquent. Plusieurs hommes sont tués de chaque côté. L’équipage la baptise « baie des Meurtriers », aujourd’hui Golden Bay."
-    },
-    {
-     "h": "Un voyage jugé raté",
-     "b": "Tasman repart. Il n’avait trouvé ni partenaires commerciaux ni ressources à exploiter pour la Compagnie. En novembre, il avait aperçu la Tasmanie."
-    },
-    {
-     "q": "Que cherchait la Compagnie des Indes orientales?",
-     "o": [
-      "Des partenaires commerciaux et des ressources",
-      "Des terres à coloniser",
-      "Un passage vers l’Arctique"
-     ],
-     "a": 0,
-     "w": "Le voyage fut jugé un échec : rien d’exploitable trouvé."
-    },
-    {
-     "q": "Comment l’équipage a-t-il nommé la baie de la rencontre violente?",
-     "o": [
-      "Baie des Meurtriers",
-      "Baie de l’Espoir",
-      "Baie du Vent"
-     ],
-     "a": 0,
-     "w": "Aujourd’hui Golden Bay."
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-https",
-   "date": "2026-12-13",
-   "prio": 1,
-   "cat": "Comment ça marche",
-   "t": "Le cadenas dans ton navigateur : comment fonctionne HTTPS",
-   "s": "Chiffrer, identifier, protéger l’intégrité",
-   "maj": "Explication de fond",
-   "pic": "cadenas",
-   "src": [
-    "https://support.dnsimple.com/articles/how-https-works/",
-    "https://www.digicert.com/how-tls-ssl-certificates-work"
-   ],
-   "cards": [
-    {
-     "h": "Trois garanties",
-     "b": "HTTPS, c’est HTTP enveloppé dans TLS. Ça donne trois choses : le chiffrement (personne ne lit en chemin), l’authentification du serveur et l’intégrité (personne ne modifie les données)."
-    },
-    {
-     "h": "La poignée de main",
-     "b": "Avant tout échange de données, ton navigateur et le serveur s’entendent sur la version de TLS et le chiffrement. Le serveur présente son certificat, puis ils produisent ensemble une clé secrète de session. Ça prend environ une seconde."
-    },
-    {
-     "h": "Le rôle de l’autorité",
-     "b": "Une autorité de certification signe le certificat. Ton navigateur vérifie qu’elle est de confiance, que le certificat n’est ni expiré ni révoqué et qu’il couvre bien le nom du site."
-    },
-    {
-     "h": "Ce que le cadenas ne dit pas",
-     "b": "Il confirme que la connexion est chiffrée et que le site est bien celui du certificat. Il ne dit pas que le site est honnête : un faux site d’hameçonnage peut aussi avoir un cadenas."
-    },
-    {
-     "q": "Que confirme le cadenas?",
-     "o": [
-      "Que le site est sûr et honnête",
-      "Que la connexion est chiffrée et le serveur identifié",
-      "Que ton mot de passe est fort"
-     ],
-     "a": 1,
-     "w": "Pas que le site est digne de confiance."
-    },
-    {
-     "q": "Qui signe un certificat?",
-     "o": [
-      "Ton navigateur",
-      "Une autorité de certification",
-      "Ton fournisseur Internet"
-     ],
-     "a": 1,
-     "w": "Une autorité de certification, reconnue par ton navigateur."
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-ralenti",
-   "date": "2026-12-13",
-   "prio": 1,
-   "cat": "Auto",
-   "t": "Réchauffer son auto en hiver : combien de temps, vraiment?",
-   "s": "Ressources naturelles Canada",
-   "maj": "Selon RNCan",
-   "pic": "verglas",
-   "src": [
-    "https://ressources-naturelles.canada.ca/sites/nrcan/files/oee/files/pdf/winter_driving_tips_f.pdf",
-    "https://ressources-naturelles.canada.ca/efficacite-energetique/efficacite-energetique-transports-carburants-remplacement/vehicules-personnels/techniques-de-conduite-ecoenergetique/21039"
-   ],
-   "cards": [
-    {
-     "big": "2-3 min",
-     "b": "Selon Ressources naturelles Canada, même à −20 °C, 2 ou 3 minutes de ralenti suffisent dans la plupart des cas."
-    },
-    {
-     "h": "Mieux vaut rouler",
-     "b": "Roulements de roues, direction, suspension, transmission et pneus se réchauffent mieux en conduisant. RNCan conseille de ne pas laisser tourner pour réchauffer, et de rouler à vitesse modérée."
-    },
-    {
-     "h": "Ce que ça coûte",
-     "b": "Un ralenti d’environ 10 minutes pour réchauffer l’habitacle gaspille de 0,25 à 0,50 litre d’essence. Pour un moteur de 3 litres, environ 300 ml par 10 minutes."
-    },
-    {
-     "h": "Le truc du bloc chauffant",
-     "b": "Branche-le environ 2 heures avant de démarrer, de préférence avec une minuterie. Ça raccourcit la période de forte consommation au départ. Hors circulation, coupe le moteur après 60 secondes d’arrêt."
-    },
-    {
-     "q": "Combien de ralenti suffit, même à −20 °C?",
-     "o": [
-      "2 ou 3 minutes",
-      "15 minutes",
-      "30 secondes"
-     ],
-     "a": 0,
-     "w": "Selon RNCan, 2 ou 3 minutes dans la plupart des cas."
-    },
-    {
-     "q": "Combien de temps avant le départ brancher le bloc chauffant?",
-     "o": [
-      "10 minutes",
-      "Environ 2 heures",
-      "12 heures"
-     ],
-     "a": 1,
-     "w": "Environ 2 heures, de préférence avec une minuterie."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261213-ralenti.jpg",
-     "c": "Photo : The City of Toronto · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-lacs",
-   "date": "2026-12-13",
-   "prio": 1,
-   "cat": "Science",
-   "t": "Pourquoi les lacs gèlent par le haut",
-   "s": "L’eau est la plus dense à 4 °C",
-   "maj": "Explication de fond",
-   "pic": "hemi",
-   "src": [
-    "https://wtamu.edu/~cbaird/sq/2013/12/05/why-does-ice-form-on-the-top-of-a-lake/",
-    "https://www.worldatlas.com/lakes/why-lakes-freeze-from-the-top-down.html"
-   ],
-   "cards": [
-    {
-     "big": "4 °C",
-     "b": "L’eau liquide est la plus dense à 4 °C. En automne, l’eau de surface refroidit, coule et brasse le lac jusqu’à ce qu’il atteigne environ 4 °C."
-    },
-    {
-     "h": "Plus froid que 4 °C : plus léger",
-     "b": "En dessous de 4 °C, l’eau devient moins dense. L’eau la plus froide reste donc en surface, où elle gèle à 0 °C."
-    },
-    {
-     "h": "La glace flotte",
-     "b": "En gelant, les molécules forment un réseau hexagonal ouvert qui prend environ 9 % plus de place. La glace est donc moins dense que l’eau et flotte."
-    },
-    {
-     "h": "Un toit qui protège",
-     "b": "La couche de glace ralentit le gel en profondeur. L’eau du fond reste près de 4 °C tout l’hiver, ce qui garde poissons, tortues et plantes en vie."
-    },
-    {
-     "q": "À quelle température l’eau est-elle la plus dense?",
-     "o": [
-      "0 °C",
-      "4 °C",
-      "10 °C"
-     ],
-     "a": 1,
-     "w": "Environ 4 °C."
-    },
-    {
-     "q": "Pourquoi la glace flotte-t-elle?",
-     "o": [
-      "Elle contient de l’air",
-      "Elle est environ 9 % moins dense que l’eau",
-      "Elle est plus froide"
-     ],
-     "a": 1,
-     "w": "Son réseau hexagonal prend plus de place."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261213-lacs.jpg",
-     "c": "Photo : Bonnie Moreland (free images) · Domaine public"
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-reer",
-   "date": "2026-12-13",
-   "prio": 1,
-   "cat": "Argent",
-   "t": "REER et CELI : les chiffres officiels à connaître",
-   "s": "Date limite : 1er mars 2027",
-   "maj": "Selon l’ARC",
-   "pic": "courbe",
-   "src": [
-    "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/dates-importantes-reer-reei-reep.html",
-    "https://www.canada.ca/fr/agence-revenu/services/impot/administrateurs-regimes-enregistres/fesp/plafonds-cd-reer-rpdb-celi-mgap.html"
-   ],
-   "cards": [
-    {
-     "big": "1er mars 2027",
-     "b": "C’est la date limite pour cotiser à ton REER pour l’année d’imposition 2026, selon l’Agence du revenu du Canada."
-    },
-    {
-     "h": "Plafond du REER",
-     "b": "Plafond en dollars : 33 810 $ pour 2026 et 35 390 $ pour 2027. Ton propre plafond dépend de tes revenus et de tes droits inutilisés : il est inscrit sur ton avis de cotisation."
-    },
-    {
-     "h": "Plafond du CELI",
-     "b": "Le plafond annuel est de 7 000 $ en 2026 et de 7 500 $ en 2027. Contrairement au REER, la cotisation ne réduit pas ton impôt, mais les retraits ne sont pas imposés."
-    },
-    {
-     "h": "Où trouver ton chiffre",
-     "b": "Dans Mon dossier de l’ARC, ou sur ton dernier avis de cotisation."
-    },
-    {
-     "q": "Quelle est la date limite de cotisation REER pour 2026?",
-     "o": [
-      "31 décembre 2026",
-      "1er mars 2027",
-      "30 avril 2027"
-     ],
-     "a": 1,
-     "w": "Le 1er mars 2027, selon l’ARC."
-    },
-    {
-     "q": "Quel est le plafond du CELI en 2027?",
-     "o": [
-      "7 000 $",
-      "7 500 $",
-      "10 000 $"
-     ],
-     "a": 1,
-     "w": "7 500 $ en 2027 (7 000 $ en 2026)."
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-carnaval",
-   "date": "2026-12-13",
-   "prio": 1,
-   "cat": "Québec",
-   "t": "Carnaval de Québec 2027 : 5 au 14 février",
-   "s": "Près de 2 M$ d’aide gouvernementale",
-   "maj": "À jour : 13 déc. 2026",
-   "pic": "soleil",
-   "src": [
-    "https://www.quebec.ca/nouvelles/actualites/details/festivals-et-evenements-de-la-saison-hiver-printemps-2026-2027-le-gouvernement-du-appuie-le-carnaval-de-quebec-73470",
-    "https://carnaval.qc.ca/en/"
-   ],
-   "cards": [
-    {
-     "big": "5 au 14 fév.",
-     "b": "Le Carnaval de Québec 2027 aura lieu du 5 au 14 février 2027, selon le site officiel du Carnaval et le gouvernement du Québec."
-    },
-    {
-     "h": "L’aide de l’État",
-     "b": "Le gouvernement annonce 1 990 000 $ : 1 250 000 $ du ministère du Développement économique et 740 000 $ du Secrétariat à la Capitale-Nationale."
-    },
-    {
-     "h": "Au programme",
-     "b": "Des nouveautés et les classiques : soirées musicales, course en canot, défilés. Les ministres le présentent comme le plus grand carnaval d’hiver du monde."
-    },
-    {
-     "h": "Les retombées",
-     "b": "Selon les ministres, l’édition de 2024, la 70e, a généré plus de 420 000 jours-participation et près de 130 000 nuitées. Plus de 35 % des visiteurs étaient des touristes."
-    },
-    {
-     "q": "Quand a lieu le Carnaval de Québec 2027?",
-     "o": [
-      "Du 5 au 14 février",
-      "Du 20 au 29 janvier",
-      "Du 1er au 10 mars"
-     ],
-     "a": 0,
-     "w": "Du 5 au 14 février 2027."
-    },
-    {
-     "q": "Combien d’aide gouvernementale a été annoncée?",
-     "o": [
-      "Environ 2 millions $",
-      "200 000 $",
-      "20 millions $"
-     ],
-     "a": 0,
-     "w": "1 990 000 $, soit près de 2 M$."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261213-carnaval.jpg",
-     "c": "Photo : US Embassy Canada · Domaine public"
-    }
-   ]
-  },
-  {
-   "id": "d-20261213-pop",
-   "date": "2026-12-13",
-   "prio": 1,
-   "cat": "Monde",
-   "t": "La population mondiale atteindra un sommet vers 2080",
-   "s": "Selon l’ONU : 10,3 milliards",
-   "maj": "Données ONU 2024",
-   "pic": "hemi",
-   "src": [
-    "https://news.un.org/en/story/2024/07/1151971",
-    "https://www.npr.org/2024/07/12/nx-s1-5037684/united-nations-world-population-report"
-   ],
-   "cards": [
-    {
-     "big": "8,2 G",
-     "b": "À la mi-2024, la Terre comptait près de 8,2 milliards d’humains, selon les Perspectives démographiques de l’ONU (révision 2024)."
-    },
-    {
-     "h": "Un sommet puis un recul",
-     "b": "L’ONU prévoit un sommet d’environ 10,3 milliards au milieu des années 2080, puis un recul vers 10,2 milliards en 2100, soit 700 millions de moins que dans la projection d’il y a dix ans."
-    },
-    {
-     "h": "Moins d’enfants",
-     "b": "L’indice de fécondité mondial est de 2,3 enfants par femme, contre 3,3 en 1990. Il en faut 2,1 pour maintenir une population stable. Plus de la moitié des pays sont sous ce seuil."
-    },
-    {
-     "h": "Déjà en déclin",
-     "b": "En 2024, 63 pays et territoires avaient passé leur sommet, dont la Chine, l’Allemagne, le Japon et la Russie. Leur population devrait baisser de 14 % d’ici 30 ans."
-    },
-    {
-     "q": "Quel sommet l’ONU prévoit-elle?",
-     "o": [
-      "Environ 10,3 milliards",
-      "12 milliards",
-      "8,2 milliards"
-     ],
-     "a": 0,
-     "w": "Vers le milieu des années 2080."
-    },
-    {
-     "q": "Combien d’enfants par femme faut-il pour maintenir une population stable?",
-     "o": [
-      "1,4",
-      "2,1",
-      "3,3"
-     ],
-     "a": 1,
-     "w": "2,1 enfants par femme."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261213-pop.jpg",
-     "c": "Photo : James Cridland · CC BY 2.0"
-    }
-   ]
-  },
   {
    "id": "d-20261214-exchange",
    "date": "2026-12-14",
@@ -9110,6 +7987,568 @@
      ],
      "a": 0,
      "w": "La rivière Ndjili et un affluent."
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-finlande",
+   "date": "2026-12-28",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Finlande : un missile de croisière russe probablement abattu",
+   "s": "Le président Stubb parle d’un événement « très grave et exceptionnel »",
+   "maj": "À jour : 28 déc. 2026 (annonce du 25 déc.)",
+   "pic": "loupe",
+   "src": [
+    "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+    "https://www.arabnews.com/world/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile-3017756"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui s’est passé",
+     "b": "Mercredi 23 décembre, l’aviation finlandaise a abattu un objet au-dessus d’une forêt du centre du pays. Selon Al Jazeera, il n’y a eu aucun blessé. Le président Alexander Stubb a donné les détails vendredi 25 décembre."
+    },
+    {
+     "h": "Un Kh-101 ?",
+     "b": "Stubb juge « très probable » qu’il s’agissait d’un missile de croisière russe armé, un Kh-101 lancé depuis les airs, avec une ogive d’environ 450 kg. Il serait entré en Finlande depuis la Russie et y aurait volé environ 35 minutes."
+    },
+    {
+     "h": "Pas une attaque ?",
+     "b": "Stubb ne voit aucun signe de ciblage délibéré ni de menace militaire directe, mais parle d’un événement « très grave et exceptionnel ». Elina Valtonen, aux Affaires étrangères, a convoqué l’ambassadeur de Russie. Moscou dit attendre les résultats de l’enquête."
+    },
+    {
+     "h": "Pourquoi c’est rare",
+     "b": "Le commandant de l’aviation, Timo Herranen, dit que c’est probablement le premier engagement militaire contre une cible hostile sur le territoire finlandais depuis la Seconde Guerre mondiale. Le secrétaire général de l’OTAN, Mark Rutte, a exprimé sa « pleine solidarité »."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "L’identification n’est pas définitive : Stubb dit « très probable », pas certain. Le point de lancement et la raison de la trajectoire doivent être établis par l’enquête. Retenez le vocabulaire : tant que l’enquête n’a pas conclu, les autorités parlent de probabilités."
+    },
+    {
+     "q": "Quel missile le président Stubb juge-t-il le plus probable?",
+     "o": [
+      "Un Iskander-M",
+      "Un Kh-101",
+      "Un Tomahawk"
+     ],
+     "a": 1,
+     "w": "Il parle d’un missile de croisière russe Kh-101, lancé depuis les airs."
+    },
+    {
+     "q": "Selon le commandant de l’aviation, c’est probablement le premier engagement du genre depuis…",
+     "o": [
+      "La guerre froide",
+      "La guerre du Golfe",
+      "La Seconde Guerre mondiale"
+     ],
+     "a": 2,
+     "w": "Timo Herranen évoque la Seconde Guerre mondiale."
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-nhg",
+   "date": "2026-12-28",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Singapour : une fuite touche environ 1,1 million de patients de NHG Health",
+   "s": "Trois intrusions entre août et septembre, découvertes le 22 décembre",
+   "maj": "À jour : 28 déc. 2026 (annonce du 24 déc.)",
+   "pic": "cadenas",
+   "src": [
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "https://www.scmp.com/news/asia/southeast-asia/article/3379266"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 24 décembre, NHG Health, un groupe public de santé de Singapour, et l’agence Synapxe ont annoncé une fuite dans leur système de gestion de la relation client (CRM). Environ 1,1 million de personnes sont touchées, selon BleepingComputer."
+    },
+    {
+     "h": "Les données",
+     "b": "Noms, coordonnées, numéros d’identité (NRIC), âges et codes administratifs liés à des maladies chroniques. Selon BleepingComputer, aucun dossier médical ni renseignement financier n’est touché."
+    },
+    {
+     "h": "La chronologie",
+     "b": "Trois intrusions ont eu lieu entre août et septembre 2026, mais elles n’ont été découvertes que le 22 décembre, plusieurs mois plus tard. Le compte visé a été désactivé et des sondages ont été mis hors ligne."
+    },
+    {
+     "h": "Ce que dit le ministre",
+     "b": "Le ministre de la Santé, Ong Ye Kung, s’est excusé. Selon le South China Morning Post, il a évoqué que les pirates auraient pu utiliser des outils d’IA. Il n’y a pas de preuve que les données ont été modifiées ou exfiltrées, et aucune rançon n’a été demandée."
+    },
+    {
+     "h": "Le réflexe",
+     "b": "Les patients sont prévenus du risque d’hameçonnage et d’usurpation d’identité. Notre lecture : un nom, un numéro d’identité et une maladie chronique rendent un faux appel très crédible. Ne donnez rien à un appelant ; raccrochez et rappelez le numéro officiel."
+    },
+    {
+     "q": "Combien de personnes sont touchées, selon BleepingComputer?",
+     "o": [
+      "Environ 11 000",
+      "Environ 1,1 million",
+      "Environ 110 millions"
+     ],
+     "a": 1,
+     "w": "Environ 1,1 million de personnes."
+    },
+    {
+     "q": "Quand la fuite a-t-elle été découverte?",
+     "o": [
+      "Le 22 décembre",
+      "En août",
+      "Dès la première intrusion"
+     ],
+     "a": 0,
+     "w": "Les intrusions datent d’août-septembre, mais la découverte date du 22 décembre."
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-kyiv",
+   "date": "2026-12-28",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Fin de la trêve de Noël : nouvelles frappes russes sur Kyiv",
+   "s": "Les attaques ont repris environ une heure après l’expiration de la trêve",
+   "maj": "À jour : 28 déc. 2026 (attaque du 26 déc.)",
+   "pic": "hemi",
+   "src": [
+    "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+    "https://www.timesofisrael.com/liveblog-december-26-2026/"
+   ],
+   "cards": [
+    {
+     "h": "La trêve",
+     "b": "Une trêve de 48 heures à Noël, négociée par les États-Unis, a pris fin vendredi 25 décembre à 23 h 01. Selon le Kyiv Independent, des explosions ont été entendues à Kyiv vers minuit cinq, puis une seconde vague vers 2 h 15."
+    },
+    {
+     "h": "L’attaque",
+     "b": "Selon le Kyiv Independent, la Russie a lancé des missiles balistiques, dont des Iskander-M, des S-400 et des KN-23, ainsi que 73 drones de type Shahed. L’armée de l’air ukrainienne dit en avoir abattu 56."
+    },
+    {
+     "h": "Les dégâts",
+     "b": "Au moins un mort et 13 blessés à Kyiv. Zelensky dit que des missiles balistiques ont visé une centrale électrique de la capitale, et l’approvisionnement en eau a été perturbé. Moscou affirme avoir frappé une centrale thermique, selon The Tech Pencil."
+    },
+    {
+     "h": "Pendant la trêve",
+     "b": "Selon l’Ukraine, ses forces ont subi environ 101 attaques russes pendant la trêve. Le ministère russe de la Défense a de son côté allégué 337 drones ukrainiens le 24 décembre ; ce chiffre n’est pas confirmé de façon indépendante."
+    },
+    {
+     "h": "La suite",
+     "b": "D’autres trêves sont annoncées du 30 décembre au 1er janvier, puis du 5 au 7 janvier. Les deux camps s’accusent mutuellement de violations : sans observateur indépendant, chaque bilan reste à prendre avec prudence."
+    },
+    {
+     "q": "Quand la trêve de Noël a-t-elle pris fin?",
+     "o": [
+      "Le 24 décembre à midi",
+      "Le 25 décembre à 23 h 01",
+      "Le 1er janvier"
+     ],
+     "a": 1,
+     "w": "Vendredi 25 décembre à 23 h 01."
+    },
+    {
+     "q": "Combien de drones de type Shahed la Russie a-t-elle lancés, selon le Kyiv Independent?",
+     "o": [
+      "7",
+      "730",
+      "73"
+     ],
+     "a": 2,
+     "w": "73 drones, dont 56 abattus selon l’armée de l’air ukrainienne."
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-lumiere",
+   "date": "2026-12-28",
+   "prio": 1,
+   "cat": "Histoire",
+   "t": "28 décembre 1895 : la première séance payante de cinéma",
+   "s": "Au Grand Café de Paris, les frères Lumière projettent dix courts films",
+   "maj": "Rappel historique : 28 déc. 2026",
+   "pic": "soleil",
+   "src": [
+    "https://www.history.com/this-day-in-history/december-28/first-commercial-movie-screened",
+    "https://www.guinnessworldrecords.com/world-records/first-cinema-in-operation"
+   ],
+   "cards": [
+    {
+     "h": "La date",
+     "b": "Le 28 décembre 1895, au Grand Café, 14 boulevard des Capucines à Paris, dans le Salon indien, Louis et Auguste Lumière tiennent la première projection publique payante de leur Cinématographe."
+    },
+    {
+     "h": "La salle",
+     "b": "Le caissier Clément Maurice a compté 33 spectateurs payants selon la capsule du Cerveau, 35 personnes selon le Guinness : les sources divergent. L’entrée coûtait 1 franc, contre environ 25 centimes pour un spectacle ordinaire."
+    },
+    {
+     "h": "Le programme",
+     "b": "Dix courts films d’environ 17 mètres de pellicule chacun, pour une séance d’une vingtaine de minutes : des congressistes de la photographie à Lyon, un exercice de trapèze, la pêche aux poissons rouges, L’Arroseur arrosé, le repas de bébé."
+    },
+    {
+     "h": "L’appareil",
+     "b": "Le Cinématographe est à la fois caméra et projecteur, breveté en 1895 et actionné à la manivelle. Plus petit et plus léger que le matériel d’Edison, il utilise moins de pellicule. Il avait été dévoilé en mars 1895 avec une sortie d’usine."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Edison avait lancé le Kinétoscope en 1891, un appareil à œilleton. Antoine Lumière, père de Louis et Auguste, en avait vu un en 1894. Leur idée : projeter les images sur un écran, pour toute une salle plutôt qu’un spectateur à la fois."
+    },
+    {
+     "q": "Où a eu lieu la première séance payante des Lumière?",
+     "o": [
+      "À l’usine de Lyon",
+      "Chez Edison, à New York",
+      "Au Grand Café, à Paris"
+     ],
+     "a": 2,
+     "w": "Dans le Salon indien du Grand Café, boulevard des Capucines."
+    },
+    {
+     "q": "Combien coûtait l’entrée?",
+     "o": [
+      "25 centimes",
+      "1 franc",
+      "10 francs"
+     ],
+     "a": 1,
+     "w": "Un franc, contre environ 25 centimes pour un spectacle ordinaire."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261228-lumiere.jpg",
+     "c": "Photo : Victorgrigas · CC BY-SA 4.0 · Wikimedia Commons (Cinématographe Lumière, Institut Lumière)"
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-croisiere",
+   "date": "2026-12-28",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne un missile de croisière",
+   "s": "L’exemple du Kh-101 russe : moteur, guidage et vol à basse altitude",
+   "maj": "À jour : 28 déc. 2026",
+   "pic": "courbe",
+   "src": [
+    "https://missilethreat.csis.org/missile/kh-101-kh-102/",
+    "https://science.howstuffworks.com/cruise-missile.htm"
+   ],
+   "cards": [
+    {
+     "h": "Un avion sans pilote",
+     "b": "Un missile de croisière est un petit avion sans pilote qu’un turboréacteur propulse en vol continu. Le Kh-101 russe est subsonique, environ Mach 0,58 en croisière, et peut être lancé depuis des bombardiers comme le Tu-160. Sa portée est de 2 500 à 2 800 km (CSIS)."
+    },
+    {
+     "h": "Voler bas",
+     "b": "Selon le CSIS, il peut raser le terrain, à 30 à 60 m d’altitude, pour passer sous la couverture radar. Des composites absorbent aussi une partie des ondes radar. L’ogive conventionnelle pèse environ 450 kg."
+    },
+    {
+     "h": "Se repérer",
+     "b": "Guidage en trois temps : une centrale inertielle estime la position, le GLONASS la corrige, puis une caméra compare le relief survolé à une carte en mémoire. Près de la cible, un autodirecteur TV ou infrarouge prend le relais."
+    },
+    {
+     "h": "Précision et histoire",
+     "b": "Le CSIS estime l’erreur circulaire probable à 10 à 20 m en général. Premier emploi au combat : novembre 2015, en Syrie. Une variante à charge nucléaire existe, le Kh-102."
+    },
+    {
+     "h": "Le modèle générique",
+     "b": "HowStuffWorks décrit un missile type américain : turboréacteur, propulseur d’appoint à fusée au lancement, guidage inertiel, comparaison du relief (TERCOM), GPS, puis caméra en phase finale (DSMAC). Les détails varient selon les modèles."
+    },
+    {
+     "q": "À quelle vitesse vole le Kh-101 en croisière?",
+     "o": [
+      "Supersonique, Mach 3",
+      "Subsonique, environ Mach 0,6",
+      "Hypersonique, Mach 10"
+     ],
+     "a": 1,
+     "w": "Environ Mach 0,58, donc subsonique."
+    },
+    {
+     "q": "Quel système corrige la position estimée par la centrale inertielle du Kh-101?",
+     "o": [
+      "Le sonar",
+      "Le Wi-Fi",
+      "Le GLONASS"
+     ],
+     "a": 2,
+     "w": "Le GLONASS, l’équivalent russe du GPS."
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-spengler",
+   "date": "2026-12-28",
+   "prio": 1,
+   "cat": "Sport",
+   "t": "La Coupe Spengler : pourquoi on joue au hockey à Davos entre Noël et le Nouvel An",
+   "s": "Un tournoi né en 1923 pour des clubs exclus des compétitions officielles",
+   "maj": "Rappel : 28 déc. 2026",
+   "pic": "jauge",
+   "src": [
+    "https://fr.wikipedia.org/wiki/Coupe_Spengler",
+    "https://www.hhof.com/legendsofhockey/html/GHsilver_splashspenglercup.shtml"
+   ],
+   "cards": [
+    {
+     "h": "Une coupe de 1923",
+     "b": "La Coupe Spengler a été offerte en 1923 par le docteur Carl Spengler, de Davos, en Suisse. Le tournoi se tient chaque année dans cette station des Alpes, entre Noël et le Nouvel An."
+    },
+    {
+     "h": "Pourquoi à l’origine",
+     "b": "Selon le Temple de la renommée du hockey, elle devait permettre à l’Allemagne et à l’Autriche, exclues des compétitions officielles de la fédération internationale après la Première Guerre mondiale, de jouer à l’international avec leurs meilleurs clubs."
+    },
+    {
+     "h": "Qui joue ?",
+     "b": "Les équipes invitées sont choisies par le HC Davos, l’hôte du tournoi : surtout des clubs européens, avec parfois des équipes nationales. Le format a varié : cinq équipes autrefois, six réparties en deux poules à partir de 2010, selon Wikipédia."
+    },
+    {
+     "h": "Le Canada",
+     "b": "Une équipe canadienne, généralement une sélection, y participe depuis 1984. Selon Wikipédia, elle domine le tournoi avec 14 titres, un chiffre tiré d’une version consultée en 2025 : il a pu changer depuis."
+    },
+    {
+     "h": "Les pros nord-américains",
+     "b": "Les Rochester Americans, de la Ligue américaine de hockey, ont été en 1996 la première équipe professionnelle nord-américaine à y jouer. Ils ont terminé quatrièmes."
+    },
+    {
+     "q": "En quelle année la Coupe Spengler a-t-elle été offerte?",
+     "o": [
+      "1984",
+      "1996",
+      "1923"
+     ],
+     "a": 2,
+     "w": "En 1923, par le docteur Carl Spengler."
+    },
+    {
+     "q": "Depuis quand une équipe canadienne y participe-t-elle?",
+     "o": [
+      "1923",
+      "1984",
+      "1996"
+     ],
+     "a": 1,
+     "w": "Depuis 1984."
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-virus",
+   "date": "2026-12-28",
+   "prio": 2,
+   "cat": "Santé",
+   "t": "Urgences sous pression : où en sont la COVID-19 et la grippe au Québec",
+   "s": "Santé Québec et l’INSPQ décrivent une circulation modérée, mais des urgences chargées",
+   "maj": "À jour : 28 déc. 2026 (données du 21 et du 22 déc.)",
+   "pic": "courbe",
+   "src": [
+    "https://www.quebec.ca/nouvelles/actualites/details/urgences-sous-pression-et-circulation-des-virus-sante-quebec-et-la-sante-publique-font-le-point-73634",
+    "https://www.inspq.qc.ca/sites/default/files/documents/virus-respiratoires-synthese/20262027/2026-50.pdf"
+   ],
+   "cards": [
+    {
+     "h": "Les urgences",
+     "b": "Selon Santé Québec (21 décembre), les urgences ont reçu en moyenne 10 360 visites par jour ces trois dernières semaines, contre 9 920 l’an dernier. La pression est forte, surtout dans le Grand Montréal."
+    },
+    {
+     "h": "COVID-19",
+     "b": "Santé Québec : les visites à l’urgence pour la COVID ont augmenté d’environ 50 % en une semaine et dépassent le sommet hebdomadaire de la saison dernière. L’INSPQ (22 décembre) parle d’une circulation modérée dont la croissance semble ralentir, mais les éclosions en CHSLD et les décès augmentent encore."
+    },
+    {
+     "h": "Grippe et VRS",
+     "b": "La grippe progresse aussi, mais ses visites à l’urgence restent bien sous le sommet de l’an dernier. L’INSPQ décrit une circulation modérée, en hausse, avec des hospitalisations en augmentation. Le VRS reste très bas, avec une positivité stable à 1,2 %."
+    },
+    {
+     "h": "Les conseils",
+     "b": "Rester à la maison avec de la fièvre, porter un masque avec des symptômes respiratoires, éviter les personnes vulnérables et se faire vacciner. Pour un problème peu grave, d’autres options existent : 811, pharmacien, médecin de famille ou infirmière praticienne."
+    },
+    {
+     "q": "Combien de visites par jour aux urgences en moyenne, ces trois dernières semaines?",
+     "o": [
+      "9 920",
+      "10 360",
+      "13 600"
+     ],
+     "a": 1,
+     "w": "10 360, contre 9 920 l’an dernier."
+    },
+    {
+     "q": "Quel virus est très bas actuellement, selon l’INSPQ?",
+     "o": [
+      "La COVID-19",
+      "La grippe",
+      "Le VRS"
+     ],
+     "a": 2,
+     "w": "Le VRS, avec une positivité stable à 1,2 %."
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-menunoel",
+   "date": "2026-12-28",
+   "prio": 1,
+   "cat": "Cuisine",
+   "t": "D’où vient le menu de Noël québécois",
+   "s": "De l’orignal de 1671 au ragoût de pattes, un menu qui a beaucoup changé",
+   "maj": "Rappel : 28 déc. 2026",
+   "pic": "hash",
+   "src": [
+    "https://www.noovomoi.ca/cuisiner/trucs-et-inspirations/article.evolution-menu-noel-quebec.1.2194887.html",
+    "https://en.wikipedia.org/wiki/Rago%C3%BBt_de_Pattes_de_Cochon"
+   ],
+   "cards": [
+    {
+     "h": "Le plus ancien repas",
+     "b": "Selon l’historien Michel Lambert (NoovoMoi), le plus ancien témoignage écrit d’un souper de Noël au Québec date de 1671-1672. Un missionnaire jésuite décrit un repas d’orignal et de castor, obtenu avec des chasseurs autochtones."
+    },
+    {
+     "h": "Un réveillon léger",
+     "b": "Avant le milieu du XXe siècle, le souper du réveillon était léger : messe de minuit, puis beignes et chaussons à la viande. Le grand festin venait le lendemain, ou au jour de l’An."
+    },
+    {
+     "h": "La dinde arrive",
+     "b": "À la fin des années 1940, la dinde remplace l’oie. L’article l’attribue à la publicité d’une entreprise qui importait des dindes des États-Unis et de l’Ontario. Le menu se serait stabilisé dans les années 1960."
+    },
+    {
+     "h": "Le ragoût",
+     "b": "Le ragoût de pattes de cochon se fait avec des pattes de porc et de la farine grillée, assaisonné de muscade, de clou de girofle et de cannelle. On le sert souvent avec la dinde. Plus ancienne recette connue : La Cuisinière canadienne, 1840 ; l’origine est débattue."
+    },
+    {
+     "h": "Plus américain qu’on pense",
+     "b": "Michel Lambert estime qu’environ 70 % des plats du menu actuel viennent des États-Unis, le reste de la France. Les ajouts récents incluent le tartare, les sushis et la fondue chinoise ou bourguignonne."
+    },
+    {
+     "q": "Que mange-t-on au réveillon avant le milieu du XXe siècle?",
+     "o": [
+      "Un repas léger : beignes et chaussons à la viande",
+      "Une dinde farcie",
+      "Un ragoût de pattes"
+     ],
+     "a": 0,
+     "w": "Le souper était léger, après la messe de minuit."
+    },
+    {
+     "q": "Quel ouvrage contient la plus ancienne recette connue du ragoût de pattes?",
+     "o": [
+      "Les Anciens Canadiens",
+      "La Cuisinière canadienne",
+      "Le Petit Larousse"
+     ],
+     "a": 1,
+     "w": "La Cuisinière canadienne, en 1840."
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-avertissements",
+   "date": "2026-12-28",
+   "prio": 2,
+   "cat": "Voyage",
+   "t": "Voyage dans le Sud : lire les avertissements du gouvernement avant de partir",
+   "s": "Quatre niveaux d’avertissement, et un effet possible sur votre assurance",
+   "maj": "À jour : 28 déc. 2026 (cartes du 10 déc.)",
+   "pic": "hemi",
+   "src": [
+    "https://www.noovomoi.ca/voyages-sorties/destinations-conseils/article/vous-partez-dans-le-sud-cet-hiver-le-canada-lance-des-avertissements-pour-plusieurs-destinations-populaires/",
+    "https://www.narcity.com/fr/avertissement-voyage-destinations-sud-decembre-2026"
+   ],
+   "cards": [
+    {
+     "h": "Quatre niveaux",
+     "b": "Le gouvernement du Canada classe les destinations en quatre niveaux : prendre les mesures de sécurité normales, faire preuve d’un haut degré de prudence, éviter tout voyage non essentiel, éviter tout voyage. Selon CTV, les cartes ont été mises à jour le 10 décembre."
+    },
+    {
+     "h": "Le Sud cet hiver",
+     "b": "Selon CTV et Narcity (décembre), le Mexique, la République dominicaine, la Jamaïque, le Costa Rica, les Bahamas et les Turks et Caicos demandent un haut degré de prudence. Cuba est classé « éviter tout voyage non essentiel », à cause de pénuries d’électricité, de carburant, de nourriture, d’eau et de médicaments."
+    },
+    {
+     "h": "Le détail compte",
+     "b": "Un niveau 2 peut cacher des zones à éviter. Selon Narcity, le Mexique est au niveau 2, mais le Canada y déconseille les voyages non essentiels dans plusieurs États, en tout ou en partie. Lisez l’avis de votre région précise."
+    },
+    {
+     "h": "L’assurance",
+     "b": "Selon CTV, un avertissement orange ou rouge peut exclure l’annulation ou l’interruption de voyage. Cela dépend de la date d’achat de la police, de la raison de l’avertissement et du contrat. Vérifiez auprès de l’assureur, du régime collectif ou de l’émetteur de carte."
+    },
+    {
+     "h": "Avant de partir",
+     "b": "Conseils de Flight Centre Canada rapportés par CTV : un passeport valide plusieurs mois après le retour, éviter les correspondances serrées, arriver au moins trois heures avant un vol international et consulter l’avis peu avant le départ."
+    },
+    {
+     "q": "Combien de niveaux d’avertissement compte l’échelle du gouvernement du Canada?",
+     "o": [
+      "Trois",
+      "Quatre",
+      "Dix"
+     ],
+     "a": 1,
+     "w": "Quatre niveaux, de la prudence normale à « éviter tout voyage »."
+    },
+    {
+     "q": "Quel type d’avertissement peut exclure l’assurance annulation?",
+     "o": [
+      "Vert",
+      "Jaune",
+      "Orange ou rouge"
+     ],
+     "a": 2,
+     "w": "Selon CTV, un avertissement orange ou rouge peut exclure l’annulation ou l’interruption."
+    }
+   ]
+  },
+  {
+   "id": "d-20261228-auldlangsyne",
+   "date": "2026-12-28",
+   "prio": 1,
+   "cat": "Culture",
+   "t": "Auld Lang Syne : d’où vient la chanson de minuit",
+   "s": "Un poème écossais de 1788, chanté en cercle, les bras croisés",
+   "maj": "Rappel : 28 déc. 2026",
+   "pic": "lune",
+   "src": [
+    "https://www.scotland.org/inspiration/the-history-and-words-of-auld-lang-syne",
+    "https://www.nationalgeographic.com/history/article/auld-lang-syne-new-years-eve-tradition"
+   ],
+   "cards": [
+    {
+     "h": "Un vieux poème",
+     "b": "Robert Burns a envoyé le poème au Scots Musical Museum en 1788. « Auld lang syne » se traduit à peu près par « pour le bon vieux temps »."
+    },
+    {
+     "h": "Pas tout à fait de Burns",
+     "b": "Selon National Geographic, un poème d’Allan Ramsay de 1724 utilisait déjà la formule. Burns disait lui-même avoir recueilli ces paroles du chant d’un vieil homme."
+    },
+    {
+     "h": "La mélodie",
+     "b": "Selon National Geographic, l’air que l’on chante aujourd’hui est associé à l’éditeur George Thomson, vers 1799-1801."
+    },
+    {
+     "h": "Au Hogmanay",
+     "b": "Au Nouvel An écossais, on forme un cercle et on croise les bras pour la dernière strophe, selon scotland.org. L’Église d’Écosse a interdit Noël en 1640 : le Hogmanay est devenu la grande fête d’hiver."
+    },
+    {
+     "h": "En Amérique",
+     "b": "En 1929, Guy Lombardo et ses Royal Canadians l’ont jouée lors d’une émission de radio du Nouvel An, et sont restés un incontournable de minuit jusqu’en 1976. La musicologue M. J. Grant doute pourtant qu’ils aient lancé la tradition."
+    },
+    {
+     "q": "Comment chante-t-on la dernière strophe au Hogmanay?",
+     "o": [
+      "En silence",
+      "À genoux",
+      "En cercle, bras croisés"
+     ],
+     "a": 2,
+     "w": "En cercle, en croisant les bras, selon scotland.org."
+    },
+    {
+     "q": "En quelle année Burns a-t-il envoyé le poème au Scots Musical Museum?",
+     "o": [
+      "1788",
+      "1888",
+      "1688"
+     ],
+     "a": 0,
+     "w": "En 1788."
     }
    ]
   }
