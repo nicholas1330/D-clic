@@ -1,567 +1,6 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "lessons": [
-  {
-   "id": "d-20261214-exchange",
-   "date": "2026-12-14",
-   "prio": 3,
-   "cat": "Cyber",
-   "t": "Exchange : une faille zero-day exploitée dans Outlook Web",
-   "s": "Microsoft confirme l’exploitation active",
-   "maj": "À jour : 14 déc. 2026",
-   "pic": "courriel",
-   "src": [
-    "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-    "https://www.esecurityplanet.com/weekly-roundup/exchange-zero-day-ai-attacks-and-mega-breaches-define-the-week/"
-   ],
-   "cards": [
-    {
-     "h": "Ce qui est confirmé",
-     "b": "Microsoft confirme l’exploitation active d’une vulnérabilité qui touche Outlook Web Access (OWA) sur les serveurs Exchange gérés par les entreprises elles-mêmes."
-    },
-    {
-     "h": "Comment l’attaque fonctionne",
-     "b": "Selon The Hacker News, un attaquant non authentifié envoie un courriel spécialement conçu. Quand l’utilisateur l’ouvre dans Outlook sur le web, un script s’exécute dans sa session : l’attaquant peut lire et envoyer des courriels à sa place."
-    },
-    {
-     "h": "Qui est exposé",
-     "b": "Exchange Online n’est pas touché. Les serveurs sur site et les environnements hybrides le sont. Au 11 décembre, il n’existait pas de correctif définitif."
-    },
-    {
-     "h": "Que faire",
-     "b": "Appliquer les mesures d’atténuation temporaires de Microsoft, surveiller l’activité d’OWA et se préparer à installer le correctif dès sa sortie."
-    },
-    {
-     "h": "Zero-day, ça veut dire quoi?",
-     "b": "Une faille que les attaquants exploitent avant qu’un correctif existe : le fournisseur a eu « zéro jour » pour réagir."
-    },
-    {
-     "q": "Quels serveurs sont exposés à cette faille?",
-     "o": [
-      "Exchange Online",
-      "Exchange gérés sur site ou en hybride",
-      "Tous les iPhone"
-     ],
-     "a": 1,
-     "w": "Exchange Online n’est pas touché."
-    },
-    {
-     "q": "Pourquoi parle-t-on de zero-day?",
-     "o": [
-      "Elle date d’aujourd’hui",
-      "Exploitée avant qu’un correctif existe",
-      "Elle efface les données en zéro jour"
-     ],
-     "a": 1,
-     "w": "Le fournisseur n’a eu aucun jour pour corriger avant l’exploitation."
-    }
-   ]
-  },
-  {
-   "id": "d-20261214-partielles",
-   "date": "2026-12-14",
-   "prio": 2,
-   "cat": "Politique",
-   "t": "Élections partielles fédérales : les libéraux gagnent un siège net",
-   "s": "Le 7 décembre, six circonscriptions",
-   "maj": "À jour : 14 déc. 2026",
-   "pic": "votes",
-   "src": [
-    "https://www.wcax.com/2026/12/08/carneys-liberals-expand-majority-canadian-special-elections-face-setback-left/",
-    "https://www.narcity.com/five-things-to-know-about-monday-s-byelections"
-   ],
-   "cards": [
-    {
-     "big": "3 sur 6",
-     "b": "Lors des six élections partielles du 7 décembre, les libéraux ont gagné trois circonscriptions, pour un gain net d’un siège."
-    },
-    {
-     "h": "Les gains libéraux",
-     "b": "Ils ont pris Brantford—Brant South aux conservateurs, Saint-Hyacinthe—Bagot—Acton au Bloc québécois, et ont conservé Scarborough-Nord."
-    },
-    {
-     "h": "Le revers",
-     "b": "Le NPD a pris Laurier—Sainte-Marie aux libéraux (Nima Machouf) et gardé Rosemont—La Petite-Patrie. C’est la première défaite libérale en partielle depuis l’arrivée de Mark Carney."
-    },
-    {
-     "h": "Le nouveau décompte",
-     "b": "Libéraux 176, conservateurs 137, NPD 7. La majorité en exige 172. Les conservateurs ont gardé une circonscription en Saskatchewan."
-    },
-    {
-     "h": "Ce qu’on en retient",
-     "b": "Carney dit accepter les résultats « avec gratitude et une certaine humilité ». Un politologue de McGill y voit des électeurs progressistes de Montréal frustrés par des politiques plus à droite."
-    },
-    {
-     "q": "Combien de sièges faut-il pour une majorité?",
-     "o": [
-      "155",
-      "172",
-      "200"
-     ],
-     "a": 1,
-     "w": "172, et les libéraux en ont maintenant 176."
-    },
-    {
-     "q": "Quel parti a pris Laurier—Sainte-Marie?",
-     "o": [
-      "Le NPD",
-      "Le Bloc",
-      "Les conservateurs"
-     ],
-     "a": 0,
-     "w": "Le NPD, aux dépens des libéraux."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261214-partielles.jpg",
-     "c": "Photo : archer10 (Dennis) · CC BY-SA 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261214-peq",
-   "date": "2026-12-14",
-   "prio": 3,
-   "cat": "Québec",
-   "t": "Immigration : pas de deuxième phase pour le PEQ, plan reporté au 2 février",
-   "s": "Environ 31 000 demandes reçues",
-   "maj": "À jour : 14 déc. 2026",
-   "pic": "loi",
-   "src": [
-    "https://www.noovo.info/nouvelles/politique/article/immigration-pas-de-phase-2-au-peq-annonce-la-ministre-gentilcore/",
-    "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464"
-   ],
-   "cards": [
-    {
-     "h": "L’annonce",
-     "b": "Le 10 décembre, la ministre de l’Immigration, Catherine Gentilcore, a annoncé qu’il n’y aurait pas de deuxième phase pour le Programme de l’expérience québécoise (PEQ). Les dossiers seront traités sur plusieurs années, en priorisant les besoins des régions."
-    },
-    {
-     "big": "31 000",
-     "b": "La période de dépôt a duré du 2 juillet au 31 octobre 2026. Le gouvernement attendait entre 8 000 et 12 000 demandes, selon Noovo. Il en a reçu environ 31 000."
-    },
-    {
-     "h": "Les cibles restent",
-     "b": "Environ 35 000 résidents permanents par an, et une réduction de moitié du nombre de résidents non permanents d’ici 2030."
-    },
-    {
-     "h": "Le plan 2027 est reporté",
-     "b": "Le plan d’immigration sera déposé le 2 février, plutôt qu’à la fin de l’année. La ministre dit avoir besoin de temps sur l’immigration temporaire."
-    },
-    {
-     "h": "Les réactions",
-     "b": "Le premier ministre parle d’une « explosion » de demandes. Les libéraux dénoncent le retard. Québec solidaire demande de traiter hors seuils les « orphelins du PEQ »."
-    },
-    {
-     "q": "Combien de demandes le PEQ a-t-il reçues?",
-     "o": [
-      "Environ 31 000",
-      "Environ 8 000",
-      "Environ 100 000"
-     ],
-     "a": 0,
-     "w": "Environ 31 000, contre 8 000 à 12 000 attendues."
-    },
-    {
-     "q": "Quand le plan d’immigration 2027 sera-t-il déposé?",
-     "o": [
-      "31 décembre",
-      "2 février",
-      "1er avril"
-     ],
-     "a": 1,
-     "w": "Le 2 février (2027)."
-    }
-   ]
-  },
-  {
-   "id": "d-20261214-amundsen",
-   "date": "2026-12-14",
-   "prio": 1,
-   "cat": "Histoire",
-   "t": "14 décembre 1911 : Amundsen atteint le pôle Sud",
-   "s": "Cinq hommes, des chiens et la victoire sur Scott",
-   "maj": "Anniversaire, 14 décembre",
-   "pic": "hemi",
-   "src": [
-    "https://www.history.com/this-day-in-history/december-14/amundsen-reaches-south-pole",
-    "https://www.livescience.com/human-behavior/science-history-norwegian-explorer-wins-the-treacherous-race-to-the-south-pole-while-british-rival-perishes-along-with-his-crew-dec-14-1911",
-    "https://amnh.org/explore/ology/earth/race-to-the-south-pole/to-the-pole-who-won"
-   ],
-   "cards": [
-    {
-     "big": "14 déc. 1911",
-     "b": "Le Norvégien Roald Amundsen atteint le pôle Sud avec quatre compagnons : Hanssen, Hassel, Wisting et Bjaaland. Ils ont devancé de plus d’un mois le Britannique Robert Falcon Scott."
-    },
-    {
-     "h": "Les chiens, d’abord",
-     "b": "Amundsen voyageait avec quatre traîneaux tirés par des chiens (13 par traîneau). Scott misait sur des traîneaux à moteur, des poneys de Sibérie et des chiens."
-    },
-    {
-     "h": "Un avantage de départ",
-     "b": "Sa base, Framheim, était à environ 100 km plus près du pôle que celle de Scott. Son équipe portait des vêtements de style inuit, plutôt que de la laine."
-    },
-    {
-     "h": "La tragédie de Scott",
-     "b": "Scott arrive 35 jours plus tard, le 18 janvier 1912, et trouve la tente norvégienne. Lui et ses compagnons meurent au retour. Leurs corps sont retrouvés en novembre 1912."
-    },
-    {
-     "q": "Combien d’hommes composaient l’équipe d’Amundsen au pôle?",
-     "o": [
-      "Cinq",
-      "Douze",
-      "Trois"
-     ],
-     "a": 0,
-     "w": "Amundsen et quatre compagnons."
-    },
-    {
-     "q": "Qu’est-il arrivé à Scott?",
-     "o": [
-      "Il est arrivé le premier",
-      "Il est arrivé 35 jours plus tard et a péri au retour",
-      "Il a abandonné avant le pôle"
-     ],
-     "a": 1,
-     "w": "Arrivé le 18 janvier 1912, il est mort au retour."
-    }
-   ]
-  },
-  {
-   "id": "d-20261214-qr",
-   "date": "2026-12-14",
-   "prio": 2,
-   "cat": "Comment ça marche",
-   "t": "Comment fonctionne un code QR (et pourquoi se méfier)",
-   "s": "Inventé chez Denso en 1994",
-   "maj": "Explication de fond",
-   "pic": "hash",
-   "src": [
-    "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code",
-    "https://epo.org/learning-events/european-inventor/finalists/2014/hara.html"
-   ],
-   "cards": [
-    {
-     "h": "Né pour les pièces d’auto",
-     "b": "Le code QR est lancé en 1994 par Denso, au Japon, pour suivre les pièces d’automobile en usine. Masahiro Hara dirigeait l’équipe."
-    },
-    {
-     "h": "Un code en deux dimensions",
-     "b": "Un code-barres classique encode l’information dans la largeur de ses barres. Un code QR l’encode dans la disposition de carrés sombres et clairs, en lignes et en colonnes."
-    },
-    {
-     "h": "Lisible sous tous les angles",
-     "b": "Des motifs de repérage aux coins permettent au lecteur de s’orienter. Chaque motif suit un rapport 1:1:3:1:1 de noir et de blanc. L’idée est venue à Hara en voyant un grand immeuble depuis un train."
-    },
-    {
-     "h": "Costaud",
-     "b": "Un QR peut contenir jusqu’à environ 7 000 chiffres. Selon IEEE Spectrum, on peut encore le lire si 30 % de sa surface est abîmée, grâce à la correction d’erreurs."
-    },
-    {
-     "h": "Le piège",
-     "b": "Un QR est opaque : on ne voit pas le lien qu’il contient avant de le scanner. Un faux QR collé sur un parcomètre ou un menu peut mener vers un faux site. Vérifie l’adresse avant de saisir quoi que ce soit."
-    },
-    {
-     "q": "En quelle année le code QR a-t-il été lancé?",
-     "o": [
-      "1974",
-      "1994",
-      "2004"
-     ],
-     "a": 1,
-     "w": "En 1994, chez Denso."
-    },
-    {
-     "q": "Pourquoi se méfier d’un QR collé sur un parcomètre?",
-     "o": [
-      "Il est trop petit",
-      "On ne voit pas le lien avant de scanner",
-      "Il ne fonctionne qu’une fois"
-     ],
-     "a": 1,
-     "w": "Le lien est caché : il peut mener à un faux site."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261214-qr.jpg",
-     "c": "Photo : EEPaul · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261214-golf",
-   "date": "2026-12-14",
-   "prio": 1,
-   "cat": "Sport",
-   "t": "Pourquoi un parcours de golf compte 18 trous",
-   "s": "Le hasard de St Andrews, 1764",
-   "maj": "Fun fact",
-   "pic": "jauge",
-   "src": [
-    "https://www.golfdigest.com/story/did-you-know-why-does-a-golf-course-have-18-holes",
-    "https://www.scottishgolfhistory.org/origin-of-golf-terms/18-hole-round/"
-   ],
-   "cards": [
-    {
-     "h": "22 trous, d’abord",
-     "b": "Le Old Course de St Andrews, en Écosse, comptait 12 trous alignés. Dix étaient joués deux fois, à l’aller et au retour : une partie de 22 trous."
-    },
-    {
-     "big": "1764",
-     "b": "Les golfeurs ont fusionné les quatre premiers trous courts en deux. Le parcours est passé à 18 trous. Scottish Golf History parle d’un changement plutôt arbitraire."
-    },
-    {
-     "h": "Pas de norme immédiate",
-     "b": "Prestwick a ouvert en 1851 avec 12 trous. C’est le prestige de St Andrews, siège du Royal and Ancient, qui a fini par imposer le 18."
-    },
-    {
-     "h": "Le mythe du whisky",
-     "b": "Non, 18 trous ne correspondent pas aux 18 gorgées d’une bouteille de scotch. Selon Golf Digest, qui cite Snopes, c’est faux."
-    },
-    {
-     "q": "Combien de trous comptait une partie à St Andrews avant 1764?",
-     "o": [
-      "12",
-      "22",
-      "9"
-     ],
-     "a": 1,
-     "w": "Dix trous joués deux fois, plus deux : 22."
-    },
-    {
-     "q": "L’histoire du whisky expliquant les 18 trous est…",
-     "o": [
-      "Vraie",
-      "Un mythe",
-      "Prouvée par le R&A"
-     ],
-     "a": 1,
-     "w": "Aucun lien avec le nombre de trous."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261214-golf.jpg",
-     "c": "Photo : danperry.com · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261214-vitd",
-   "date": "2026-12-14",
-   "prio": 1,
-   "cat": "Santé",
-   "t": "Vitamine D : ce que recommande Santé Canada",
-   "s": "400 UI, par aliments ou supplément",
-   "maj": "Selon Santé Canada",
-   "pic": "soleil",
-   "src": [
-    "https://www.canada.ca/fr/sante-canada/services/nutriments/vitamine-d.html",
-    "https://www.canada.ca/fr/sante-canada/services/guide-alimentaire/explorez/lignes-directrices-matieres-alimentation/application/conseils-supplements-vitamines-mineraux.html"
-   ],
-   "cards": [
-    {
-     "big": "400 UI",
-     "b": "Santé Canada recommande un supplément quotidien de 400 UI (10 µg) pour les adultes de 51 ans et plus."
-    },
-    {
-     "h": "De 2 à 50 ans",
-     "b": "On peut obtenir sa vitamine D des aliments, tous les jours. Sinon, un supplément quotidien de 400 UI est approprié."
-    },
-    {
-     "h": "Peu d’aliments en contiennent",
-     "b": "Les aliments enrichis sont la principale source : lait, boissons végétales enrichies, margarine molle. Mais aussi le jaune d’œuf et les poissons gras (saumon, omble chevalier, truite arc-en-ciel)."
-    },
-    {
-     "h": "Et le soleil?",
-     "b": "La peau en fabrique au soleil, mais la saison, les nuages, le smog, l’écran solaire et l’âge réduisent la production. Santé Canada recommande une source quotidienne parce que ces facteurs touchent beaucoup de gens au pays."
-    },
-    {
-     "q": "Quel supplément quotidien est recommandé aux 51 ans et plus?",
-     "o": [
-      "100 UI",
-      "400 UI",
-      "4 000 UI"
-     ],
-     "a": 1,
-     "w": "400 UI (10 µg)."
-    },
-    {
-     "q": "Qu’est-ce qui réduit la production de vitamine D par la peau?",
-     "o": [
-      "La saison et les nuages",
-      "Boire de l’eau",
-      "Faire du sport"
-     ],
-     "a": 0,
-     "w": "Saison, nuages, smog, écran solaire, âge."
-    }
-   ]
-  },
-  {
-   "id": "d-20261214-danger",
-   "date": "2026-12-14",
-   "prio": 1,
-   "cat": "Cuisine",
-   "t": "La zone de danger : entre 4 °C et 60 °C",
-   "s": "Où les bactéries se multiplient",
-   "maj": "Selon Santé Canada",
-   "pic": "loupe",
-   "src": [
-    "https://www.canada.ca/fr/sante-canada/services/conseils-generaux-salubrite/conseils-salubrite-restes-alimentaires.html",
-    "https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/conservation-aliments/temperatures-conservation"
-   ],
-   "cards": [
-    {
-     "big": "4–60 °C",
-     "b": "Entre 4 °C et 60 °C, les bactéries nocives se multiplient rapidement et peuvent produire des toxines. Garde le froid à 4 °C ou moins, et le chaud à 60 °C ou plus."
-    },
-    {
-     "h": "La règle des deux heures",
-     "b": "Santé Canada dit de jeter les aliments cuits laissés plus de deux heures à la température ambiante."
-    },
-    {
-     "h": "Les restes",
-     "b": "Mets-les au frigo sans tarder, dans des contenants peu profonds pour qu’ils refroidissent vite. Mange-les en deux ou trois jours, ou congèle-les."
-    },
-    {
-     "h": "Réchauffer, pas risquer",
-     "b": "Chauffe les restes à 74 °C à cœur, vérifié au thermomètre numérique. Attention : la cuisson n’élimine pas toujours toutes les bactéries ou leurs toxines."
-    },
-    {
-     "q": "Quelle est la zone de danger?",
-     "o": [
-      "0 à 10 °C",
-      "4 à 60 °C",
-      "60 à 100 °C"
-     ],
-     "a": 1,
-     "w": "Entre 4 et 60 °C, les bactéries se multiplient vite."
-    },
-    {
-     "q": "Combien de temps peut rester un plat cuit à la température ambiante?",
-     "o": [
-      "Une nuit",
-      "Pas plus de deux heures",
-      "Quatre heures"
-     ],
-     "a": 1,
-     "w": "Au-delà de deux heures, Santé Canada dit de le jeter."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261214-danger.jpg",
-     "c": "Photo : armigeress · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261214-passeport",
-   "date": "2026-12-14",
-   "prio": 1,
-   "cat": "Voyage",
-   "t": "Passeport : le piège de la date d’expiration",
-   "s": "Valide combien de temps après ton retour?",
-   "maj": "Selon CAA-Québec et Canada.ca",
-   "pic": "cle",
-   "src": [
-    "https://www.caaquebec.com/fr/conseils/preparer-un-voyage/renouvellement-passeport-devez-savoir",
-    "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/passeports-canadiens/centre-aide/informations-voyages.html"
-   ],
-   "cards": [
-    {
-     "h": "5 ou 10 ans",
-     "b": "Un passeport canadien d’adulte est valide 5 ou 10 ans, selon la version choisie."
-    },
-    {
-     "big": "6 mois",
-     "b": "Beaucoup de pays exigent que ton passeport soit valide au moins six mois après la date de ton retour. Chaque pays a ses règles : vérifie sur voyage.gc.ca."
-    },
-    {
-     "h": "Le conseil officiel",
-     "b": "Le gouvernement du Canada déconseille de voyager avec un passeport qui expire pendant le voyage ou peu après le retour. Certains pays refusent l’entrée dans ce cas."
-    },
-    {
-     "h": "Prévois du temps",
-     "b": "Par la poste, compte 20 jours ouvrables ou plus pour un renouvellement. En personne, environ 10 jours ouvrables. Vérifie les délais actuels avant de demander."
-    },
-    {
-     "q": "Selon CAA-Québec, quelle règle appliquent beaucoup de pays?",
-     "o": [
-      "Passeport valide 6 mois après le retour",
-      "Passeport neuf obligatoire",
-      "Visa de 6 mois"
-     ],
-     "a": 0,
-     "w": "Valide au moins six mois après le retour."
-    },
-    {
-     "q": "Où vérifier les règles d’entrée de ton pays de destination?",
-     "o": [
-      "voyage.gc.ca",
-      "Sur les réseaux sociaux",
-      "À l’aéroport seulement"
-     ],
-     "a": 0,
-     "w": "Le site officiel voyage.gc.ca."
-    }
-   ]
-  },
-  {
-   "id": "d-20261214-casse",
-   "date": "2026-12-14",
-   "prio": 1,
-   "cat": "Culture",
-   "t": "Casse-Noisette : un flop devenu la tradition de Noël",
-   "s": "Décembre 1892, Saint-Pétersbourg",
-   "maj": "Fun fact",
-   "pic": "lune",
-   "src": [
-    "https://www.history.com/articles/nutcracker-ballet-origins-tchaikovsky-christmas",
-    "https://ebsco.com/research-starters/history/first-performance-tchaikovskys-nutcracker"
-   ],
-   "cards": [
-    {
-     "h": "Une première fraîchement accueillie",
-     "b": "Le ballet est créé en décembre 1892 au théâtre Mariinsky de Saint-Pétersbourg. Les critiques sont surtout défavorables : Tchaikovsky écrit que les journaux l’ont « injurié cruellement »."
-    },
-    {
-     "h": "Une équipe en coulisses",
-     "b": "Tchaikovsky signe la musique. Marius Petipa, malade, cède la chorégraphie à son assistant Lev Ivanov. L’histoire vient du conte d’E.T.A. Hoffmann (1816), adapté par Alexandre Dumas."
-    },
-    {
-     "h": "Le virage américain",
-     "b": "En 1944, le San Francisco Ballet monte la première production complète aux États-Unis et lance une tradition annuelle. En 1954, la version de George Balanchine la popularise."
-    },
-    {
-     "h": "Un succès télévisé",
-     "b": "Une version abrégée de Balanchine passe à la télé en 1957. Aujourd’hui, le ballet est un incontournable de la période des Fêtes."
-    },
-    {
-     "q": "Comment la première de 1892 a-t-elle été accueillie?",
-     "o": [
-      "Triomphe immédiat",
-      "Plutôt mal par la critique",
-      "Interdite par le tsar"
-     ],
-     "a": 1,
-     "w": "Critiques surtout défavorables."
-    },
-    {
-     "q": "Quelle troupe a lancé la tradition américaine en 1944?",
-     "o": [
-      "San Francisco Ballet",
-      "Royal Ballet",
-      "Bolchoï"
-     ],
-     "a": 0,
-     "w": "La première production complète aux États-Unis."
-    }
-   ]
-  },
   {
    "id": "d-20261215-auspost",
    "date": "2026-12-15",
@@ -8549,6 +7988,574 @@
      ],
      "a": 0,
      "w": "En 1788."
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-coree",
+   "date": "2026-12-29",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Corée du Sud : collision de deux pétroliers et déversement de mazout au large de Jindo",
+   "s": "L’accident du 25 décembre, aggravé par de forts vents et des vagues de 2 à 3 m",
+   "maj": "À jour : 29 déc. 2026 (accident du 25 déc.)",
+   "pic": "loupe",
+   "src": [
+    "https://koreatimes.co.kr/southkorea/20261226/coast-guard-investigating-cause-of-oil-tanker-collision-off-southwestern-coast",
+    "https://view.asiae.co.kr/en/article/2026122513040671075"
+   ],
+   "cards": [
+    {
+     "h": "L’accident",
+     "b": "Le 25 décembre vers 4 h 20, un navire-citerne de produits chimiques de 4 060 tonnes a heurté un pétrolier de 7 333 tonnes à environ 3,7 km au sud de l’île Donggeocha, au large de Jindo, dans le sud-ouest du pays. Les 35 membres d’équipage des deux navires sont indemnes."
+    },
+    {
+     "h": "La cause présumée",
+     "b": "Selon la garde côtière, citée par Asiae, le navire-citerne chimique aurait viré brusquement à gauche pour une raison inconnue et frappé l’arrière de l’autre navire. L’enquête vérifie notamment si l’équipage a repéré l’autre bateau et si la surveillance du trafic maritime a bien fonctionné. Aucun signe d’alcool n’a été relevé."
+    },
+    {
+     "h": "Le mazout",
+     "b": "La brèche, d’environ 3,5 m sur 2,5 m, est dans un réservoir de mazout lourd (bunker C). Selon le Korea Times, environ 422 kilolitres se sont écoulés d’un réservoir de 645. Asiae donne 648 kilolitres pour le réservoir et juge la quantité déversée non confirmée. Les chiffres divergent."
+    },
+    {
+     "h": "Le nettoyage",
+     "b": "Une vingtaine de navires et quelques aéronefs sont mobilisés. Le Korea Times parle de 22 navires et 3 aéronefs, Asiae de 20 navires, 3 navires de la marine et 2 aéronefs. Des vents du sud-ouest de 14 à 16 m/s et des vagues de 2 à 3 m ont gêné les travaux, selon Asiae."
+    },
+    {
+     "h": "Ce qui est en jeu",
+     "b": "Dix fermes d’algues (laver, kelp, hijiki), environ 77 hectares, se trouvent à moins de 5 km. Aucun dommage n’était signalé, mais le mauvais temps retardait l’évaluation. Asiae compare avec le déversement de 2007 du Hebei Spirit : 12 547 kilolitres, soit environ 19 fois plus."
+    },
+    {
+     "q": "Quel type de mazout s’est échappé, selon Asiae?",
+     "o": [
+      "Du diesel léger",
+      "Du bunker C",
+      "De l’essence"
+     ],
+     "a": 1,
+     "w": "Du mazout lourd, le bunker C."
+    },
+    {
+     "q": "Combien de membres d’équipage ont été blessés?",
+     "o": [
+      "Aucun",
+      "Trois",
+      "Dix-sept"
+     ],
+     "a": 0,
+     "w": "Aucun des 35 membres d’équipage n’est blessé."
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-softseal",
+   "date": "2026-12-29",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "SoftSeal : des courriels d’hameçonnage ont passé les contrôles SPF et DMARC grâce à Microsoft 365",
+   "s": "Plus de 100 marques usurpées, un correctif en décembre",
+   "maj": "À jour : 29 déc. 2026 (avis du 10 déc.)",
+   "pic": "courriel",
+   "src": [
+    "https://helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing",
+    "https://bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui s’est passé",
+     "b": "Guardio Labs a baptisé SoftSeal une campagne de courriels d’hameçonnage qui imitaient 101 marques, dont GitHub, Cisco, Accenture, Hilton, American Airlines et UBS. Les messages passaient les contrôles SPF, DMARC et ARC. Guardio a signalé la faille à Microsoft le 9 novembre."
+    },
+    {
+     "h": "Comment ça marchait",
+     "b": "L’attaquant passait par un compte Microsoft 365 gratuit et un connecteur entrant, avec un en-tête Received falsifié contenant une adresse IP tirée de l’enregistrement SPF de la marque visée. Le filtrage amélioré pour connecteurs faisait confiance à l’en-tête et marquait le message « SPF réussi »."
+    },
+    {
+     "h": "La signature de trop",
+     "b": "Microsoft a ensuite apposé une signature ARC sur ce faux résultat, que les serveurs suivants ont cru. Les messages repartaient des serveurs de Microsoft, autorisés par le SPF des marques. Selon Guardio, un domaine sur six parmi les 10 000 premiers pouvait être usurpé de cette façon."
+    },
+    {
+     "h": "Ampleur et correctif",
+     "b": "Guardio a observé plus de 50 000 courriels sur deux mois et extrapole à environ 10 millions. Microsoft a déployé un correctif le 6 décembre et publié l’avis ADV260002 le 10. Il ne voit aucune preuve d’accès non autorisé aux données des clients. Les clients n’ont rien à faire."
+    },
+    {
+     "h": "Ce que ça enseigne",
+     "b": "Microsoft recommande de signer tous les courriels sortants en DKIM, de publier un DMARC en mode quarantaine ou rejet, et de lire les rapports DMARC. Ne désactivez pas le filtrage amélioré. Notre lecture : un courriel qui passe SPF et DMARC n’est pas forcément légitime, méfiez-vous aussi du contenu."
+    },
+    {
+     "q": "Combien de marques Guardio a-t-il comptées?",
+     "o": [
+      "10",
+      "1 010",
+      "101"
+     ],
+     "a": 2,
+     "w": "101 marques."
+    },
+    {
+     "q": "Que recommande Microsoft aux propriétaires de domaines?",
+     "o": [
+      "Désactiver le filtrage amélioré",
+      "Signer en DKIM et publier DMARC en quarantaine ou rejet",
+      "Bloquer tous les courriels de Microsoft"
+     ],
+     "a": 1,
+     "w": "DKIM sur tous les domaines et DMARC en quarantaine ou rejet."
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-japon",
+   "date": "2026-12-29",
+   "prio": 2,
+   "cat": "Monde",
+   "t": "Japon : un paiement record de 1 660 milliards de yens pour héberger les forces américaines",
+   "s": "Cinq ans, de l’exercice 2027 à 2031, soit environ 10,25 milliards de dollars US",
+   "maj": "À jour : 29 déc. 2026 (annonce du 25 déc.)",
+   "pic": "hemi",
+   "src": [
+    "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
+    "https://scmp.com/news/asia/east-asia/article/3379310/deterrence-japan-pay-record-us10-billion-host-us-forces"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 25 décembre, le gouvernement japonais a annoncé qu’il paierait un montant record de 1 660 milliards de yens (environ 10,25 milliards de dollars US) sur cinq ans, de l’exercice 2027 à 2031, au titre du « soutien à l’État hôte » des forces américaines."
+    },
+    {
+     "h": "La hausse",
+     "b": "Le montant précédent, pour les cinq années précédentes, était de 1 100 milliards de yens, environ 6,5 milliards de dollars US. La hausse est d’environ 51 %, selon Al Jazeera."
+    },
+    {
+     "h": "À quoi ça sert",
+     "b": "L’argent couvre les services publics, l’entretien et le salaire du personnel japonais dans les bases américaines. Il finance aussi un nouveau quartier général des Forces américaines au Japon, qui doit être construit de 2030 à 2034."
+    },
+    {
+     "h": "La négociation",
+     "b": "L’administration Trump aurait d’abord demandé jusqu’à 3 000 milliards de yens, après des mois de négociation. Le ministre des Affaires étrangères, Toshimitsu Motegi, affirme qu’il est essentiel de maintenir une présence américaine stable alors que l’environnement de sécurité devient plus difficile."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Selon Al Jazeera, le Japon a aussi adopté un plan de défense quinquennal record de 66,3 mille milliards de yens, et une stratégie de sécurité révisée qui qualifie la Chine de plus grand défi stratégique. Le budget 2027 prévoit une hausse de 50 % des dépenses de défense."
+    },
+    {
+     "q": "Combien le Japon paiera-t-il sur cinq ans?",
+     "o": [
+      "Environ 16,6 milliards de yens",
+      "1 660 milliards de yens",
+      "16 600 milliards de yens"
+     ],
+     "a": 1,
+     "w": "1 660 milliards de yens, soit environ 10,25 milliards de dollars US."
+    },
+    {
+     "q": "Combien l’administration Trump aurait-elle d’abord demandé, selon Al Jazeera?",
+     "o": [
+      "Jusqu’à 3 000 milliards de yens",
+      "300 milliards de yens",
+      "Rien"
+     ],
+     "a": 0,
+     "w": "Jusqu’à 3 000 milliards de yens."
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-havel",
+   "date": "2026-12-29",
+   "prio": 2,
+   "cat": "Histoire",
+   "t": "29 décembre 1989 : Václav Havel devient président de la Tchécoslovaquie",
+   "s": "Un dramaturge ancien prisonnier, élu à l’unanimité par un Parlement hérité du régime",
+   "maj": "Rappel historique : 29 déc. 2026",
+   "pic": "votes",
+   "src": [
+    "https://english.radio.cz/node/8838384",
+    "https://70.coe.int/1989-vaclav-havel-becomes-president-en.html"
+   ],
+   "cards": [
+    {
+     "h": "L’élection",
+     "b": "Le 29 décembre 1989, Václav Havel est élu 9e président de la Tchécoslovaquie, un peu plus d’un mois après le début de la Révolution de velours. Le vote est unanime : sur 350 députés, 326 sont présents, aucun ne vote contre, aucun ne s’abstient."
+    },
+    {
+     "h": "Un Parlement hérité",
+     "b": "L’Assemblée fédérale élit le président. Selon Radio Prague, environ 93 % des votants avaient été élus en 1986, sous l’ancien régime. La veille, 23 nouveaux membres avaient été cooptés et Alexander Dubček, symbole du Printemps de Prague, était devenu président de l’Assemblée."
+    },
+    {
+     "h": "L’homme",
+     "b": "Havel est un intellectuel de Prague, dramaturge et dissident. Il est arrêté en janvier 1989, condamné en février, libéré sur parole en mai. Il devient le visage de la révolution et dirige les négociations avec les communistes."
+    },
+    {
+     "h": "La cérémonie",
+     "b": "L’élection a lieu au château de Prague, dans la salle Vladislav, suivie d’une messe à la cathédrale Saint-Guy avec la bénédiction du cardinal Tomášek et le Te Deum de Dvořák par la Philharmonique tchèque. Havel dira avoir ressenti « une impression d’absurdité »."
+    },
+    {
+     "h": "La suite",
+     "b": "Dubček voulait aussi la présidence, et on avait demandé à Havel de le convaincre de renoncer. Après la séparation de la Tchécoslovaquie, le « divorce de velours », Havel devient président de la République tchèque, selon le Conseil de l’Europe."
+    },
+    {
+     "q": "Quel métier Havel exerçait-il avant la révolution?",
+     "o": [
+      "Général",
+      "Dramaturge et dissident",
+      "Banquier"
+     ],
+     "a": 1,
+     "w": "Il était dramaturge et dissident."
+    },
+    {
+     "q": "Comment a-t-il été élu?",
+     "o": [
+      "Par référendum",
+      "À une voix près",
+      "À l’unanimité"
+     ],
+     "a": 2,
+     "w": "À l’unanimité des députés présents."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261229-havel.jpg",
+     "c": "Portrait de Václav Havel (date non précisée) · Photo : Kingkongphoto & www.celebrity-photos.com · CC BY-SA 2.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-mazout",
+   "date": "2026-12-29",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment nettoie-t-on un déversement de pétrole en mer",
+   "s": "Barrages, écrémeurs, dispersants, brûlage : à quoi ça sert, et pourquoi la météo décide de tout",
+   "maj": "À jour : 29 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://response.restoration.noaa.gov/node/1489",
+    "https://oceanservice.noaa.gov/education/tutorial-coastal/oil-spills/os06-sub-01.html",
+    "https://science.howstuffworks.com/environmental/green-science/cleaning-oil-spill.htm"
+   ],
+   "cards": [
+    {
+     "h": "Barrages et écrémeurs",
+     "b": "Deux bateaux tirent un barrage flottant pour concentrer le pétrole, et un écrémeur l’enlève de la surface avant qu’il atteigne la côte. Il aspire aussi de l’eau : on mesure donc un mélange pétrole-eau. Selon la NOAA, la méthode fonctionne mieux de jour, avec une nappe épaisse et une mer assez calme."
+    },
+    {
+     "h": "Dispersants",
+     "b": "Lancés depuis un petit avion ou un navire, ils brisent le pétrole en fines gouttelettes qui se mélangent à l’eau, où des microbes peuvent les dégrader. Les effets se déplacent vers la vie dans la colonne d’eau et sur le fond. La NOAA ne les utilise jamais près du rivage ni en eau peu profonde."
+    },
+    {
+     "h": "Brûlage sur place",
+     "b": "On brûle le pétrole là où il flotte. Des bateaux tirent un barrage ignifuge pour rassembler une couche assez épaisse pour brûler. Il faut du jour, des vents faibles ou venant de la terre, et une mer plate. Des appareils surveillent la fumée et les résidus."
+    },
+    {
+     "h": "Les limites",
+     "b": "Selon la NOAA, la mer agitée exclut l’écrémage et le brûlage, et les vents forts peuvent exclure le brûlage et la dispersion par avion. HowStuffWorks rapporte que la récupération mécanique retire au mieux environ 40 % du pétrole, et seulement 3 % lors de Deepwater Horizon."
+    },
+    {
+     "h": "Sur la côte",
+     "b": "La NOAA décrit des barrages près du rivage, des camions-aspirateurs, des matières absorbantes et le retrait manuel. Après l’Exxon Valdez, le lavage à l’eau chaude sous haute pression a fait plus de mal que de bien. À Jindo, vents et vagues ont justement compliqué les travaux."
+    },
+    {
+     "q": "Dans quelles conditions l’écrémage fonctionne-t-il le mieux, selon la NOAA?",
+     "o": [
+      "De nuit, en pleine tempête",
+      "De jour, nappe épaisse, mer assez calme",
+      "Sous la glace uniquement"
+     ],
+     "a": 1,
+     "w": "De jour, avec une nappe épaisse et une mer assez calme."
+    },
+    {
+     "q": "Quelle part du pétrole la récupération mécanique retire-t-elle au mieux, selon HowStuffWorks?",
+     "o": [
+      "Environ 4 %",
+      "Environ 100 %",
+      "Environ 40 %"
+     ],
+     "a": 2,
+     "w": "Environ 40 % au mieux, et 3 % lors de Deepwater Horizon."
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-vehelec",
+   "date": "2026-12-29",
+   "prio": 2,
+   "cat": "Auto",
+   "t": "Voiture électrique au Québec en 2027 : nouvelles aides et nouveaux frais",
+   "s": "Rabais Roulez vert, frais annuels d’immatriculation et baisse de la taxe sur l’essence",
+   "maj": "À jour : 29 déc. 2026 (mesures du 1er janvier 2027)",
+   "pic": "jauge",
+   "src": [
+    "https://www.narcity.com/fr/changements-lois-reglements-2027-quebec",
+    "https://rpmweb.ca/actualites-et-chroniques/actualites/nouvelles/automobilistes-quebecois-5-changements-qui-toucheront-votre-portefeuille-en-2027"
+   ],
+   "cards": [
+    {
+     "h": "Moins de taxe à la pompe",
+     "b": "Du 21 décembre 2026 au 31 décembre 2027, la taxe sur les carburants baisse de 7 cents le litre. Avec la TPS et la TVQ, l’économie à la pompe est d’environ 8 cents. Selon RPM, sur 20 000 km, cela représente de 80 $ (hybride) à 192 $ (grosse camionnette) par an."
+    },
+    {
+     "h": "Nouveaux frais",
+     "b": "À partir du 1er janvier 2027, une contribution annuelle s’ajoute à l’immatriculation : 125 $ pour une voiture électrique à batterie et 62,50 $ pour un hybride rechargeable, selon Narcity et RPM."
+    },
+    {
+     "h": "Roulez vert",
+     "b": "Dès le 1er janvier 2027 : 3 000 $ (au lieu de 2 000 $) pour un véhicule électrique neuf de moins de 40 000 $, 2 000 $ entre 40 000 $ et 50 000 $. Au-dessus de 50 000 $, plus d’aide : le plafond d’admissibilité était de 65 000 $."
+    },
+    {
+     "h": "Autres aides",
+     "b": "Selon Narcity, 1 000 $ pour un électrique d’occasion ou un hybride rechargeable neuf, et 500 $ pour une moto électrique. Toujours selon RPM, la gratuité des autoroutes 25 et 30 et de certains traversiers prend fin pour les électriques admissibles le 1er avril 2027."
+    },
+    {
+     "h": "À surveiller",
+     "b": "Selon RPM, Québec prévoit d’abolir la TVQ de 9,975 % sur les véhicules d’occasion, mais le plan de mise en œuvre n’est attendu qu’en janvier 2027 : la date et les règles restent à confirmer. Ne comptez pas dessus pour un achat immédiat."
+    },
+    {
+     "q": "Quelle aide Roulez vert pour un électrique neuf de moins de 40 000 $ en 2027?",
+     "o": [
+      "2 000 $",
+      "3 000 $",
+      "5 000 $"
+     ],
+     "a": 1,
+     "w": "3 000 $, comparativement à 2 000 $ auparavant."
+    },
+    {
+     "q": "Quelle contribution annuelle pour un véhicule électrique à batterie?",
+     "o": [
+      "12,50 $",
+      "62,50 $",
+      "125 $"
+     ],
+     "a": 2,
+     "w": "125 $ par année, selon Narcity et RPM."
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-perihelie",
+   "date": "2026-12-29",
+   "prio": 1,
+   "cat": "Science",
+   "t": "Pourquoi la Terre est au plus près du Soleil… en plein hiver",
+   "s": "Le périhélie de 2027 tombe le 2 janvier au soir (heure de l’Est)",
+   "maj": "Rappel : 29 déc. 2026",
+   "pic": "soleil",
+   "src": [
+    "https://earthsky.org/astronomy-essentials/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+   ],
+   "cards": [
+    {
+     "h": "La date",
+     "b": "En 2027, la Terre atteint son périhélie, le point le plus proche du Soleil, dans la soirée du 2 janvier à l’heure de l’Est (le 3 janvier en temps universel). La distance est d’environ 147,1 millions de km, selon EarthSky et timeanddate."
+    },
+    {
+     "h": "Un paradoxe apparent",
+     "b": "C’est l’hiver dans l’hémisphère nord. Selon EarthSky, ce sont l’inclinaison de l’axe de la Terre et non la distance qui causent les saisons : en hiver, notre hémisphère est incliné à l’opposé du Soleil, et sa lumière arrive plus en biais."
+    },
+    {
+     "h": "Quelle différence ?",
+     "b": "Au périhélie, la Terre est environ 3 % plus près du Soleil qu’à l’aphélion, début juillet, où la distance est d’environ 152,1 millions de km selon timeanddate. La distance moyenne est d’environ 150 millions de km."
+    },
+    {
+     "h": "Une conséquence réelle",
+     "b": "Selon EarthSky, la Terre va plus vite près du périhélie. L’hiver boréal, du 21 décembre 2026 au 20 mars 2027, dure donc presque 5 jours de moins que l’été boréal."
+    },
+    {
+     "h": "Pour la jaser",
+     "b": "Selon timeanddate, le périhélie tombe environ deux semaines après le solstice de décembre, et l’aphélion environ deux semaines après celui de juin. Autrement dit, la Terre est au plus près du Soleil quand l’hémisphère nord est au plus froid : la distance n’explique pas nos saisons."
+    },
+    {
+     "q": "Qu’est-ce qui cause les saisons, selon EarthSky?",
+     "o": [
+      "La distance Terre-Soleil",
+      "L’inclinaison de l’axe de la Terre",
+      "Les taches solaires"
+     ],
+     "a": 1,
+     "w": "L’inclinaison de l’axe."
+    },
+    {
+     "q": "Quand la Terre est-elle la plus proche du Soleil?",
+     "o": [
+      "Fin mars",
+      "Début juillet",
+      "Début janvier"
+     ],
+     "a": 2,
+     "w": "Début janvier, au périhélie."
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-impot27",
+   "date": "2026-12-29",
+   "prio": 2,
+   "cat": "Argent",
+   "t": "Impôt et RPC en 2027 : ce qui change dans votre paie",
+   "s": "Indexation de 2,6 % au fédéral, 3,15 % au Québec, et un taux du RPC à la baisse",
+   "maj": "À jour : 29 déc. 2026 (chiffres publiés en décembre)",
+   "pic": "courbe",
+   "src": [
+    "https://www.advisor.ca/tax/tax-news/essential-tax-numbers-for-2027/",
+    "https://www.moneysense.ca/news/cpp-payments-2027-changes-contribution-rate/",
+    "https://www.quebec.ca/nouvelles/actualites/details/indexation-des-parametres-du-regime-dimposition-des-particuliers-des-prestations-dassistance-sociale-et-de-certains-tarifs-gouvernementaux-pour-lannee-dimposition-2027-73467"
+   ],
+   "cards": [
+    {
+     "h": "L’indexation",
+     "b": "Les paliers d’imposition fédéraux sont indexés de 2,6 % en 2027, selon Advisor.ca et MTL Blog. Québec indexe son régime d’imposition de 3,15 % au 1er janvier 2027, selon le ministère des Finances (communiqué du 10 décembre)."
+    },
+    {
+     "h": "Les paliers fédéraux",
+     "b": "Le taux de 20,5 % s’applique au-delà de 60 044 $ de revenu imposable, celui de 29 % au-delà de 186 157 $ et celui de 33 % au-delà de 265 203 $. Le montant personnel de base peut atteindre 16 879 $, selon les deux sources."
+    },
+    {
+     "h": "Le taux du RPC",
+     "b": "Le taux de base du Régime de pensions du Canada passe de 9,9 % à 9,5 %, soit 4,75 % pour l’employé et autant pour l’employeur (4,95 % en 2026), selon MoneySense. Les prestations augmentent de 2,7 % pour 2027."
+    },
+    {
+     "h": "Les plafonds du RPC",
+     "b": "Le maximum des gains ouvrant droit à pension est de 76 700 $ (74 600 $ en 2026). Le deuxième plafond est de 87 400 $. La cotisation maximale de l’employé passe de 4 230,45 $ à 4 209 $, selon MoneySense."
+    },
+    {
+     "h": "Attention au Québec",
+     "b": "Ces chiffres du RPC valent hors Québec. Au Québec, c’est le Régime de rentes du Québec, dont les taux diffèrent : nos sources ne les donnent pas, vérifiez-les sur le site de Retraite Québec avant de calculer votre paie."
+    },
+    {
+     "q": "De quel pourcentage les paliers fédéraux sont-ils indexés en 2027?",
+     "o": [
+      "3,15 %",
+      "2,6 %",
+      "0,5 %"
+     ],
+     "a": 1,
+     "w": "De 2,6 %, selon Advisor.ca et MTL Blog."
+    },
+    {
+     "q": "Quel est le taux du RPC par employé en 2027, selon MoneySense?",
+     "o": [
+      "4,95 %",
+      "9,5 %",
+      "4,75 %"
+     ],
+     "a": 2,
+     "w": "4,75 %, contre 4,95 % en 2026."
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-consigne",
+   "date": "2026-12-29",
+   "prio": 2,
+   "cat": "Québec",
+   "t": "Consigne : le verre reporté au 15 juillet 2027, les cartons restent au bac bleu",
+   "s": "Deux communiqués du gouvernement du Québec, les 2 et 16 décembre 2026",
+   "maj": "À jour : 29 déc. 2026 (communiqués des 2 et 16 déc.)",
+   "pic": "loupe",
+   "src": [
+    "https://www.quebec.ca/nouvelles/actualites/details/elargissement-de-la-consigne-ajustements-au-systeme-de-la-consigne-pour-un-deploiement-efficace-et-durable-73303",
+    "https://www.quebec.ca/nouvelles/actualites/details/des-ajustements-reglementaires-visant-a-assurer-un-deploiement-efficace-et-durable-de-la-consigne-modernisee-au-quebec-73565"
+   ],
+   "cards": [
+    {
+     "h": "Le report",
+     "b": "Le 2 décembre 2026, le cabinet du ministre de l’Environnement, Jean Pellerin, a annoncé que l’élargissement de la consigne aux contenants de boissons en verre et aux autres matières cassables passe du 1er mars 2027 au 15 juillet 2027."
+    },
+    {
+     "h": "Les cartons restent au bac",
+     "b": "Les contenants multicouches, comme les cartons de lait et les boîtes de jus, ne seront pas inclus dans la consigne. Ils restent dans la collecte sélective modernisée, le bac bleu."
+    },
+    {
+     "h": "Les raisons",
+     "b": "Selon le communiqué, le système, amorcé par le gouvernement précédent, pose encore des défis de déploiement. Le report donne à Consignaction le temps de développer le réseau de récupération du verre. Pour les multicouches, Québec dit qu’il n’y a pas de garantie de gains environnementaux importants."
+    },
+    {
+     "h": "Le règlement",
+     "b": "Le 16 décembre 2026, Québec a confirmé des ajustements réglementaires. Un projet de règlement est en consultation publique jusqu’au 18 janvier 2027, avec plus d’une douzaine de parties prenantes consultées. Consignaction gère le déploiement progressif des lieux de retour."
+    },
+    {
+     "h": "Attention aux vieilles dates",
+     "b": "Une revue des changements de 2027 publiée par Narcity le 16 décembre parlait encore du 1er mars 2027 et des cartons dans la consigne, malgré le communiqué du 2 décembre. En cas de doute, fiez-vous aux communiqués officiels."
+    },
+    {
+     "q": "À quelle date l’élargissement au verre est-il maintenant prévu?",
+     "o": [
+      "Le 1er mars 2027",
+      "Le 15 juillet 2027",
+      "Le 1er janvier 2028"
+     ],
+     "a": 1,
+     "w": "Le 15 juillet 2027."
+    },
+    {
+     "q": "Où iront les cartons de lait et boîtes de jus?",
+     "o": [
+      "Dans la consigne",
+      "À l’ordure",
+      "Dans le bac bleu"
+     ],
+     "a": 2,
+     "w": "Dans la collecte sélective, le bac bleu."
+    }
+   ]
+  },
+  {
+   "id": "d-20261229-haftar",
+   "date": "2026-12-29",
+   "prio": 1,
+   "cat": "Monde",
+   "t": "Libye : Khalifa Haftar cède le commandement à son fils Saddam",
+   "s": "Une succession rejetée par le Parlement de Tripoli",
+   "maj": "À jour : 29 déc. 2026 (annonce du 24 déc.)",
+   "pic": "hemi",
+   "src": [
+    "https://www.thestar.com.my/news/world/2026/12/25/libya039s-khalifa-haftar-hands-command-over-divided-country039s-east-to-his-son",
+    "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le jeudi 24 décembre 2026, Khalifa Haftar, 83 ans, a dit qu’il confiait le commandement des forces armées à son fils Saddam Haftar, « avec pleine confiance et fierté », lors d’un discours pour le 75e anniversaire de l’indépendance de la Libye."
+    },
+    {
+     "h": "Le fils",
+     "b": "Saddam Haftar a 39 ans. La Chambre des représentants, basée dans l’Est, l’avait nommé commandant en chef plus tôt cette semaine-là, sur proposition de son père. Celui-ci l’avait fait vice-commandant en chef en août 2025."
+    },
+    {
+     "h": "Les réactions",
+     "b": "Le Parlement basé à Tripoli a rejeté la nomination mardi, la jugeant unilatérale et susceptible d’aggraver les divisions. Les États-Unis y voient une occasion de faire avancer l’unification militaire. Certains analystes craignent que la succession complique cette unification."
+    },
+    {
+     "h": "Un pays divisé",
+     "b": "La Libye est divisée depuis le soulèvement de 2011 qui a renversé Mouammar Kadhafi. Un gouvernement reconnu à l’échelle internationale siège à Tripoli, et une administration rivale, dans l’Est, est soutenue par Haftar. Selon Reuters, ses forces contrôlent l’Est, une grande partie du Sud et la plupart des champs pétroliers."
+    },
+    {
+     "h": "Le précédent",
+     "b": "En août 2025, quand Haftar avait nommé son fils vice-commandant, le vice-président du Conseil présidentiel, Abdullah al-Lafi, avait répliqué que la création de nouveaux postes militaires relève du pouvoir législatif, selon The New Arab."
+    },
+    {
+     "q": "Quel âge a Saddam Haftar, selon Reuters?",
+     "o": [
+      "39 ans",
+      "83 ans",
+      "59 ans"
+     ],
+     "a": 0,
+     "w": "39 ans."
+    },
+    {
+     "q": "Qui contrôle la plupart des champs pétroliers, selon Reuters?",
+     "o": [
+      "Le gouvernement de Tripoli",
+      "Les forces de Haftar",
+      "L’ONU"
+     ],
+     "a": 1,
+     "w": "Les forces de Haftar, selon Reuters."
     }
    ]
   }
