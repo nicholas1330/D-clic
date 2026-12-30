@@ -1,586 +1,6 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "lessons": [
-  {
-   "id": "d-20261215-auspost",
-   "date": "2026-12-15",
-   "prio": 3,
-   "cat": "Cyber",
-   "t": "Australia Post : 5,3 millions de personnes touchées par un piratage",
-   "s": "Clients et employés, sans données bancaires",
-   "maj": "À jour : 15 déc. 2026",
-   "pic": "courriel",
-   "src": [
-    "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/amp/",
-    "https://www.securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html"
-   ],
-   "cards": [
-    {
-     "big": "5,3 M",
-     "b": "Australia Post a confirmé un accès non autorisé à des données : environ 5 millions de clients et 335 000 employés actuels et anciens. L’incident a été repéré le 4 décembre, selon SecurityWeek."
-    },
-    {
-     "h": "Les données des clients",
-     "b": "Nom, adresse et courriel. C’est peu, mais suffisant pour alimenter l’hameçonnage ciblé, surtout en pleine période des colis de Noël."
-    },
-    {
-     "h": "Les données des employés",
-     "b": "Nom, adresse, courriel, téléphone et date de naissance, et dans certains cas le salaire et le nom de la caisse de retraite."
-    },
-    {
-     "h": "Ce qui n’a pas fuité",
-     "b": "Selon l’entreprise, ni coordonnées bancaires ou de carte de crédit, ni pièces d’identité comme les numéros fiscaux, passeports ou permis de conduire."
-    },
-    {
-     "h": "Ce qu’on ne sait pas",
-     "b": "Les articles lus ne disent pas comment les pirates sont entrés ni qui est responsable. L’entreprise affirme que l’incident est maîtrisé et que ses 4 000 bureaux de poste fonctionnent normalement."
-    },
-    {
-     "q": "Combien de personnes sont touchées au total?",
-     "o": [
-      "Environ 5,3 millions",
-      "Environ 335 000",
-      "Environ 50 millions"
-     ],
-     "a": 0,
-     "w": "Environ 5 millions de clients et 335 000 employés."
-    },
-    {
-     "q": "Quelle donnée n’est PAS touchée, selon l’entreprise?",
-     "o": [
-      "Le courriel des clients",
-      "Les coordonnées bancaires",
-      "L’adresse des clients"
-     ],
-     "a": 1,
-     "w": "Aucune coordonnée bancaire ou de carte de crédit."
-    }
-   ]
-  },
-  {
-   "id": "d-20261215-adoption",
-   "date": "2026-12-15",
-   "prio": 2,
-   "cat": "Actualité",
-   "t": "Assurance-emploi : une nouvelle prestation de 15 semaines pour l’adoption",
-   "s": "En vigueur depuis le 13 décembre",
-   "maj": "À jour : 15 déc. 2026",
-   "pic": "double",
-   "src": [
-    "https://www.cp24.com/news/canada/2026/12/10/federal-government-expanding-ei-benefits-for-parents-choosing-adoption-or-surrogacy/",
-    "https://www.hrreporter.com/focus-areas/payroll/new-ei-adoption-benefit-takes-effect-dec-13/395280"
-   ],
-   "cards": [
-    {
-     "big": "15 sem.",
-     "b": "Depuis le 13 décembre, les parents qui adoptent ou ont recours à une mère porteuse ont droit à 15 semaines de prestations d’assurance-emploi. Une seule personne peut les prendre, ou deux peuvent se les partager."
-    },
-    {
-     "h": "Combien ça paie",
-     "b": "55 % de la rémunération hebdomadaire moyenne assurable, jusqu’au maximum hebdomadaire. Selon HR Reporter, qui ne donne pas le montant du maximum."
-    },
-    {
-     "h": "Qui y a droit",
-     "b": "Les employés, les travailleurs autonomes inscrits aux prestations spéciales de l’assurance-emploi et les pêcheurs autonomes. La prestation couvre les adoptions et arrivées par mère porteuse à partir du 13 décembre."
-    },
-    {
-     "h": "Au Québec",
-     "b": "Les résidents du Québec reçoivent des prestations d’adoption par le Régime québécois d’assurance parentale (RQAP), pas par l’assurance-emploi."
-    },
-    {
-     "h": "L’ampleur",
-     "b": "Environ 1 700 familles canadiennes devraient en bénéficier chaque année, selon le gouvernement fédéral. Les parents qui adoptent ou ont recours à une mère porteuse obtiennent ainsi autant de semaines que ceux qui donnent naissance."
-    },
-    {
-     "q": "Combien de semaines la nouvelle prestation offre-t-elle?",
-     "o": [
-      "8",
-      "15",
-      "35"
-     ],
-     "a": 1,
-     "w": "Quinze semaines, partageables entre deux parents."
-    },
-    {
-     "q": "Qui reçoit les prestations d’adoption au Québec?",
-     "o": [
-      "L’assurance-emploi",
-      "Le RQAP",
-      "L’ARC"
-     ],
-     "a": 1,
-     "w": "Les résidents du Québec relèvent du RQAP."
-    }
-   ]
-  },
-  {
-   "id": "d-20261215-louisiane",
-   "date": "2026-12-15",
-   "prio": 2,
-   "cat": "Politique",
-   "t": "Louisiane : les républicains gagnent les deux dernières courses du Congrès",
-   "s": "Fin des élections américaines de mi-mandat",
-   "maj": "À jour : 15 déc. 2026",
-   "pic": "hemi",
-   "src": [
-    "https://hurriyetdailynews.com/republicans-win-final-runoffs-to-cap-us-midterms-results-230474",
-    "https://wafb.com/2026/12/13/louisiana-runoff-election-results-6th-congressional-district-central-mayor/"
-   ],
-   "cards": [
-    {
-     "h": "Le contexte",
-     "b": "Le 12 décembre, deux seconds tours pour la Chambre des représentants avaient lieu en Louisiane. C’étaient les dernières courses du Congrès des élections de mi-mandat américaines de 2026."
-    },
-    {
-     "h": "6e district",
-     "b": "Le sénateur d’État républicain Blake Miguez l’emporte sur la démocrate Chauna Banks, selon les projections. Il succède au démocrate Cleo Fields, qui n’a pas brigué un mandat dans le district redessiné."
-    },
-    {
-     "h": "5e district",
-     "b": "Le républicain Gabe Firment bat le démocrate Pat Moore. Il remplace Julia Letlow, élue au Sénat américain."
-    },
-    {
-     "h": "Le bilan",
-     "b": "Les républicains gagnent les deux sièges, soit un gain net d’un siège pour eux en Louisiane. Ce sont des projections et non des résultats certifiés."
-    },
-    {
-     "h": "Ce qu’on ne sait pas encore",
-     "b": "Les articles lus ne donnent ni le total final de la Chambre, ni les marges de victoire. Pour les résultats officiels, il faut attendre la certification par le Secrétaire d’État de la Louisiane."
-    },
-    {
-     "q": "Combien de courses du Congrès se sont jouées le 12 décembre?",
-     "o": [
-      "Deux",
-      "Cinq",
-      "Cent"
-     ],
-     "a": 0,
-     "w": "Deux seconds tours pour la Chambre."
-    },
-    {
-     "q": "Qui a gagné le 6e district, selon les projections?",
-     "o": [
-      "Blake Miguez (républicain)",
-      "Chauna Banks (démocrate)",
-      "Gabe Firment (républicain)"
-     ],
-     "a": 0,
-     "w": "Blake Miguez a battu Chauna Banks."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261215-louisiane.jpg",
-     "c": "Photo : colros · CC BY-SA 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261215-venera",
-   "date": "2026-12-15",
-   "prio": 1,
-   "cat": "Histoire",
-   "t": "15 décembre 1970 : Venera 7 se pose sur Vénus",
-   "s": "Premier atterrissage en douceur sur une autre planète",
-   "maj": "Anniversaire, 15 décembre",
-   "pic": "lune",
-   "src": [
-    "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-15-1970-venera-7-lands-on-venus/",
-    "https://blog.sciencemuseum.org.uk/how-to-land-on-venus/"
-   ],
-   "cards": [
-    {
-     "big": "1970",
-     "b": "Le 15 décembre 1970, la sonde soviétique Venera 7 se pose sur Vénus. C’est le premier atterrissage en douceur d’un engin sur une autre planète."
-    },
-    {
-     "h": "Un atterrissage qui tourne mal",
-     "b": "Son parachute a lâché pendant la descente. La sonde a touché le sol en chute libre et a basculé sur le côté."
-    },
-    {
-     "h": "Un signal faible mais réel",
-     "b": "Venera 7 a transmis pendant 23 minutes à la surface avant l’épuisement de ses batteries. Les ingénieurs ne l’ont réalisé qu’après avoir réanalysé les enregistrements."
-    },
-    {
-     "h": "Un enfer",
-     "b": "Ses instruments ont mesuré environ 465 °C au sol. La pression en surface est d’environ 90 fois celle de la Terre, selon les données des missions vers Vénus."
-    },
-    {
-     "h": "Les précurseurs",
-     "b": "Venera 3 avait atteint la surface avant, mais s’était détruite à l’impact. Venera 7 a été lancée le 17 août 1970."
-    },
-    {
-     "q": "Quelle température Venera 7 a-t-elle mesurée au sol?",
-     "o": [
-      "Environ 465 °C",
-      "Environ 50 °C",
-      "Environ −100 °C"
-     ],
-     "a": 0,
-     "w": "Environ 465 °C."
-    },
-    {
-     "q": "Pourquoi l’atterrissage a-t-il mal tourné?",
-     "o": [
-      "Le parachute a lâché",
-      "Le carburant s’est épuisé",
-      "Un orage de poussière"
-     ],
-     "a": 0,
-     "w": "Le parachute a failli pendant la descente."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261215-venera.jpg",
-     "c": "Photo : NASA Goddard Photo and Video · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261215-micro",
-   "date": "2026-12-15",
-   "prio": 1,
-   "cat": "Comment ça marche",
-   "t": "Comment fonctionne un four à micro-ondes",
-   "s": "Pas de radioactivité, mais des brûlures",
-   "maj": "Explication de fond",
-   "pic": "cle",
-   "src": [
-    "https://www.canada.ca/fr/sante-canada/services/securite-et-risque-pour-sante/radiation/sources-rayonnements-quotidien/fours-micro-ondes.html",
-    "https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens"
-   ],
-   "cards": [
-    {
-     "h": "Le principe",
-     "b": "Un four à micro-ondes produit de l’énergie électromagnétique de radiofréquence. Elle fait tourner les molécules d’eau dans les aliments, et la friction produit de la chaleur."
-    },
-    {
-     "h": "Pas radioactif",
-     "b": "Les micro-ondes ne sont pas des rayons X. Elles ne rendent ni les aliments ni le four radioactifs, et disparaissent dès que l’appareil s’éteint."
-    },
-    {
-     "h": "Un système de sécurité",
-     "b": "Des verrous de sécurité arrêtent le four quand la porte s’ouvre. Si la porte est brisée ou modifiée, l’appareil peut laisser fuir des micro-ondes que l’on ne voit ni ne sent."
-    },
-    {
-     "h": "Le vrai danger",
-     "b": "Selon l’EPA, la plupart des blessures viennent de brûlures causées par des aliments ou liquides surchauffés."
-    },
-    {
-     "h": "Les bons réflexes",
-     "b": "N’utilise pas un four dont la porte est tordue ou ne ferme pas. Ne désactive jamais le verrou. Garde la porte et les joints propres."
-    },
-    {
-     "q": "Comment un four à micro-ondes chauffe-t-il les aliments?",
-     "o": [
-      "En faisant tourner les molécules d’eau",
-      "Avec des flammes cachées",
-      "En rendant la nourriture radioactive"
-     ],
-     "a": 0,
-     "w": "La friction des molécules d’eau produit la chaleur."
-    },
-    {
-     "q": "Que faire si la porte est tordue?",
-     "o": [
-      "L’utiliser quand même",
-      "Ne pas utiliser le four",
-      "La frapper"
-     ],
-     "a": 1,
-     "w": "Ne pas l’utiliser et le faire inspecter."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261215-micro.jpg",
-     "c": "Photo : williamskitchenbath · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261215-derapage",
-   "date": "2026-12-15",
-   "prio": 1,
-   "cat": "Auto",
-   "t": "Voiture qui dérape : les bons réflexes",
-   "s": "Regarde où tu veux aller",
-   "maj": "Selon CAA-Québec et CCHST",
-   "pic": "verglas",
-   "src": [
-    "https://www.caaquebec.com/fr/conseils/se-deplacer-sur-les-routes/conduire-sur-des-routes-glacees-un-art-a-maitriser",
-    "https://www.cchst.ca/oshanswers/safety_haz/drive/icesnow.pdf"
-   ],
-   "cards": [
-    {
-     "h": "Reste calme",
-     "b": "En cas de dérapage, ne panique pas. Lève le pied de l’accélérateur et fais des gestes doux, au volant comme aux freins."
-    },
-    {
-     "h": "Regarde la sortie",
-     "b": "Regarde et braque là où tu veux aller, pas l’obstacle à éviter. Si tu perds le contrôle, dirige-toi vers l’accotement, sans finir dans le fossé."
-    },
-    {
-     "h": "La distance",
-     "b": "Selon le CCHST, à 60 km/h il faut environ 45 m pour s’arrêter sur chaussée sèche, contre environ 80 m sur la glace. CAA-Québec conseille de 3 à 6 secondes entre toi et le véhicule devant."
-    },
-    {
-     "h": "Éteins le régulateur",
-     "b": "Désactive le régulateur de vitesse sur chaussée glissante : il peut empêcher l’auto de ralentir pendant un dérapage."
-    },
-    {
-     "h": "La 4 roues motrices",
-     "b": "Elle aide à repérer et corriger une perte d’adhérence à l’accélération, mais elle n’empêche pas les dérapages et ne raccourcit pas le freinage."
-    },
-    {
-     "q": "Où faut-il regarder pendant un dérapage?",
-     "o": [
-      "L’obstacle",
-      "Là où l’on veut aller",
-      "Le tableau de bord"
-     ],
-     "a": 1,
-     "w": "On regarde et on dirige vers là où l’on veut aller."
-    },
-    {
-     "q": "Que fait la 4 roues motrices au freinage?",
-     "o": [
-      "Le raccourcit beaucoup",
-      "Ne le raccourcit pas",
-      "L’annule"
-     ],
-     "a": 1,
-     "w": "Elle ne raccourcit pas la distance de freinage."
-    }
-   ]
-  },
-  {
-   "id": "d-20261215-solstice",
-   "date": "2026-12-15",
-   "prio": 1,
-   "cat": "Science",
-   "t": "Solstice d’hiver : pourquoi le coucher le plus tôt vient avant",
-   "s": "Le jour le plus court n’est pas le plus sombre le soir",
-   "maj": "Explication de fond",
-   "pic": "soleil",
-   "src": [
-    "https://calendriersolaire.com/a/jour-plus-court-coucher-plus-tot-lever-plus-tard",
-    "https://www.meteomedia.com/fr/nouvelles/meteo/saisons/voici-pourquoi-le-solstice-dhiver-est-toujours-une-bonne-nouvelle?cref=brand"
-   ],
-   "cards": [
-    {
-     "h": "Un détail étonnant",
-     "b": "Le solstice d’hiver (vers le 21 décembre) est le jour le plus court de l’année. Mais le coucher de soleil le plus tôt a lieu avant, et le lever le plus tard après."
-    },
-    {
-     "h": "Pourquoi",
-     "b": "L’inclinaison de l’axe de la Terre (23,5°) et son orbite elliptique décalent un peu chaque jour l’heure du midi solaire. C’est l’équation du temps, qui varie jusqu’à environ 16 minutes dans l’année."
-    },
-    {
-     "h": "Deux effets qui se battent",
-     "b": "En décembre, le midi solaire arrive de plus en plus tard, alors que les jours raccourcissent. Les deux effets s’annulent à peu près avant le solstice : c’est là que le coucher est le plus tôt."
-    },
-    {
-     "h": "Chez nous",
-     "b": "À Montréal, selon MétéoMédia, le coucher le plus tôt tombe vers le 9 décembre et le lever le plus tard vers le 5 janvier. Les jours gagnent environ 4 minutes d’ici la fin décembre, et environ une heure à la fin janvier."
-    },
-    {
-     "q": "Quand tombe le coucher de soleil le plus tôt?",
-     "o": [
-      "Avant le solstice",
-      "Le jour du solstice",
-      "Après le solstice"
-     ],
-     "a": 0,
-     "w": "Avant, car le midi solaire se décale."
-    },
-    {
-     "q": "Quelle inclinaison a l’axe de la Terre?",
-     "o": [
-      "10°",
-      "23,5°",
-      "45°"
-     ],
-     "a": 1,
-     "w": "23,5°, ce qui explique les saisons."
-    }
-   ]
-  },
-  {
-   "id": "d-20261215-carte",
-   "date": "2026-12-15",
-   "prio": 1,
-   "cat": "Argent",
-   "t": "Carte de crédit : la période de grâce de 21 jours",
-   "s": "Payer le solde au complet évite les intérêts",
-   "maj": "Selon l’ACFC",
-   "pic": "courbe",
-   "src": [
-    "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/fonctionne-carte-credit.html",
-    "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/cartes-credit/regler-carte-credit.html"
-   ],
-   "cards": [
-    {
-     "big": "21 jours",
-     "b": "Les institutions sous réglementation fédérale doivent accorder au moins 21 jours de période de grâce, qui commence le dernier jour de ta période de facturation."
-    },
-    {
-     "h": "Payer au complet",
-     "b": "Si tu paies le solde complet avant la date d’échéance, tu ne paies pas d’intérêts sur tes achats. Sinon, les intérêts courent depuis la date de l’achat."
-    },
-    {
-     "h": "Les avances de fonds",
-     "b": "Aucune période de grâce : les intérêts s’appliquent dès la date de l’opération. Exemple de l’ACFC : environ 19 % pour les achats et 22 % pour les avances."
-    },
-    {
-     "h": "Le piège du minimum",
-     "b": "Un solde de 2 000 $ à 18 % payé au minimum prend 3 ans et 11 mois à rembourser et coûte 793 $ d’intérêts, selon l’exemple de l’ACFC."
-    },
-    {
-     "h": "Et si tu es en retard?",
-     "b": "Ton taux peut monter, ton dossier de crédit en souffrir, tu peux perdre un taux promotionnel, et l’émetteur peut annuler la carte."
-    },
-    {
-     "q": "Combien de jours de période de grâce minimum au fédéral?",
-     "o": [
-      "7",
-      "21",
-      "60"
-     ],
-     "a": 1,
-     "w": "Au moins 21 jours."
-    },
-    {
-     "q": "Une avance de fonds a-t-elle une période de grâce?",
-     "o": [
-      "Oui, 21 jours",
-      "Non : intérêts dès l’opération",
-      "Oui, 60 jours"
-     ],
-     "a": 1,
-     "w": "Les intérêts courent dès la date de l’opération."
-    }
-   ]
-  },
-  {
-   "id": "d-20261215-loger",
-   "date": "2026-12-15",
-   "prio": 1,
-   "cat": "Québec",
-   "t": "Évictions : le moratoire sur les « rénovictions » prolongé de deux ans",
-   "s": "Projet de loi 2, adopté à l’unanimité",
-   "maj": "À jour : 15 déc. 2026",
-   "pic": "loi",
-   "src": [
-    "https://www.noovo.info/fils-de-presse/article/le-projet-de-loi-qui-prolonge-le-moratoire-sur-les-evictions-est-adopte-a-lunanimite/",
-    "https://www.quebec.ca/nouvelles/actualites/details/habitation-quebec-depose-un-projet-de-loi-pour-prolonger-le-moratoire-sur-les-evictions-73351"
-   ],
-   "cards": [
-    {
-     "h": "Ce qui a été adopté",
-     "b": "Le 11 décembre, l’Assemblée nationale a adopté à l’unanimité le projet de loi 2, présenté par la ministre de l’Habitation, Elsie Lefebvre. Il prolonge de deux ans le moratoire sur certaines évictions."
-    },
-    {
-     "h": "Ce qui est interdit",
-     "b": "Un propriétaire ne peut pas évincer un locataire pour subdiviser le logement, l’agrandir substantiellement ou en changer l’affectation. Les avis reçus dans les jours avant l’adoption sont sans effet, selon Noovo."
-    },
-    {
-     "h": "Jusqu’à quand",
-     "b": "Jusqu’en 2029. Le moratoire existe depuis juin 2024 et devait prendre fin à l’été 2027, ou plus tôt si le taux d’inoccupation atteignait 3 % dans les grands centres."
-    },
-    {
-     "h": "Le taux d’inoccupation",
-     "b": "Celui publié en décembre 2026 ne peut pas y mettre fin sans décret. Le mécanisme habituel s’appliquera aux taux publiés en 2027 et 2028."
-    },
-    {
-     "h": "Le débat",
-     "b": "Québec solidaire avait déposé son propre projet de loi la veille, avec une interdiction des évictions en hiver, absente de la version du gouvernement. La protection permanente des locataires aînés dans le Code civil reste inchangée."
-    },
-    {
-     "q": "Que prolonge le projet de loi 2?",
-     "o": [
-      "Un moratoire sur certaines évictions",
-      "Le gel des loyers",
-      "La durée des baux"
-     ],
-     "a": 0,
-     "w": "Le moratoire sur certaines évictions."
-    },
-    {
-     "q": "Comment le projet de loi a-t-il été adopté?",
-     "o": [
-      "À l’unanimité",
-      "De justesse",
-      "Sous bâillon"
-     ],
-     "a": 0,
-     "w": "À l’unanimité, le 11 décembre."
-    }
-   ]
-  },
-  {
-   "id": "d-20261215-antarctique",
-   "date": "2026-12-15",
-   "prio": 1,
-   "cat": "Monde",
-   "t": "Le traité qui protège l’Antarctique, signé en 1959",
-   "s": "12 pays, 57 aujourd’hui",
-   "maj": "Explication de fond",
-   "pic": "hemi",
-   "src": [
-    "https://ebsco.com/research-starters/military-history-and-science/antarctic-treaty-1959",
-    "https://www.nti.org/learn/treaties-and-regimes/antarctic-treaty/"
-   ],
-   "cards": [
-    {
-     "big": "1959",
-     "b": "Le Traité sur l’Antarctique est ouvert à la signature le 1er décembre 1959. Douze pays le signent à l’origine, dont l’Argentine, l’Australie, le Chili, la France, le Japon, la Norvège, l’URSS, le Royaume-Uni et les États-Unis."
-    },
-    {
-     "h": "Usage pacifique",
-     "b": "Le continent ne doit servir qu’à des fins pacifiques. Bases militaires et essais d’armes sont interdits, sauf soutien militaire à la recherche scientifique. Les explosions nucléaires et le dépôt de déchets radioactifs aussi."
-    },
-    {
-     "h": "La science d’abord",
-     "b": "La liberté de recherche scientifique et l’échange d’information et de chercheurs sont garantis. Des observateurs désignés peuvent inspecter toute station ou tout navire."
-    },
-    {
-     "h": "Les revendications gelées",
-     "b": "Selon NTI, les revendications territoriales existantes sont gelées : le traité ne les renie pas, mais en interdit de nouvelles. Il couvre la zone au sud du 60e parallèle sud."
-    },
-    {
-     "h": "Aujourd’hui",
-     "b": "Le traité est entré en vigueur le 23 juin 1961. On compte 57 parties, dont 29 « parties consultatives » qui votent."
-    },
-    {
-     "q": "Au sud de quelle latitude s’applique le traité?",
-     "o": [
-      "60° S",
-      "30° S",
-      "90° S"
-     ],
-     "a": 0,
-     "w": "Au sud du 60e parallèle sud."
-    },
-    {
-     "q": "Que dit le traité des nouvelles revendications territoriales?",
-     "o": [
-      "Elles sont permises",
-      "Elles sont interdites",
-      "Elles sont obligatoires"
-     ],
-     "a": 1,
-     "w": "Les anciennes sont gelées, les nouvelles interdites."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261215-antarctique.jpg",
-     "c": "Photo : NASA Goddard Photo and Video · CC BY 2.0"
-    }
-   ]
-  },
   {
    "id": "d-20261216-ipc",
    "date": "2026-12-16",
@@ -8556,6 +7976,576 @@
      ],
      "a": 1,
      "w": "Les forces de Haftar, selon Reuters."
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-cuba",
+   "date": "2026-12-30",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Cuba : frappes américaines sur un chantier naval de La Havane, rupture diplomatique",
+   "s": "Le 28 décembre, Trump annonce l’attaque; La Havane rompt ses derniers liens avec Washington",
+   "maj": "À jour : 30 déc. 2026 (événements du 28 déc.)",
+   "pic": "hemi",
+   "src": [
+    "https://www.washingtontimes.com/news/2026/dec/28/un-secretary-general-guterres-condemns-us-strikes-cuba/",
+    "https://aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+    "https://www.itv.com/news/2026-12-28/trump-says-us-has-launched-strikes-on-cuba"
+   ],
+   "cards": [
+    {
+     "h": "Les frappes",
+     "b": "Lundi 28 décembre, Donald Trump a annoncé que les États-Unis avaient frappé une installation militaire et un chantier naval du port de La Havane. Le Pentagone dit que des F-35 ont mené des frappes de précision. Un journaliste de CBS, citant des sources, parle de quatre entrepôts touchés; Reuters n’a pas pu le vérifier."
+    },
+    {
+     "h": "Ce que dit Washington",
+     "b": "Trump affirme viser le programme « offensif » de drones et de missiles de Cuba, et promet une attaque « beaucoup plus puissante » en cas de geste offensif cubain. Il n’a donné aucune preuve que des drones cubains pourraient frapper les États-Unis. L’AP note qu’on ignore si Cuba a un tel programme."
+    },
+    {
+     "h": "La réponse de Cuba",
+     "b": "Le président Díaz-Canel parle d’une attaque « limitée, mais totalement injustifiée » : une personne blessée et une installation de la branche commerciale des forces armées endommagée. La Havane nie posséder des armes offensives, rompt ses derniers liens diplomatiques et ordonne aux diplomates américains de partir, sans riposte militaire immédiate."
+    },
+    {
+     "h": "Les réactions",
+     "b": "Le secrétaire général de l’ONU, António Guterres, condamne une attaque « en violation du droit international » et appelle à la retenue. L’Allemagne demande des explications. L’ambassadeur de Cuba à l’ONU a réclamé des réunions d’urgence du Conseil de sécurité et de l’Assemblée générale."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Selon l’AP, c’est l’attaque connue la plus importante contre Cuba depuis la baie des Cochons, en 1961. Elle suit des mois de sanctions et un blocus pétrolier américain qui ont aggravé les pannes d’électricité. C’est la troisième grande action militaire américaine de l’année, après la capture de Nicolás Maduro, en janvier, et la guerre contre l’Iran."
+    },
+    {
+     "q": "Selon l’AP, depuis quel événement n’avait-on pas vu d’attaque aussi importante contre Cuba?",
+     "o": [
+      "La crise des missiles de 1962",
+      "La baie des Cochons, en 1961",
+      "La révolution de 1959"
+     ],
+     "a": 1,
+     "w": "Depuis la baie des Cochons, en 1961."
+    },
+    {
+     "q": "Combien de personnes blessées, selon le président Díaz-Canel?",
+     "o": [
+      "Dix",
+      "Aucune",
+      "Une"
+     ],
+     "a": 2,
+     "w": "Une personne blessée."
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-rogers",
+   "date": "2026-12-30",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Rogers : une fuite de données dans un système de soutien Internet et télé",
+   "s": "Intrusion détectée le 20 décembre, clients avisés dès le 26",
+   "maj": "À jour : 30 déc. 2026 (annonce du 26 au 28 déc.)",
+   "pic": "courriel",
+   "src": [
+    "https://bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+    "https://securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+    "https://techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach"
+   ],
+   "cards": [
+    {
+     "h": "L’incident",
+     "b": "Rogers a détecté le 20 décembre qu’un tiers avait accédé sans autorisation à un système interne utilisé par ses employés pour soutenir les clients résidentiels et d’affaires d’Internet et de télé en Ontario, au Nouveau-Brunswick et à Terre-Neuve. Les clients ont été avisés dès le 26 décembre, selon SecurityWeek."
+    },
+    {
+     "h": "Les données",
+     "b": "Noms, adresses postales, adresses courriel, numéros de téléphone et numéros de compte Rogers. Selon l’entreprise, les renseignements financiers, dont les cartes de crédit, ainsi que les dates de naissance et les mots de passe ne sont pas touchés."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "Le nombre de clients touchés n’est pas divulgué. On ignore comment les pirates sont entrés et si des données ont réellement été volées. Selon SecurityWeek, aucun groupe n’a revendiqué l’attaque. Rogers dit avoir sécurisé la plateforme et avisé les forces de l’ordre."
+    },
+    {
+     "h": "Une deuxième fuite",
+     "b": "SecurityWeek la présente comme la deuxième de Rogers en 2026, après une intrusion en mars touchant des clients de Rogers et de Fido : coordonnées, détails de compte, noms et préférences linguistiques. Rogers n’a pas déterminé s’il y a un lien entre les deux incidents."
+    },
+    {
+     "h": "Le réflexe",
+     "b": "Rogers conseille de se méfier de l’hameçonnage et des faux messages de Rogers, d’utiliser des mots de passe forts et uniques et de mettre à jour ses questions de sécurité. Notre lecture : ces données suffisent à rendre un faux appel crédible. Passez plutôt par l’application ou le site officiel."
+    },
+    {
+     "q": "Quand Rogers a-t-elle détecté l’incident?",
+     "o": [
+      "En mars",
+      "Le 26 décembre",
+      "Le 20 décembre"
+     ],
+     "a": 2,
+     "w": "Le 20 décembre; les clients ont été avisés dès le 26."
+    },
+    {
+     "q": "Quelle donnée Rogers dit-elle ne pas être touchée?",
+     "o": [
+      "Les numéros de téléphone",
+      "Les numéros de carte de crédit",
+      "Les adresses courriel"
+     ],
+     "a": 1,
+     "w": "Les renseignements financiers, dont les cartes de crédit, ne sont pas touchés, selon Rogers."
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-congres",
+   "date": "2026-12-30",
+   "prio": 2,
+   "cat": "Politique",
+   "t": "Cuba : les démocrates veulent limiter les pouvoirs de guerre de Trump dès janvier",
+   "s": "Des désaccords sur l’avis préalable, un plan pour la reprise du Congrès le 3 janvier",
+   "maj": "À jour : 30 déc. 2026 (réactions du 28 et du 29 déc.)",
+   "pic": "votes",
+   "src": [
+    "https://www.devdiscourse.com/article/international/4026414-cuba-strikes-spur-democrats-to-seek-limits-on-trumps-war-powers",
+    "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/"
+   ],
+   "cards": [
+    {
+     "h": "L’avis préalable",
+     "b": "Trump dit avoir informé le Congrès avant les frappes. Chuck Schumer affirme que le « Gang des huit » n’a pas été consulté à l’avance et qualifie de « mensonge » l’affirmation contraire. Selon Reuters, le chef républicain du Sénat, John Thune, dit que Marco Rubio l’a avisé « tôt ce matin »."
+    },
+    {
+     "h": "Le plan démocrate",
+     "b": "Les démocrates prennent le contrôle du Congrès le 3 janvier. Ils prévoient des audiences publiques, des votes pour freiner les opérations militaires non autorisées et un refus de financer les opérations à Cuba, la guerre contre l’Iran et les frappes de bateaux près du Venezuela. Tim Kaine : « Le Congrès ne financera pas ces guerres. »"
+    },
+    {
+     "h": "Côté républicain",
+     "b": "Le sénateur républicain Mike Lee veut une séance d’information sur « pourquoi ces frappes étaient nécessaires » et demande pourquoi aucune autorisation d’usage de la force ni déclaration de guerre n’a été demandée. Au printemps, des républicains du Sénat avaient bloqué la résolution de Kaine sur Cuba."
+    },
+    {
+     "h": "La position de Trump",
+     "b": "Selon The Intercept, Trump juge la loi sur les pouvoirs de guerre « inconstitutionnelle » et a dit qu’il opposerait son veto à un projet de loi de défense limitant les opérations en Iran. Kaine note que de plus en plus de républicains appuient des résolutions démocrates."
+    },
+    {
+     "h": "Les limites",
+     "b": "Aucun nouveau vote sur Cuba n’est encore prévu. Kaine espère que la nouvelle majorité pourra amener Trump à laisser une mesure devenir loi sans signature ni veto. Michael Paarlberg évoque aussi une restriction des fonds du Pentagone dans le prochain projet de loi de dépenses."
+    },
+    {
+     "q": "À quelle date les démocrates prennent-ils le contrôle du Congrès?",
+     "o": [
+      "Le 20 janvier",
+      "Le 3 janvier",
+      "Le 1er mars"
+     ],
+     "a": 1,
+     "w": "Le 3 janvier."
+    },
+    {
+     "q": "Qui, selon Schumer, n’a pas été consulté à l’avance?",
+     "o": [
+      "Le « Gang des huit »",
+      "La Cour suprême",
+      "L’ONU"
+     ],
+     "a": 0,
+     "w": "Le « Gang des huit », les dirigeants du Congrès habituellement informés."
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-urss",
+   "date": "2026-12-30",
+   "prio": 2,
+   "cat": "Histoire",
+   "t": "30 décembre 1922 : naissance de l’URSS",
+   "s": "Quatre républiques adoptent la Déclaration et le Traité de création à Moscou",
+   "maj": "Rappel historique : 30 déc. 2026",
+   "pic": "hemi",
+   "src": [
+    "https://blogs.loc.gov/law/2013/01/treaty-on-the-creation-of-the-soviet-union-signed-sealed-and-delivered/",
+    "https://moneyweek.com/370919/30-december-1922-the-soviet-union-is-born"
+   ],
+   "cards": [
+    {
+     "h": "La date",
+     "b": "Le 30 décembre 1922, à Moscou, des délégués de Russie, d’Ukraine, de Biélorussie et de Transcaucasie, réunis en session conjointe du Congrès des soviets, adoptent la Déclaration et le Traité sur la création de l’Union des républiques socialistes soviétiques."
+    },
+    {
+     "h": "Avant le congrès",
+     "b": "Selon la bibliothèque du Congrès américain, le 29 novembre 1922, les chefs des délégations nationales s’étaient entendus sur les grands principes du traité. Les délégués se sont réunis à Moscou en décembre."
+    },
+    {
+     "h": "Le rôle de Staline",
+     "b": "Commissaire aux nationalités, Staline fait rapport au congrès le 30 décembre et demande aux délégués d’approuver le traité « immédiatement et à l’unanimité »."
+    },
+    {
+     "h": "Ce que prévoyait le traité",
+     "b": "Définir les pouvoirs des autorités fédérales, créer une justice fédérale, répartir le budget entre les républiques et instituer une citoyenneté soviétique unique. MoneyWeek ajoute que d’autres républiques pourraient s’y joindre plus tard, ce qu’elles ont fait."
+    },
+    {
+     "h": "Un vote en suspens",
+     "b": "Selon la bibliothèque du Congrès, les délégués n’ont pas voté le traité : ils l’ont adopté comme concept de base et l’ont envoyé aux républiques, la ratification finale étant reportée. La Constitution a été confirmée en janvier 1924. Le traité est resté en vigueur jusqu’en décembre 1991."
+    },
+    {
+     "q": "Combien de républiques ont adopté le traité en 1922?",
+     "o": [
+      "Deux",
+      "Quatre",
+      "Quinze"
+     ],
+     "a": 1,
+     "w": "Quatre : Russie, Ukraine, Biélorussie et Transcaucasie."
+    },
+    {
+     "q": "Quel rôle avait Staline en 1922?",
+     "o": [
+      "Chef de l’armée",
+      "Ministre des Finances",
+      "Commissaire aux nationalités"
+     ],
+     "a": 2,
+     "w": "Il était commissaire aux nationalités."
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-pouvoirs",
+   "date": "2026-12-30",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne la loi américaine sur les pouvoirs de guerre",
+   "s": "48 heures pour aviser, 60 jours pour agir : ce que dit la loi de 1973",
+   "maj": "À jour : 30 déc. 2026",
+   "pic": "loi",
+   "src": [
+    "https://www.everycrsreport.com/reports/IF13134.html",
+    "https://www.govinfo.gov/link/uscode/50/1543",
+    "https://www.govinfo.gov/link/uscode/50/1544"
+   ],
+   "cards": [
+    {
+     "h": "Un cadre de 1973",
+     "b": "La loi sur les pouvoirs de guerre (War Powers Resolution) a été adoptée le 7 novembre 1973, malgré le veto du président Nixon, selon le Service de recherche du Congrès (CRS). Elle encadre l’usage de la force militaire par le président en l’absence de déclaration de guerre."
+    },
+    {
+     "h": "Le rapport de 48 heures",
+     "b": "Selon le Code des États-Unis, le président doit remettre un rapport écrit dans les 48 heures au président de la Chambre et au président pro tempore du Sénat quand des forces sont envoyées « en situation d’hostilités » ou lorsqu’une implication imminente est clairement indiquée."
+    },
+    {
+     "h": "L’horloge de 60 jours",
+     "b": "Le président doit mettre fin à l’usage des forces 60 jours après le rapport, sauf si le Congrès déclare la guerre, autorise l’action, prolonge le délai par une loi ou ne peut se réunir à cause d’une attaque. Il peut ajouter 30 jours en certifiant une « nécessité militaire inévitable »."
+    },
+    {
+     "h": "Forcer un retrait ?",
+     "b": "Le texte prévoyait une résolution concomitante pour ordonner un retrait. Après une décision de la Cour suprême sur la constitutionnalité d’un tel « veto législatif », le Congrès a prévu une procédure accélérée pour une résolution conjointe ou un projet de loi, selon le CRS."
+    },
+    {
+     "h": "Une zone grise",
+     "b": "Le CRS note que l’article 5(b) peut se lire comme permettant 60 jours d’action unilatérale, ce qui cadre mal avec l’article 2(c), qui limite les pouvoirs du président aux cas de déclaration de guerre, d’autorisation législative ou d’urgence nationale créée par une attaque. Trump juge la loi « inconstitutionnelle »."
+    },
+    {
+     "q": "Dans quel délai le président doit-il aviser le Congrès par écrit?",
+     "o": [
+      "7 jours",
+      "48 heures",
+      "30 jours"
+     ],
+     "a": 1,
+     "w": "Dans les 48 heures."
+    },
+    {
+     "q": "Après combien de jours le président doit-il mettre fin à l’usage des forces, sans autorisation du Congrès?",
+     "o": [
+      "10 jours",
+      "365 jours",
+      "60 jours"
+     ],
+     "a": 2,
+     "w": "Après 60 jours, avec une prolongation possible de 30 jours."
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-hiller",
+   "date": "2026-12-30",
+   "prio": 2,
+   "cat": "Sport",
+   "t": "Maple Leafs : Jim Hiller congédié, Gerard Gallant entraîneur par intérim",
+   "s": "Toronto, dernier de l’Est, change de barre après 40 matchs",
+   "maj": "À jour : 30 déc. 2026 (congédiement du 27 déc.)",
+   "pic": "jauge",
+   "src": [
+    "https://tsn.ca/nhl/article/maple-leafs-fire-hiller-name-gallant-interim-head-coach/",
+    "https://nbcsports.com/nhl/news/maple-leafs-fire-coach-jim-hiller-and-hire-gerard-gallant-as-interim-coach"
+   ],
+   "cards": [
+    {
+     "h": "Le congédiement",
+     "b": "Dimanche soir, 27 décembre, les Maple Leafs de Toronto ont congédié l’entraîneur-chef Jim Hiller, après 40 matchs. Gerard Gallant devient entraîneur par intérim, à partir du match de mardi à Anaheim contre les Ducks."
+    },
+    {
+     "h": "Le bilan",
+     "b": "Toronto affichait 12-21-7 et occupait le dernier rang de l’Association de l’Est, selon NBC Sports. La défaite de 3-2 en prolongation à Montréal, samedi, était la septième de suite. L’équipe a perdu 10 de ses 11 matchs de décembre."
+    },
+    {
+     "h": "Le directeur général",
+     "b": "John Chayka a déclaré, selon TSN : « Nous n’avons pas obtenu les résultats que nous attendons de nous-mêmes et avons jugé qu’un changement était nécessaire. » Il a aussi qualifié Hiller de « bonne personne et d’entraîneur dévoué »."
+    },
+    {
+     "h": "Jim Hiller",
+     "b": "Âgé de 57 ans, Hiller était le 41e entraîneur-chef de l’histoire de la franchise, nommé le 17 juin 2026 pour remplacer Craig Berube, congédié le 13 mai. Toronto avait commencé la saison 8-6-2. Hiller avait été adjoint de Mike Babcock à Toronto de 2015 à 2019."
+    },
+    {
+     "h": "Gerard Gallant",
+     "b": "Selon TSN, Gallant a dirigé les Blue Jackets, les Panthers, les Golden Knights et les Rangers (369-262-4-70 en 705 matchs). Il a gagné le trophée Jack-Adams en 2017-2018 avec Vegas, mené les Rangers à la finale de l’Est en 2022 et le Canada à l’or aux Mondiaux de 2021."
+    },
+    {
+     "q": "Qui est l’entraîneur par intérim des Maple Leafs?",
+     "o": [
+      "Craig Berube",
+      "Gerard Gallant",
+      "Mike Babcock"
+     ],
+     "a": 1,
+     "w": "Gerard Gallant."
+    },
+    {
+     "q": "Combien de défaites de suite après le match à Montréal?",
+     "o": [
+      "Trois",
+      "Quinze",
+      "Sept"
+     ],
+     "a": 2,
+     "w": "Sept défaites de suite."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20261230-hiller.jpg",
+     "c": "Gerard Gallant, entraîneur par intérim (photo de 2018) · Photo : Michael Miller · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-monoxyde",
+   "date": "2026-12-30",
+   "prio": 2,
+   "cat": "Santé",
+   "t": "Monoxyde de carbone : les gestes qui protègent en hiver",
+   "s": "Génératrice, chauffage, garage : où se cache le risque",
+   "maj": "Rappel : 30 déc. 2026",
+   "pic": "loupe",
+   "src": [
+    "https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/prevenir-les-intoxications-au-monoxyde-de-carbone/",
+    "https://www.canada.ca/fr/sante-canada/services/qualite-air/polluants/monoxyde-carbone/prevention-exposition.html",
+    "https://www.canada.ca/fr/sante-canada/services/qualite-air/polluants/monoxyde-carbone/symptomes-exposition.html"
+   ],
+   "cards": [
+    {
+     "h": "D’où vient le CO ?",
+     "b": "Selon Québec.ca : chauffages non électriques (mazout, bois, poêles à combustion lente, chaufferettes au propane), véhicules à moteur, appareils au gaz naturel ou au propane, outils à essence et appareils de plein air comme barbecues et réchauds. Les utiliser à l’intérieur est dangereux."
+    },
+    {
+     "h": "Les symptômes",
+     "b": "Santé Canada : à faible concentration, fatigue, maux de tête, symptômes semblables à ceux de la grippe, essoufflement. À concentration plus élevée ou exposition prolongée : étourdissements, douleurs à la poitrine, troubles de la vision, difficulté à réfléchir. À très haute concentration : convulsions, coma, décès."
+    },
+    {
+     "h": "La génératrice",
+     "b": "Ne jamais la faire fonctionner à l’intérieur, y compris dans un garage ou une remise, selon Québec.ca et Santé Canada. Santé Canada demande au moins 6 m entre la génératrice et tout bâtiment, avec l’échappement loin des portes et fenêtres."
+    },
+    {
+     "h": "Le détecteur",
+     "b": "Santé Canada : au moins un détecteur de CO avec pile de secours, surtout dans les couloirs menant aux chambres. Un détecteur de fumée ne détecte pas le CO. Cherchez une marque d’homologation canadienne (CSA, Intertek/ETL ou UL), testez-le régulièrement et respectez les dates de remplacement."
+    },
+    {
+     "h": "Si l’alarme sonne",
+     "b": "Sortez immédiatement à l’air frais, sans chercher la source, et composez le 9-1-1 une fois dehors. Ne rentrez pas avant qu’un professionnel ait réglé le problème. Après une tempête, vérifiez que les évents ne sont pas bloqués par la neige ou la glace. Centre antipoison du Québec : 1 800 463-5060."
+    },
+    {
+     "q": "Où faut-il installer une génératrice?",
+     "o": [
+      "Au garage, porte ouverte",
+      "Au sous-sol",
+      "Dehors, loin des portes et fenêtres"
+     ],
+     "a": 2,
+     "w": "Dehors, loin des portes et fenêtres, jamais à l’intérieur ni dans un garage."
+    },
+    {
+     "q": "À quoi ressemblent les symptômes à faible concentration, selon Santé Canada?",
+     "o": [
+      "À une allergie",
+      "À ceux d’une grippe",
+      "À une indigestion"
+     ],
+     "a": 1,
+     "w": "Ils ressemblent à ceux de la grippe, avec maux de tête et fatigue."
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-champagne",
+   "date": "2026-12-30",
+   "prio": 1,
+   "cat": "Cuisine",
+   "t": "Comment les bulles entrent dans le champagne",
+   "s": "Méthode traditionnelle : une deuxième fermentation dans la bouteille",
+   "maj": "Rappel : 30 déc. 2026",
+   "pic": "hash",
+   "src": [
+    "https://www.hachette-vins.com/guide-vins/actualite-vin/205/la-methode-champenoise-et-ses-etapes-tout-savoir-sur-l-elaboration-du-champagne",
+    "https://www.saq.com/fr/contenu/inspiration/methodes-production/champagnes-mousseux"
+   ],
+   "cards": [
+    {
+     "h": "Le vin de base",
+     "b": "Une première fermentation, en cuve ou parfois en fût, donne des vins tranquilles, sans bulles. À la fin de l’hiver, on les assemble : millésimes, cépages et crus différents. Chaque maison fait en général plusieurs cuvées par an, selon Hachette Vins."
+    },
+    {
+     "h": "Le tirage",
+     "b": "On met en bouteille avec une liqueur de tirage : sucre, levures et vin vieux. Les sucres fermentent dans la bouteille fermée, et le gaz carbonique dissous forme les bulles. La SAQ décrit la même étape : sucre et levures ajoutés, gaz retenu."
+    },
+    {
+     "h": "Le vieillissement",
+     "b": "En Champagne, le vin doit vieillir sur lies au moins 15 mois pour les non millésimés et 3 ans pour les millésimés, selon la SAQ et Hachette. En pratique, de 2 à 3 ans pour les non millésimés. Les crémants : 9 mois minimum."
+    },
+    {
+     "h": "Remuage et dégorgement",
+     "b": "Inclinées sur des pupitres, les bouteilles font glisser le dépôt vers le goulot (aujourd’hui surtout automatisé). Au dégorgement, le dépôt congelé est éjecté, et le liquide perdu est remplacé par une liqueur d’expédition plus ou moins sucrée. Sans sucre : dosage zéro, ou brut nature."
+    },
+    {
+     "h": "L’autre méthode",
+     "b": "Selon la SAQ, dans la méthode Charmat (cuve close), la deuxième fermentation se fait dans des cuves scellées plutôt que dans la bouteille. Le gaz carbonique reste emprisonné dans la cuve."
+    },
+    {
+     "q": "Où a lieu la deuxième fermentation dans la méthode traditionnelle?",
+     "o": [
+      "Dans une cuve ouverte",
+      "Dans la bouteille",
+      "Dans un fût de chêne"
+     ],
+     "a": 1,
+     "w": "Dans la bouteille fermée."
+    },
+    {
+     "q": "Quelle durée minimale sur lies pour un champagne non millésimé?",
+     "o": [
+      "3 mois",
+      "5 ans",
+      "15 mois"
+     ],
+     "a": 2,
+     "w": "15 mois au minimum."
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-cubavoyage",
+   "date": "2026-12-30",
+   "prio": 2,
+   "cat": "Voyage",
+   "t": "Cuba : ce qu’Ottawa conseille aux Canadiens après les frappes",
+   "s": "Rester à l’abri, envisager de partir, et des vols qui s’annulent",
+   "maj": "À jour : 30 déc. 2026 (avis du 28 déc.)",
+   "pic": "hemi",
+   "src": [
+    "https://www.narcity.com/fr/frappes-americaines-cuba-avertissement-voyage-canada",
+    "https://www.paxnews.com/news/travel-advisories/ottawa-issues-new-warning-canadians-cuba-following-us-strike"
+   ],
+   "cards": [
+    {
+     "h": "L’avis",
+     "b": "Le 28 décembre, Affaires mondiales Canada a mis à jour son avis : les Canadiens à Cuba doivent rester à l’abri et suivre les médias locaux et internationaux. La situation est « tendue et pourrait s’aggraver rapidement », selon Narcity."
+    },
+    {
+     "h": "Partir ?",
+     "b": "Selon PaxNews, Ottawa suggère d’envisager de partir tant que des options existent, car les vols commerciaux internationaux pourraient devenir limités à court préavis. Le Canada continue de déconseiller tout voyage non essentiel à Cuba."
+    },
+    {
+     "h": "Aide consulaire",
+     "b": "Le Canada prévient que ses services consulaires pourraient être limités si la situation se détériore. Il encourage les Canadiens sur place à s’inscrire au service d’inscription des Canadiens à l’étranger."
+    },
+    {
+     "h": "Les vols",
+     "b": "Aucun transporteur canadien ne dessert Cuba jusqu’à nouvel ordre. Selon PaxNews, American a annulé ses 24 vols de lundi, Air Europa ses vols Madrid-La Havane des 28 et 29 décembre, et l’agence européenne de sécurité aérienne recommande d’éviter la région jusqu’au 4 janvier."
+    },
+    {
+     "h": "Avant les frappes",
+     "b": "Selon Narcity, la crise était déjà là : pénuries de carburant, de nourriture, d’eau et de médicaments, pannes d’électricité de plus de 24 heures, hôtels dépendant de génératrices et hôpitaux sans équipement de base. L’avis déconseillait déjà tout voyage non essentiel."
+    },
+    {
+     "q": "Que doivent faire les Canadiens à Cuba, selon Ottawa?",
+     "o": [
+      "Rester à l’abri et envisager de partir",
+      "Se rendre à l’ambassade américaine",
+      "Ignorer l’avis"
+     ],
+     "a": 0,
+     "w": "Rester à l’abri et envisager de partir tant que des options existent."
+    },
+    {
+     "q": "Combien de transporteurs canadiens desservent Cuba actuellement?",
+     "o": [
+      "Tous",
+      "Aucun",
+      "Seulement Air Canada"
+     ],
+     "a": 1,
+     "w": "Aucun, jusqu’à nouvel ordre."
+    }
+   ]
+  },
+  {
+   "id": "d-20261230-raisins",
+   "date": "2026-12-30",
+   "prio": 1,
+   "cat": "Culture",
+   "t": "Douze raisins à minuit : la tradition espagnole du Nouvel An",
+   "s": "Un raisin par coup d’horloge, un par mois de l’année à venir",
+   "maj": "Rappel : 30 déc. 2026",
+   "pic": "lune",
+   "src": [
+    "https://barcelona.cat/culturapopular/en/festivals-and-traditions/food-and-drink/lucky-grapes",
+    "https://atlasobscura.com/foods/twelve-grapes-new-years-eve"
+   ],
+   "cards": [
+    {
+     "h": "Le rituel",
+     "b": "On mange un raisin à chacun des 12 coups qui marquent les 12 dernières secondes de l’année. Selon Atlas Obscura, chaque raisin représente un mois de l’année à venir, et ne pas avoir fini avant la fin des coups porterait malchance."
+    },
+    {
+     "h": "Où et avec qui",
+     "b": "Selon barcelona.cat, souvent à la maison, avec la famille et les amis après le repas, parfois devant l’horloge d’une église ou d’un hôtel de ville. Atlas Obscura précise que la tradition s’est étendue à l’Amérique latine : Mexique, Colombie, Pérou, Équateur, Venezuela, entre autres."
+    },
+    {
+     "h": "Origine : un surplus de récolte",
+     "b": "Selon barcelona.cat, la coutume viendrait de Madrid en 1909, après une récolte exceptionnelle : pour écouler le surplus, on aurait inventé le rituel de manger des raisins à la fin de l’année, devenu un porte-bonheur."
+    },
+    {
+     "h": "Origine : version concurrente",
+     "b": "Atlas Obscura relie aussi l’histoire à des producteurs d’Alicante au début du XXe siècle, mais rapporte l’auteur Jeff Koehler : dès les années 1880, la bourgeoisie madrilène aurait copié l’usage français de boire du champagne et de manger des raisins. Les sources divergent."
+    },
+    {
+     "h": "Les raisins eux-mêmes",
+     "b": "Selon Atlas Obscura, la plupart des Espagnols mangent des raisins blancs Aledo. À Alicante, on enveloppe les grappes dans des sacs de papier pour les protéger du soleil, des oiseaux et des ravageurs, et on les vend en paquets de douze en décembre."
+    },
+    {
+     "q": "Combien de raisins mange-t-on à minuit?",
+     "o": [
+      "Sept",
+      "Douze",
+      "Trente"
+     ],
+     "a": 1,
+     "w": "Douze, un à chaque coup d’horloge."
+    },
+    {
+     "q": "Que représente chaque raisin, selon Atlas Obscura?",
+     "o": [
+      "Un membre de la famille",
+      "Un ancêtre",
+      "Un mois de l’année à venir"
+     ],
+     "a": 2,
+     "w": "Un mois de l’année à venir."
     }
    ]
   }
