@@ -1,596 +1,6 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "lessons": [
-  {
-   "id": "d-20261216-ipc",
-   "date": "2026-12-16",
-   "prio": 3,
-   "cat": "Argent",
-   "t": "Inflation au Canada : 2,4 % en novembre, contre 3,1 % en octobre",
-   "s": "L’essence tire les prix vers le bas",
-   "maj": "À jour : 16 déc. 2026",
-   "pic": "courbe",
-   "src": [
-    "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
-    "https://economics.td.com/ca-cpi"
-   ],
-   "cards": [
-    {
-     "big": "2,4 %",
-     "b": "Selon Statistique Canada, l’indice des prix à la consommation a augmenté de 2,4 % en novembre sur un an, contre 3,1 % en octobre. Les prix ont reculé de 0,6 % en un mois, la plus forte baisse mensuelle depuis décembre 2022."
-    },
-    {
-     "h": "L’essence",
-     "b": "Les prix de l’essence ont chuté de 13,6 % en un mois. Ils restent 11,1 % plus élevés qu’il y a un an, contre 30,9 % en octobre. Sans l’essence, l’inflation est de 2,0 %."
-    },
-    {
-     "h": "Ce qui coûte plus ou moins",
-     "b": "Épicerie : +1,5 %. Logement : +1,4 %. Transport aérien : +26,0 %. L’inflation a ralenti dans toutes les provinces."
-    },
-    {
-     "h": "Les mesures de fond",
-     "b": "Selon TD Économie, les indicateurs de l’inflation de base (IPC-tronqué 1,7 %, IPCX 1,8 %) sont sous la cible de 2 %."
-    },
-    {
-     "h": "Et la Banque du Canada?",
-     "b": "Elle a relevé son taux directeur le 9 décembre. TD s’attend à une hausse temporaire de l’inflation de base dans les prochains mois, mais à un taux inchangé en 2027. C’est une prévision, pas un fait."
-    },
-    {
-     "q": "Quelle est l’inflation annuelle de novembre 2026?",
-     "o": [
-      "2,4 %",
-      "3,1 %",
-      "1,7 %"
-     ],
-     "a": 0,
-     "w": "2,4 %, contre 3,1 % en octobre."
-    },
-    {
-     "q": "Qu’est-ce qui a le plus tiré l’inflation vers le bas?",
-     "o": [
-      "L’essence",
-      "Les loyers",
-      "Le transport aérien"
-     ],
-     "a": 0,
-     "w": "L’essence a baissé de 13,6 % en un mois."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261216-ipc.jpg",
-     "c": "Photo : qmnonic · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261216-treve",
-   "date": "2026-12-16",
-   "prio": 3,
-   "cat": "Monde",
-   "t": "Russie : trois trêves de 48 heures annoncées pour les Fêtes",
-   "s": "Conditionnelles à ce que l’Ukraine fasse de même",
-   "maj": "À jour : 16 déc. 2026",
-   "pic": "double",
-   "src": [
-    "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/",
-    "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
-   ],
-   "cards": [
-    {
-     "h": "L’annonce",
-     "b": "Le 14 décembre, le ministère russe de la Défense a annoncé, sur ordre de Vladimir Poutine, trois trêves de 48 heures : du 24 au 26 décembre, du 31 décembre au 2 janvier, et du 6 au 8 janvier (Noël orthodoxe)."
-    },
-    {
-     "h": "Ce que ça couvre",
-     "b": "Pas de frappes d’artillerie, de missiles, d’armes de précision à longue portée ni de drones sur l’Ukraine. Moscou demande à Kyïv d’en faire autant et prévient qu’il répliquera sinon."
-    },
-    {
-     "h": "Le rôle de Trump",
-     "b": "Donald Trump dit que Poutine a accepté deux trêves, pour le Nouvel An et le Noël orthodoxe, et que celle du 24 au 26 était « envisagée par les deux parties ». Kirill Dmitriev parle d’une décision prise à la demande de Trump."
-    },
-    {
-     "h": "La réaction ukrainienne",
-     "b": "Volodymyr Zelensky a dit appuyer les trêves proposées et souhaiter qu’on évite de retourner à la guerre ensuite. Kyïv n’avait pas réagi tout de suite à l’annonce russe, selon l’AP."
-    },
-    {
-     "h": "Ce que ça n’est pas",
-     "b": "Ce n’est pas un cessez-le-feu permanent : ce sont des pauses ponctuelles, qui ne tiennent que si les deux camps les respectent."
-    },
-    {
-     "q": "Combien de trêves la Russie a-t-elle annoncées?",
-     "o": [
-      "Une",
-      "Trois",
-      "Dix"
-     ],
-     "a": 1,
-     "w": "24-26 déc., 31 déc.-2 janv. et 6-8 janv."
-    },
-    {
-     "q": "À quelle condition les trêves s’appliquent-elles, selon Moscou?",
-     "o": [
-      "Que l’Ukraine fasse de même",
-      "Que l’ONU les surveille",
-      "Que l’OTAN se retire"
-     ],
-     "a": 0,
-     "w": "Moscou demande à Kyïv de cesser aussi ses frappes."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261216-treve.jpg",
-     "c": "Photo : President Of Ukraine · CC0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261216-apexx",
-   "date": "2026-12-16",
-   "prio": 2,
-   "cat": "Cyber",
-   "t": "Ryanair, Jet2 : une fuite chez un fournisseur de paiement touche 575 000 voyageurs",
-   "s": "APEXX, le maillon faible",
-   "maj": "À jour : 16 déc. 2026",
-   "pic": "cadenas",
-   "src": [
-    "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/amp/",
-    "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit"
-   ],
-   "cards": [
-    {
-     "h": "Ce qui est arrivé",
-     "b": "APEXX, un fournisseur britannique de services de paiement, a subi une intrusion. Ryanair, Jet2 et Virgin Atlantic ont confirmé que des données de clients ont été touchées. Ryanair écrit que l’incident s’est produit chez APEXX, pas dans ses systèmes."
-    },
-    {
-     "big": "575 000",
-     "b": "Environ 500 000 passagers de Ryanair, 75 000 de Jet2 et une centaine de Virgin Atlantic. Les données de Ryanair : noms, coordonnées et codes de réservation, sans information de paiement."
-    },
-    {
-     "h": "Les détails",
-     "b": "Chez Jet2, les coordonnées de paiement de 23 clients ont aussi été touchées, selon The Next Web. Ryanair situe l’accès non autorisé vers le 3 décembre. L’auteur de l’attaque n’est pas identifié."
-    },
-    {
-     "h": "Un cas séparé",
-     "b": "Wizz Air a détecté le 10 décembre un accès à des courriels et à des empreintes de mots de passe de comptes clients, sans cartes de paiement. L’entreprise demande de changer le mot de passe."
-    },
-    {
-     "h": "La leçon",
-     "b": "Le risque tiers : ta sécurité dépend de celle de tes fournisseurs. Reste prudent avec les faux courriels de la compagnie : Ryanair dit ne jamais demander un numéro de carte complet par courriel, texto ou téléphone."
-    },
-    {
-     "q": "Chez qui l’intrusion a-t-elle eu lieu?",
-     "o": [
-      "Chez APEXX, un fournisseur de paiement",
-      "Chez Ryanair directement",
-      "Chez Visa"
-     ],
-     "a": 0,
-     "w": "Chez APEXX, selon Ryanair."
-    },
-    {
-     "q": "Qu’est-ce que le risque tiers?",
-     "o": [
-      "Un virus à trois étapes",
-      "La sécurité qui dépend de celle des fournisseurs",
-      "Un type de carte"
-     ],
-     "a": 1,
-     "w": "Une brèche chez un fournisseur peut exposer les données de ses clients."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261216-apexx.jpg",
-     "c": "Photo : Aurelijus Valeiša · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261216-teaparty",
-   "date": "2026-12-16",
-   "prio": 1,
-   "cat": "Histoire",
-   "t": "16 décembre 1773 : la Boston Tea Party",
-   "s": "Environ 340 caisses de thé jetées à l’eau",
-   "maj": "Anniversaire, 16 décembre",
-   "pic": "votes",
-   "src": [
-    "https://masshist.org/features/boston-tea-party",
-    "https://home.nps.gov/articles/000/boston-tea-party-in-real-time.htm"
-   ],
-   "cards": [
-    {
-     "big": "1773",
-     "b": "Dans la nuit du 16 décembre 1773, des colons de Boston montent à bord de trois navires amarrés à Griffin’s Wharf, le Dartmouth, l’Eleanor et le Beaver, et jettent leur cargaison de thé dans le port."
-    },
-    {
-     "h": "Un thé qui dérange",
-     "b": "Environ 340 grandes caisses, soit environ 90 000 livres de thé de la Compagnie des Indes orientales. Le Tea Act de 1773 permettait à la compagnie de vendre son thé directement aux colonies, sans les droits habituels."
-    },
-    {
-     "h": "Un coup bien organisé",
-     "b": "Des colons déguisés en Autochtones, partis d’une assemblée à l’Old South Church, ont ouvert les caisses et les ont vidées à la mer. Les équipages n’ont opposé aucune résistance, et on a veillé à éviter d’autres dégâts."
-    },
-    {
-     "h": "La riposte",
-     "b": "Le Parlement britannique a adopté les lois dites « coercitives » ou « intolérables » : fermeture du port de Boston et garnison de milliers de soldats. Cette réaction a, selon la Massachusetts Historical Society, soudé l’opinion coloniale."
-    },
-    {
-     "q": "Que reprochaient surtout les colons au Tea Act?",
-     "o": [
-      "Un thé trop cher",
-      "Une taxation sans représentation",
-      "Un thé de mauvaise qualité"
-     ],
-     "a": 1,
-     "w": "Ils y voyaient un retour de l’enjeu de la taxation sans représentation."
-    },
-    {
-     "q": "Quelle fut la riposte britannique?",
-     "o": [
-      "Les lois coercitives",
-      "Une baisse du prix du thé",
-      "L’indépendance immédiate"
-     ],
-     "a": 0,
-     "w": "Fermeture du port de Boston et arrivée de soldats."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261216-teaparty.jpg",
-     "c": "Photo : Bob Linsdell · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261216-puce",
-   "date": "2026-12-16",
-   "prio": 2,
-   "cat": "Comment ça marche",
-   "t": "Comment fonctionne la puce de ta carte (EMV)",
-   "s": "Un code unique à chaque transaction",
-   "maj": "Explication de fond",
-   "pic": "hash",
-   "src": [
-    "https://worldpay.com/insights/article/how-does-a-chip-card-work",
-    "https://bd.visa.com/dam/VCOM/Media%20Kits/PDF/EMV_Chip_Media_Fact_Sheet_FAQ.pdf"
-   ],
-   "cards": [
-    {
-     "h": "Avant : la piste magnétique",
-     "b": "La bande magnétique stocke des données sensibles en clair. Un skimmer pouvait les copier et fabriquer une fausse carte."
-    },
-    {
-     "h": "Après : un code à usage unique",
-     "b": "La puce génère un cryptogramme dynamique, unique à chaque transaction. Un code volé ne sert donc pas pour une transaction suivante, et ne permet pas de fabriquer une fausse carte."
-    },
-    {
-     "h": "Comment ça se passe",
-     "b": "Tu insères la carte. La puce et le terminal s’authentifient mutuellement, tu entres souvent un NIP, puis l’émetteur fait ses vérifications et approuve ou refuse."
-    },
-    {
-     "h": "Ça marche?",
-     "b": "Visa rapporte une baisse de 80 % des pertes par contrefaçon en magasin chez les commerçants passés à l’EMV, selon Worldpay. Mais la puce n’est pas à l’épreuve de la fraude."
-    },
-    {
-     "h": "D’où vient le nom",
-     "b": "EMV vient de Europay, MasterCard et Visa. Les cartes à puce ont aussi encore une bande magnétique, pour les terminaux qui n’ont pas l’EMV."
-    },
-    {
-     "q": "Qu’est-ce que la puce génère à chaque transaction?",
-     "o": [
-      "Un code unique",
-      "Un mot de passe fixe",
-      "Une photo"
-     ],
-     "a": 0,
-     "w": "Un cryptogramme dynamique à usage unique."
-    },
-    {
-     "q": "Que signifie EMV?",
-     "o": [
-      "Europay, MasterCard, Visa",
-      "Électronique, Mobile, Virtuel",
-      "Écran, Mémoire, Vérification"
-     ],
-     "a": 0,
-     "w": "Europay, MasterCard et Visa."
-    }
-   ]
-  },
-  {
-   "id": "d-20261216-trou",
-   "date": "2026-12-16",
-   "prio": 1,
-   "cat": "Sport",
-   "t": "Pourquoi un trou de golf fait 4,25 pouces",
-   "s": "Une habitude de Musselburgh devenue norme",
-   "maj": "Fun fact",
-   "pic": "jauge",
-   "src": [
-    "https://www.golfmonthly.com/features/what-size-is-the-golf-hole-and-why",
-    "https://www.golflink.com/lifestyle/golf-hole-101-history-facts-everyone-should-know"
-   ],
-   "cards": [
-    {
-     "big": "4,25 po",
-     "b": "Le trou de golf mesure 4,25 pouces de diamètre, soit environ 10,8 cm. Cette norme date de 1891, quand le Royal and Ancient a rédigé ses premières règles nationales."
-    },
-    {
-     "h": "L’origine : Musselburgh",
-     "b": "En 1829, le club Royal Musselburgh a payé 1 £ au forgeron Robert Gay pour un outil servant à former le trou. On lui a donné 4,25 pouces, car les golfeurs étaient habitués à cette taille."
-    },
-    {
-     "h": "Le mythe du tuyau",
-     "b": "Selon Golf Monthly, on croit qu’un vieux tuyau de drainage de la même largeur a servi avant l’outil de Gay, mais aucun document ne le confirme."
-    },
-    {
-     "h": "Pas un choix scientifique",
-     "b": "La taille n’a pas été choisie pour une raison de conception : c’était une habitude locale devenue la norme. Avant l’intervention du R&A, certains parcours utilisaient d’autres tailles, jusqu’à six pouces."
-    },
-    {
-     "q": "Quel est le diamètre d’un trou de golf?",
-     "o": [
-      "4,25 pouces",
-      "6 pouces",
-      "3 pouces"
-     ],
-     "a": 0,
-     "w": "4,25 pouces, environ 10,8 cm."
-    },
-    {
-     "q": "Qui a normalisé cette taille en 1891?",
-     "o": [
-      "Le Royal and Ancient",
-      "La FIFA",
-      "Le CIO"
-     ],
-     "a": 0,
-     "w": "Le R&A, dans ses premières règles nationales."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261216-trou.jpg",
-     "c": "Photo : danperry.com · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261216-grippe",
-   "date": "2026-12-16",
-   "prio": 1,
-   "cat": "Santé",
-   "t": "Pourquoi se faire vacciner contre la grippe chaque année",
-   "s": "Les virus changent, la protection baisse",
-   "maj": "Selon l’ASPC",
-   "pic": "loupe",
-   "src": [
-    "https://www.canada.ca/fr/sante-publique/services/maladies/grippe-influenza/faites-vous-vacciner.html",
-    "https://www.gov.mb.ca/health/publichealth/factsheets/flu_vaccine.fr.pdf"
-   ],
-   "cards": [
-    {
-     "h": "Deux raisons",
-     "b": "Les souches de grippe changent d’une année à l’autre, donc le vaccin est mis à jour chaque saison. Et la protection du vaccin diminue avec le temps."
-    },
-    {
-     "h": "Qui, combien de doses",
-     "b": "Les adultes et les enfants de 9 ans et plus reçoivent une dose par an. Les enfants de 6 mois à moins de 9 ans jamais vaccinés en reçoivent deux, à au moins quatre semaines d’intervalle."
-    },
-    {
-     "h": "Quand",
-     "b": "À l’automne, idéalement avant le début de la saison. La protection complète prend environ deux semaines."
-    },
-    {
-     "h": "S’il y a un décalage",
-     "b": "Les souches en circulation peuvent changer pendant la fabrication du vaccin. La correspondance est alors imparfaite, mais la protection reste importante."
-    },
-    {
-     "h": "Ce qu’il ne fait pas",
-     "b": "Selon le Manitoba, le vaccin contre la grippe ne protège pas contre les rhumes ni contre la COVID-19."
-    },
-    {
-     "q": "Pourquoi faut-il se faire vacciner chaque année?",
-     "o": [
-      "Les souches changent et la protection baisse",
-      "Le vaccin est périmé en une semaine",
-      "C’est une loi"
-     ],
-     "a": 0,
-     "w": "Les virus changent et la protection diminue."
-    },
-    {
-     "q": "Combien de temps pour une protection complète?",
-     "o": [
-      "Environ 2 semaines",
-      "1 jour",
-      "3 mois"
-     ],
-     "a": 0,
-     "w": "Environ deux semaines."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261216-grippe.jpg",
-     "c": "Photo : Daniel Paquet · CC BY 2.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261216-cuisson",
-   "date": "2026-12-16",
-   "prio": 1,
-   "cat": "Cuisine",
-   "t": "Températures de cuisson sécuritaires : le tableau à retenir",
-   "s": "Mesure au thermomètre, pas à l’œil",
-   "maj": "Selon Santé Canada",
-   "pic": "soleil",
-   "src": [
-    "https://www.canada.ca/fr/sante-canada/services/conseils-generaux-salubrite/temperatures-securitaires-cuisson-interne.html",
-    "https://www.quebec.ca/sante/alimentation/salubrite-aliments-prevention-risques/salubrite-aliments-domicile/preparation-aliments-cuisson-securitaires/cuisson-temperatures-internes"
-   ],
-   "cards": [
-    {
-     "big": "71 °C",
-     "b": "Bœuf haché : 71 °C. Porc (haché, côtelettes, rôtis) : 71 °C. Jambon : 71 °C selon le Québec."
-    },
-    {
-     "h": "Volaille",
-     "b": "74 °C pour la volaille hachée, les morceaux et la farce. Volaille entière : 82 °C."
-    },
-    {
-     "h": "Poisson, œufs, restes",
-     "b": "Poisson : 70 °C. Plats à base d’œufs (omelettes, quiches) : 74 °C. Restes réchauffés : 74 °C."
-    },
-    {
-     "h": "Bien mesurer",
-     "b": "Insère le thermomètre au milieu de la partie la plus épaisse, loin de l’os et du gras. Lave-le après chaque usage."
-    },
-    {
-     "h": "Pas à l’apparence",
-     "b": "La couleur ne suffit pas : Québec.ca avertit de ne pas juger la cuisson à l’œil. Seul le thermomètre te dit si c’est cuit."
-    },
-    {
-     "q": "Quelle température pour le bœuf haché?",
-     "o": [
-      "60 °C",
-      "71 °C",
-      "90 °C"
-     ],
-     "a": 1,
-     "w": "71 °C."
-    },
-    {
-     "q": "Où insérer le thermomètre?",
-     "o": [
-      "Au milieu de la partie la plus épaisse",
-      "Contre l’os",
-      "Dans le gras"
-     ],
-     "a": 0,
-     "w": "Loin de l’os et du gras."
-    }
-   ]
-  },
-  {
-   "id": "d-20261216-ramq",
-   "date": "2026-12-16",
-   "prio": 1,
-   "cat": "Voyage",
-   "t": "Voyager hors Québec : ce que la RAMQ couvre vraiment",
-   "s": "Le remboursement est partiel",
-   "maj": "Selon Québec.ca et l’AMF",
-   "pic": "cle",
-   "src": [
-    "https://www.quebec.ca/sante/systeme-et-services-de-sante/sejours-hors-du-quebec",
-    "https://www.lautorite.qc.ca/en/general-public/useful-links-and-frequently-asked-questions/travel-insurance-faq"
-   ],
-   "cards": [
-    {
-     "h": "Services couverts, remboursement partiel",
-     "b": "Avec ta carte RAMQ valide, tu peux recevoir des services couverts hors Québec, mais la RAMQ ne rembourse généralement qu’une partie des coûts. Elle rembourse aux tarifs du Québec."
-    },
-    {
-     "h": "Pourquoi une assurance privée",
-     "b": "Les soins coûtent cher dans des endroits comme les États-Unis ou l’Europe. Québec.ca recommande d’acheter une assurance privée avant de partir."
-    },
-    {
-     "h": "Les médicaments",
-     "b": "Le régime public d’assurance médicaments ne couvre généralement pas les médicaments achetés hors Québec, même lors d’une absence temporaire."
-    },
-    {
-     "h": "La règle des 183 jours",
-     "b": "Pour garder ta couverture, tu dois être présent au Québec au moins 183 jours par année. Avant une longue absence, contacte la RAMQ."
-    },
-    {
-     "h": "Un détail",
-     "b": "La page de Québec.ca a été mise à jour pour la dernière fois en 2021. Confirme les détails avec la RAMQ avant de partir."
-    },
-    {
-     "q": "Combien de jours par année faut-il être présent au Québec?",
-     "o": [
-      "183",
-      "90",
-      "300"
-     ],
-     "a": 0,
-     "w": "Au moins 183 jours."
-    },
-    {
-     "q": "Que recommande Québec.ca avant de partir?",
-     "o": [
-      "Acheter une assurance privée",
-      "Ne rien faire",
-      "Retirer sa carte"
-     ],
-     "a": 0,
-     "w": "Une assurance privée pour compléter la RAMQ."
-    }
-   ]
-  },
-  {
-   "id": "d-20261216-beethoven",
-   "date": "2026-12-16",
-   "prio": 1,
-   "cat": "Culture",
-   "t": "Beethoven : on ignore sa date de naissance",
-   "s": "Baptisé le 17 décembre 1770",
-   "maj": "Anniversaire, 16 décembre",
-   "pic": "lune",
-   "src": [
-    "https://classicfm.com/composers/beethoven/guides/beethoven-20-facts-about-great-composer",
-    "https://artsandculture.google.com/asset/beethoven-s-baptismal-entry/BAGoIupPtyN9tQ"
-   ],
-   "cards": [
-    {
-     "big": "1770",
-     "b": "Ludwig van Beethoven est né à Bonn, en Allemagne, en décembre 1770. Sa date de naissance exacte est inconnue."
-    },
-    {
-     "h": "Ce qu’on a",
-     "b": "Un registre de baptême daté du 17 décembre 1770, rédigé par le pasteur Peter Isbach. Il est conservé à la Beethoven-Haus de Bonn."
-    },
-    {
-     "h": "Pourquoi le 16",
-     "b": "Baptisé le 17, il est probablement né la veille, soit le 16 décembre, selon Classic FM. Google Arts & Culture parle du 16 ou du 17."
-    },
-    {
-     "h": "Un lieu qu’on visite",
-     "b": "Sa maison natale est aujourd’hui le musée Beethoven-Haus, à Bonn."
-    },
-    {
-     "q": "Qu’est-ce qui est daté du 17 décembre 1770?",
-     "o": [
-      "Son baptême",
-      "Sa mort",
-      "Sa première symphonie"
-     ],
-     "a": 0,
-     "w": "L’entrée du registre de baptême."
-    },
-    {
-     "q": "Où est né Beethoven?",
-     "o": [
-      "À Bonn",
-      "À Vienne",
-      "À Paris"
-     ],
-     "a": 0,
-     "w": "À Bonn, en Allemagne."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261216-beethoven.jpg",
-     "c": "Photo : Francisco Anzola · CC BY 2.0"
-    }
-   ]
-  },
   {
    "id": "d-20261217-trendmicro",
    "date": "2026-12-17",
@@ -8546,6 +7956,549 @@
      ],
      "a": 2,
      "w": "Un mois de l’année à venir."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-cuba",
+   "date": "2026-12-31",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Cuba : « on n’a pas fini », dit Trump, qui laisse une courte fenêtre à la discussion",
+   "s": "Au lendemain des frappes, Washington parle de négociation, mais sans échéance publique",
+   "maj": "À jour : 31 déc. 2026 (propos du 28–29 déc.)",
+   "pic": "hemi",
+   "src": [
+    "https://www.wlrn.org/npr-breaking-news/2026-12-28/trump-says-were-not-finished-after-u-s-strikes-cuba",
+    "https://www.devdiscourse.com/article/international/4026706-reuters-world-news-summary"
+   ],
+   "cards": [
+    {
+     "h": "« On n’a pas fini »",
+     "b": "Depuis Mar-a-Lago, Donald Trump a qualifié l’attaque de « performance sans faille ». Il ajoute : si les choses ne se passent pas « à notre satisfaction, on n’a pas fini ». Il se dit prêt à discuter « une courte période », puis à agir. Aucune date limite n’a été donnée."
+    },
+    {
+     "h": "Des discussions, selon Reuters",
+     "b": "Selon Reuters, le secrétaire d’État Marco Rubio a des échanges avec des dirigeants cubains. Le département d’État dit aussi discuter d’un « départ ordonné » de son personnel à La Havane, si nécessaire. Le Pentagone s’était préparé à une riposte et à une évacuation risquée de diplomates; Cuba n’a pas riposté."
+    },
+    {
+     "h": "Ce que montre le renseignement",
+     "b": "Deux responsables américains disent à Reuters que le renseignement vise le programme de drones militaires de Cuba et ses tentatives d’acheter des composants à l’étranger. Il ne démontre pas que Cuba pourrait attaquer les États-Unis par drone; la technologie semble dépassée."
+    },
+    {
+     "h": "Les voix contre",
+     "b": "Miguel Díaz-Canel qualifie la justification américaine de prétexte diffamatoire. Emmanuel Macron a condamné l’attaque lundi, et le chef de la diplomatie chinoise, Wang Yi, mardi. Vladimir Poutine a exprimé sa solidarité avec La Havane."
+    },
+    {
+     "h": "Notre lecture",
+     "b": "Le message américain est double : une porte ouverte à la négociation et une menace d’autres frappes, sans calendrier. Cela laisse Washington libre de juger lui-même si ses exigences sont satisfaites. Les prochains jours diront si les échanges prennent forme."
+    },
+    {
+     "q": "Selon Reuters, que montre le renseignement sur le programme de drones de Cuba ?",
+     "o": [
+      "Cuba peut frapper la Floride",
+      "Rien qui prouve que Cuba pourrait attaquer les États-Unis par drone",
+      "Que le programme est entièrement achevé"
+     ],
+     "a": 1,
+     "w": "Deux responsables américains disent à Reuters que le renseignement ne démontre pas une capacité d’attaque et que la technologie semble dépassée."
+    },
+    {
+     "q": "Quelle échéance Trump a-t-il fixée pour les discussions ?",
+     "o": [
+      "Aucune date limite publique",
+      "72 heures",
+      "Fin janvier 2027"
+     ],
+     "a": 0,
+     "w": "Il parle d’une « courte période » avant d’agir, sans date précise."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-finlande2",
+   "date": "2026-12-31",
+   "prio": 3,
+   "cat": "Monde",
+   "t": "Poutine reconnaît qu’un missile russe a violé l’espace aérien finlandais",
+   "s": "Appel de 45 minutes avec Stubb le 28 décembre : « défaillance technique » et excuses",
+   "maj": "À jour : 31 déc. 2026 (28–29 déc.)",
+   "pic": "loupe",
+   "src": [
+    "https://www.devdiscourse.com/article/international/4026391-russias-putin-admits-finland-missile-incursion-blames-technical-fault",
+    "https://www.ibtimes.co.uk/technical-matter-putin-admits-second-breach-finnish-airspace-two-days-after-russias-missile-1841523",
+    "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+   ],
+   "cards": [
+    {
+     "h": "L’aveu",
+     "b": "Le 28 décembre, Vladimir Poutine a téléphoné au président finlandais Alexander Stubb, pendant environ 45 minutes. Il a reconnu qu’un missile russe avait violé l’espace aérien finlandais et invoqué une défaillance technique. Selon Reuters, il a dit que la Russie « reconnaît sa responsabilité »."
+    },
+    {
+     "h": "Les excuses",
+     "b": "Stubb affirme que Poutine s’est excusé auprès de la Finlande, ce qu’il juge « assez rare ». Poutine promet de tout faire pour éviter une récidive. Stubb exige un compte rendu complet et la coopération des autorités russes. C’est leur deuxième conversation depuis 2022, la première datant du 27 octobre."
+    },
+    {
+     "h": "Le missile",
+     "b": "La Finlande a abattu le 23 décembre ce qu’elle estime être un missile de croisière russe Kh-101. Reuters parle du premier abattage rapporté d’un missile de croisière russe par un pays de l’OTAN sur son territoire depuis l’invasion de l’Ukraine. Poutine a dit qu’il portait une charge explosive."
+    },
+    {
+     "h": "Un second incident",
+     "b": "Poutine a aussi confirmé qu’un avion militaire russe AN-124 est entré dans l’espace aérien finlandais, au-dessus du golfe de Finlande, environ trois minutes, le 25 décembre. Il l’a qualifié d’affaire « technique ». La Finlande a convoqué l’ambassadeur russe, pour la deuxième fois en moins d’une semaine."
+    },
+    {
+     "h": "L’enquête",
+     "b": "Les enquêteurs finlandais qualifient la violation de crime et cherchent à savoir si elle était intentionnelle; la Garde-frontière dirige l’enquête sur le missile. Stubb dit qu’il n’y a pas, pour l’instant, de motif de conclure que la Russie visait la Finlande. Les mesures futures seront décidées avec l’UE et l’OTAN."
+    },
+    {
+     "q": "Quel est le premier fait que Reuters souligne sur l’abattage du 23 décembre ?",
+     "o": [
+      "C’est le premier missile abattu en Finlande depuis 1945",
+      "C’est le premier abattage rapporté d’un missile de croisière russe par un pays de l’OTAN sur son territoire depuis l’invasion de l’Ukraine",
+      "Le missile a atterri en mer"
+     ],
+     "a": 1,
+     "w": "Reuters le décrit ainsi, tout en précisant que la cause de la déviation du missile n’est pas établie publiquement."
+    },
+    {
+     "q": "Selon Stubb, y a-t-il déjà des raisons de conclure que la Russie visait la Finlande ?",
+     "o": [
+      "Oui, c’est confirmé",
+      "Non, pas de motif immédiat pour le conclure",
+      "La Finlande refuse de se prononcer"
+     ],
+     "a": 1,
+     "w": "Stubb dit qu’il n’y a pas de motif immédiat de conclure que la Finlande était visée; les enquêtes se poursuivent."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-vodafone",
+   "date": "2026-12-31",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Vodafone Royaume-Uni : coordonnées bancaires exposées pour moins de 25 000 clients",
+   "s": "Intrusion découverte le 22 décembre; ni mots de passe ni NIP touchés, selon l’avis aux clients",
+   "maj": "À jour : 31 déc. 2026 (annoncé le 27 déc.)",
+   "pic": "cadenas",
+   "src": [
+    "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+    "https://www.esecurityplanet.com/threats/news-vodafone-data-breach-emea-uk/"
+   ],
+   "cards": [
+    {
+     "h": "Ce qui s’est passé",
+     "b": "Vodafone a détecté un accès non autorisé le 22 décembre et a mis les systèmes touchés hors ligne. L’entreprise a annoncé l’incident le 27. Moins de 25 000 clients britanniques sont concernés. Les services de communication n’ont pas été perturbés."
+    },
+    {
+     "h": "Les données en cause",
+     "b": "Selon l’avis envoyé aux clients, variable d’un client à l’autre : courriel et coordonnées, numéro de compte bancaire et code de succursale (« sort code »), numéros de carte partiels, détails du compte Vodafone et achats récents d’appareils. Mots de passe, NIP et identifiants bancaires en ligne ne sont pas touchés."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "Vodafone n’a pas dit comment les attaquants sont entrés, ni si des données ont été copiées. Aucun groupe n’est nommé. L’entreprise a avisé les clients touchés, l’autorité britannique de protection des données (ICO) et d’autres autorités, et dit n’avoir vu aucune autre activité suspecte."
+    },
+    {
+     "h": "Notre lecture",
+     "b": "Coordonnées bancaires partielles, achats récents et courriel : de quoi bâtir un hameçonnage crédible, qui imite un message de Vodafone ou de la banque. Le risque réside moins dans le vol direct que dans l’arnaque qui suit."
+    },
+    {
+     "h": "Les conseils",
+     "b": "Vérifier les messages par le site officiel ou le soutien de l’entreprise, pas par un lien ou un numéro reçu. Surveiller les relevés bancaires. Se méfier de toute demande de mot de passe, de NIP ou d’identifiants. Signaler une activité suspecte à la banque par ses canaux de fraude."
+    },
+    {
+     "q": "Quelles données l’avis aux clients dit-il ne pas être touchées ?",
+     "o": [
+      "Numéro de compte bancaire",
+      "Courriel",
+      "Mots de passe, NIP et identifiants bancaires en ligne"
+     ],
+     "a": 2,
+     "w": "L’avis exclut les mots de passe, les NIP et les identifiants bancaires en ligne."
+    },
+    {
+     "q": "Quand Vodafone a-t-elle détecté l’accès non autorisé ?",
+     "o": [
+      "Le 22 décembre",
+      "Le 27 décembre",
+      "Le 1er décembre"
+     ],
+     "a": 0,
+     "w": "Détection le 22; annonce publique le 27 décembre."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-eltsine",
+   "date": "2026-12-31",
+   "prio": 2,
+   "cat": "Histoire",
+   "t": "31 décembre 1999 : Eltsine démissionne et laisse la Russie à Poutine",
+   "s": "Le dernier jour du siècle, un président annonce son départ six mois avant la fin de son mandat",
+   "maj": "À jour : 31 déc. 2026",
+   "pic": "votes",
+   "src": [
+    "https://www.pbs.org/newshour/politics/europe-july-dec99-yeltsin_12-31",
+    "https://www.history.com/this-day-in-history/december-31/putin-becomes-president-russia"
+   ],
+   "cards": [
+    {
+     "h": "L’annonce",
+     "b": "Le 31 décembre 1999, Boris Eltsine, premier président de la Fédération de Russie, démissionne après huit ans au pouvoir. Il dit : « Aujourd’hui, le dernier jour du siècle qui s’en va, je démissionne. » Il part avant la fin de son mandat."
+    },
+    {
+     "h": "Ses raisons",
+     "b": "Eltsine affirme que la Russie « doit entrer dans le nouveau millénaire avec de nouveaux politiciens » et que ceux qui sont au pouvoir depuis des années « doivent partir ». Il rejette l’idée qu’il s’accrochait au pouvoir : « C’est un mensonge. » Il demande aussi pardon pour des espoirs non réalisés."
+    },
+    {
+     "h": "La succession",
+     "b": "Par décret, Eltsine confie les fonctions de président au premier ministre Vladimir Poutine, qui dirige l’État pendant trois mois. Une élection présidentielle est prévue fin mars 2000. Poutine, nommé premier ministre en 1999, y est élu pour un mandat complet."
+    },
+    {
+     "h": "Le nouveau chef",
+     "b": "Poutine a passé 15 ans au KGB, puis au FSB, qu’il quitte en 1990. Eltsine l’avait nommé directeur du FSB en 1998. Il passe ainsi en quelques mois d’un poste de sécurité à la tête de l’État, ce qui rend cette passation si marquante."
+    },
+    {
+     "q": "Combien de temps Poutine devait-il diriger le pays avant l’élection prévue ?",
+     "o": [
+      "Un mois",
+      "Trois mois",
+      "Un an"
+     ],
+     "a": 1,
+     "w": "Le décret lui confiait la présidence par intérim pour environ trois mois, jusqu’à une élection fin mars 2000."
+    },
+    {
+     "q": "Qu’a demandé Eltsine aux Russes dans son allocution ?",
+     "o": [
+      "Un référendum",
+      "Leur pardon pour des espoirs non réalisés",
+      "Un nouveau gouvernement d’union"
+     ],
+     "a": 1,
+     "w": "Il a demandé pardon de ne pas avoir justifié certains espoirs."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-secondeint",
+   "date": "2026-12-31",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment une seconde s’ajoute à l’horloge du monde",
+   "s": "La seconde intercalaire : pourquoi, qui décide, et pourquoi elle disparaîtra d’ici 2035",
+   "maj": "À jour : 31 déc. 2026",
+   "pic": "lune",
+   "src": [
+    "https://aljazeera.com/news/2026/10/15/clock-ticking-for-leap-second-why-timekeeping-could-change-forever",
+    "https://www.scientificamerican.com/article/the-leap-seconds-time-is-up-world-votes-to-stop-pausing-clocks/",
+    "https://www.space.com/goodbye-leap-second-2035"
+   ],
+   "cards": [
+    {
+     "h": "Deux horloges",
+     "b": "Le temps civil, l’UTC, suit des horloges atomiques d’une régularité parfaite. Le temps astronomique, l’UT1, suit la rotation de la Terre, qui n’est pas constante. Quand les deux s’écartent trop, on corrige l’UTC en ajoutant une seconde, souvent à la fin d’un 31 décembre."
+    },
+    {
+     "h": "La règle",
+     "b": "Une seconde est ajoutée quand l’écart dépasse 0,9 seconde. Selon Al Jazeera, 27 ont été ajoutées depuis 1972, la dernière le 31 décembre 2016. Leur date est imprévisible, puisqu’elle dépend de la rotation réelle de la Terre, relève Scientific American."
+    },
+    {
+     "h": "Pourquoi la Terre varie",
+     "b": "À long terme, la rotation de la Terre ralentit, notamment sous l’effet de la Lune. Scientific American note aussi une accélération depuis 2020, qui pourrait forcer, pour la première fois, à retirer une seconde plutôt qu’à en ajouter."
+    },
+    {
+     "h": "Le casse-tête informatique",
+     "b": "Une minute de 61 secondes dérange les systèmes qui exigent une heure précise. Al Jazeera rappelle les pannes de LinkedIn et de Reddit en 2012, et les problèmes de réservation chez Qantas. Google « étale » la seconde sur 24 heures pour éviter le saut."
+    },
+    {
+     "h": "La fin prévue",
+     "b": "Le 18 novembre 2022, la Conférence générale des poids et mesures a décidé qu’à partir de 2035 au plus tard, on n’ajoutera plus de seconde intercalaire. L’écart pourra grimper jusqu’à environ une minute. La Russie a voté contre et souhaitait 2040 ou plus tard."
+    },
+    {
+     "q": "À partir de quel écart ajoute-t-on une seconde intercalaire ?",
+     "o": [
+      "Plus de 0,9 seconde",
+      "Plus d’une minute",
+      "Chaque 31 décembre"
+     ],
+     "a": 0,
+     "w": "Elle est ajoutée quand l’UT1 et l’UTC s’écartent de plus de 0,9 seconde; sa date n’est donc pas fixe."
+    },
+    {
+     "q": "Quelle est la décision de 2022 ?",
+     "o": [
+      "Ajouter une seconde chaque année",
+      "Cesser d’ajouter des secondes intercalaires d’ici 2035",
+      "Abolir l’UTC"
+     ],
+     "a": 1,
+     "w": "Plus de secondes intercalaires à partir de 2035 au plus tard; l’écart pourra atteindre environ une minute."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-ae2027",
+   "date": "2026-12-31",
+   "prio": 2,
+   "cat": "Argent",
+   "t": "Assurance-emploi 2027 : cotisation de 1,64 $ par 100 $ de gains",
+   "s": "Plafond de gains assurables relevé à 70 800 $; le Québec a ses propres taux",
+   "maj": "À jour : 31 déc. 2026 (annoncé le 14 sept.)",
+   "pic": "jauge",
+   "src": [
+    "https://www.canada.ca/en/employment-social-development/news/2026/09/canada-employment-insurance-commission-confirms-2027-employment-insurance-premium-rate.html",
+    "https://www.insurancebusinessmag.com/ca/news/legal-insights/canada-lifts-employment-insurance-premium-rate-maximum-insurable-earnings-for-2027-589810.aspx"
+   ],
+   "cards": [
+    {
+     "h": "Le taux",
+     "b": "Pour 2027, la Commission de l’assurance-emploi confirme un taux de 1,64 $ par tranche de 100 $ de gains assurables pour l’employé, et de 2,30 $ pour l’employeur, soit 1,4 fois le taux de l’employé."
+    },
+    {
+     "h": "Le plafond",
+     "b": "Le maximum des gains assurables passe de 68 900 $ à 70 800 $. La cotisation maximale atteint donc 1 161,12 $ pour l’employé (hausse de 38,05 $) et 1 625,57 $ pour l’employeur (hausse de 53,27 $), selon Insurance Business."
+    },
+    {
+     "h": "Au Québec",
+     "b": "Les travailleurs québécois paient un taux réduit, car le RQAP couvre le congé parental : 1,29 $ par 100 $ pour l’employé et 1,81 $ pour l’employeur. La cotisation maximale est de 913,32 $ pour l’employé et de 1 278,65 $ pour l’employeur."
+    },
+    {
+     "h": "Comment le taux est fixé",
+     "b": "Le taux repose sur un équilibre à sept ans. Le compte de l’assurance-emploi devrait afficher un déficit de 15,6 milliards de dollars au 31 décembre 2026, et l’équilibre est visé d’ici la fin de 2033. La loi limite la variation annuelle à 5 cents."
+    },
+    {
+     "q": "Quel est le taux de cotisation 2027 de l’employé hors Québec ?",
+     "o": [
+      "1,29 $ par 100 $",
+      "1,64 $ par 100 $",
+      "2,30 $ par 100 $"
+     ],
+     "a": 1,
+     "w": "1,64 $ par 100 $ pour l’employé; 2,30 $ pour l’employeur."
+    },
+    {
+     "q": "Pourquoi le taux est-il plus bas au Québec ?",
+     "o": [
+      "Le Québec n’a pas d’assurance-emploi",
+      "Le RQAP couvre le congé parental",
+      "Le plafond est plus bas"
+     ],
+     "a": 1,
+     "w": "Le Régime québécois d’assurance parentale prend en charge ce volet; le taux d’assurance-emploi y est réduit en conséquence."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-rrq2027",
+   "date": "2026-12-31",
+   "prio": 2,
+   "cat": "Québec",
+   "t": "RRQ 2027 : la cotisation maximale monte à 4 611,60 $",
+   "s": "Revenu Québec publie les paramètres de 2027 : gains admissibles, taux et deuxième cotisation",
+   "maj": "À jour : 31 déc. 2026 (source : Revenu Québec)",
+   "pic": "courbe",
+   "src": [
+    "https://www.revenuquebec.ca/fr/entreprises/retenues-a-la-source-et-cotisations-de-lemployeur/employeur-principaux-changements-2027/",
+    "https://www.revenuquebec.ca/fr/entreprises/retenues-a-la-source-et-cotisations-de-lemployeur/calcul-des-retenues-et-des-cotisations/cotisations-au-rrq/maximum-des-gains-admissibles-et-taux-de-cotisation/",
+    "https://www.quebec.ca/nouvelles/actualites/details/indexation-des-parametres-du-regime-dimposition-des-particuliers-des-prestations-dassistance-sociale-et-de-certains-tarifs-gouvernementaux-pour-lannee-dimposition-2027-73467"
+   ],
+   "cards": [
+    {
+     "h": "Le plafond",
+     "b": "En 2027, le maximum des gains admissibles au Régime de rentes du Québec est de 76 700 $ (74 600 $ en 2026). L’exemption générale reste à 3 500 $, donc les gains cotisables maximaux sont de 73 200 $."
+    },
+    {
+     "h": "Le taux",
+     "b": "Le taux est de 6,30 % : 5,30 % de cotisation de base et 1 % de première cotisation supplémentaire. La cotisation maximale est de 4 611,60 $ pour l’employé et autant pour l’employeur, contre 4 479,30 $ en 2026."
+    },
+    {
+     "h": "La deuxième cotisation",
+     "b": "Sur la tranche de gains entre 76 700 $ et 87 400 $, une deuxième cotisation supplémentaire de 4 % s’ajoute. Elle porte sur 10 700 $ de gains, pour un maximum de 428 $ chacun (416 $ en 2026). Au total, un employé à ce niveau verse jusqu’à 5 039,60 $."
+    },
+    {
+     "h": "Le RQAP",
+     "b": "Pour l’assurance parentale, le maximum de revenus assurables est de 106 000 $. L’employé paie 0,430 % (maximum 455,80 $), l’employeur 0,602 % (maximum 638,12 $). Séparément, Québec indexe de 3,15 % le régime d’imposition des particuliers en 2027."
+    },
+    {
+     "q": "Quel est le taux total RRQ 2027 (base plus première supplémentaire) ?",
+     "o": [
+      "5,30 %",
+      "6,30 %",
+      "10,70 %"
+     ],
+     "a": 1,
+     "w": "5,30 % de base plus 1 % de première cotisation supplémentaire, soit 6,30 %."
+    },
+    {
+     "q": "Jusqu’à quel niveau de gains la deuxième cotisation supplémentaire s’applique-t-elle en 2027 ?",
+     "o": [
+      "73 200 $",
+      "87 400 $",
+      "106 000 $"
+     ],
+     "a": 1,
+     "w": "La deuxième cotisation couvre la tranche entre 76 700 $ et 87 400 $."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-immat50",
+   "date": "2026-12-31",
+   "prio": 2,
+   "cat": "Auto",
+   "t": "Immatriculation : un rabais de 50 $ jusqu’au 31 août 2027",
+   "s": "Le renouvellement coûte 50 $ de moins pour les véhicules de promenade à essence, diesel et hybrides",
+   "maj": "À jour : 31 déc. 2026",
+   "pic": "cle",
+   "src": [
+    "https://saaq.gouv.qc.ca/en/newsroom/article/reduction-temporaire-du-cout-associe-aux-droits-dimmatriculation-des-septembre-2026",
+    "https://rpmweb.ca/actualites-et-chroniques/actualites/nouvelles/quebec-annonce-une-baisse-temporaire-des-droits-dimmatriculation"
+   ],
+   "cards": [
+    {
+     "h": "La mesure",
+     "b": "Annoncée en mai 2026 par la première ministre Christine Fréchette, une réduction temporaire de 50 $ s’applique au renouvellement de l’immatriculation. Elle vaut pour 12 mois, du 1er septembre 2026 au 31 août 2027."
+    },
+    {
+     "h": "Qui est visé",
+     "b": "Selon la SAAQ, les véhicules de promenade fonctionnant à l’essence, au diesel ou à l’hybride, rechargeable ou non. Le gouvernement estime à 4,9 millions le nombre de véhicules admissibles, selon RPM. La SAAQ précise que la réduction s’applique aux frais de renouvellement."
+    },
+    {
+     "h": "Un coup de pouce, pas un congé",
+     "b": "Le rabais s’inscrit dans des mesures contre la hausse du coût de la vie, notamment du carburant. La facture de renouvellement comprend d’autres éléments, comme la taxe d’immatriculation propre à chaque région : cette partie ne disparaît pas."
+    },
+    {
+     "h": "Quoi vérifier",
+     "b": "Regarder le montant sur l’avis de renouvellement ou dans le tableau des tarifs de la SAAQ. Si le véhicule est un modèle de promenade à essence, diesel ou hybride, la réduction devrait y figurer. Un doute ? S’adresser directement à la SAAQ."
+    },
+    {
+     "q": "Quelle est la durée du rabais de 50 $ sur l’immatriculation ?",
+     "o": [
+      "12 mois, du 1er septembre 2026 au 31 août 2027",
+      "Un seul renouvellement par personne",
+      "Jusqu’en décembre 2026"
+     ],
+     "a": 0,
+     "w": "La réduction vaut pour 12 mois, du 1er septembre 2026 au 31 août 2027."
+    },
+    {
+     "q": "Quels véhicules la SAAQ cible-t-elle ?",
+     "o": [
+      "Seulement les voitures électriques",
+      "Les véhicules de promenade à essence, diesel ou hybrides",
+      "Seulement les camions"
+     ],
+     "a": 1,
+     "w": "Véhicules de promenade à essence, au diesel ou hybrides (rechargeables ou non)."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-quadrantides",
+   "date": "2026-12-31",
+   "prio": 2,
+   "cat": "Science",
+   "t": "Quadrantides : la première pluie d’étoiles filantes de 2027",
+   "s": "Pic prévu vers 3 h 30 UTC le 4 janvier, soit environ 22 h 30 le 3 en heure de l’Est",
+   "maj": "À jour : 31 déc. 2026",
+   "pic": "soleil",
+   "src": [
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+    "https://www.ibtimes.co.uk/2027-quadrantid-meteor-shower-us-peak-1841753"
+   ],
+   "cards": [
+    {
+     "h": "Quand",
+     "b": "Le pic est prévu vers 3 h 30 UTC le 4 janvier 2027 (AMS et IMO, qui avertit d’un décalage possible d’environ deux heures et demie). Cela revient à 22 h 30 le 3 janvier en heure de l’Est. Le pic est court : environ 4 à 6 heures."
+    },
+    {
+     "h": "Combien",
+     "b": "Dans de bonnes conditions, plus de 100 météores à l’heure. L’IMO prévoit un taux de 80; la NASA parle d’environ 120 sous un ciel sombre. Les taux observés sont souvent plus bas, l’AMS mentionnant environ 25 en moyenne."
+    },
+    {
+     "h": "Où regarder",
+     "b": "Le radiant se trouve près de la Grande Ourse et d’Arcturus, dans Bouvier. Il est bas à l’horizon au moment du pic pour qui se trouve au sud d’environ 41° N : les observateurs du nord de l’Amérique du Nord ont de meilleures chances, et l’Europe est mieux placée."
+    },
+    {
+     "h": "La Lune et l’origine",
+     "b": "La Lune sera un mince croissant décroissant, nouvelle lune le 7 janvier : le ciel sera sombre. La source principale est l’astéroïde 2003 EH1, d’environ 3 km, peut-être une comète éteinte. Le courant reste actif jusqu’au 12 janvier."
+    },
+    {
+     "h": "Le truc",
+     "b": "S’éloigner des lumières, s’allonger les pieds vers le nord-est et laisser les yeux s’adapter environ 30 minutes. Prévoir de s’habiller très chaudement : un pic en pleine nuit de janvier se vit mieux avec une couverture."
+    },
+    {
+     "q": "Vers quelle heure UTC le pic est-il prévu le 4 janvier 2027 ?",
+     "o": [
+      "3 h 30",
+      "12 h 00",
+      "20 h 24"
+     ],
+     "a": 0,
+     "w": "Vers 3 h 30 UTC, selon l’AMS et l’IMO, avec un décalage possible."
+    },
+    {
+     "q": "Quelle est l’origine principale des Quadrantides ?",
+     "o": [
+      "La comète de Halley",
+      "L’astéroïde 2003 EH1, possible comète éteinte",
+      "La Lune"
+     ],
+     "a": 1,
+     "w": "L’astéroïde 2003 EH1, d’environ 3 km, peut-être une comète éteinte."
+    }
+   ]
+  },
+  {
+   "id": "d-20261231-bresil",
+   "date": "2026-12-31",
+   "prio": 2,
+   "cat": "Monde",
+   "t": "Brésil, Canada et Mexique condamnent ensemble l’attaque américaine contre Cuba",
+   "s": "Anita Anand, Mauro Vieira et Roberto Velasco Alvarez signent une déclaration conjointe",
+   "maj": "À jour : 31 déc. 2026 (29 déc.)",
+   "pic": "loi",
+   "src": [
+    "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba",
+    "https://www.miragenews.com/canada-brazil-and-mexico-address-situation-in-1800652/"
+   ],
+   "cards": [
+    {
+     "h": "La déclaration",
+     "b": "Le 29 décembre, les ministres des Affaires étrangères du Brésil (Mauro Vieira), du Canada (Anita Anand) et du Mexique (Roberto Velasco Alvarez) se disent « profondément préoccupés » par l’attaque. Ils appellent à la retenue et à la désescalade, et à éviter toute nouvelle action militaire."
+    },
+    {
+     "h": "Les principes invoqués",
+     "b": "Selon le communiqué d’Affaires mondiales Canada, repris par Mirage News, les trois pays rappellent l’article 2 de la Charte de l’ONU. Ils demandent de protéger les civils et les infrastructures civiles, d’assurer l’accès humanitaire, et disent que les Cubains doivent décider librement de leur avenir."
+    },
+    {
+     "h": "Le rôle du Canada",
+     "b": "Sur X, Anita Anand s’est dite prête à « soutenir et faciliter le dialogue ». Le Canada se positionne ainsi en facilitateur, en plus de condamner l’attaque aux côtés de ses deux partenaires."
+    },
+    {
+     "h": "Le contexte",
+     "b": "Selon Al Jazeera, Mark Carney, Lula da Silva et Claudia Sheinbaum s’étaient rencontrés mi-décembre en marge du G20, près de Miami, et le Canada et le Brésil discutent d’un accord de libre-échange. Notre lecture : un front commun des trois plus grandes économies d’Amérique hors des États-Unis."
+    },
+    {
+     "q": "Quel article de la Charte de l’ONU est invoqué dans le communiqué ?",
+     "o": [
+      "L’article 2",
+      "L’article 51",
+      "L’article 99"
+     ],
+     "a": 0,
+     "w": "Affaires mondiales Canada cite l’article 2 de la Charte."
+    },
+    {
+     "q": "Que propose la ministre Anand sur X ?",
+     "o": [
+      "Des sanctions contre Cuba",
+      "De soutenir et faciliter le dialogue",
+      "Une mission militaire de l’OTAN"
+     ],
+     "a": 1,
+     "w": "Elle se dit prête à « soutenir et faciliter le dialogue »."
     }
    ]
   }
