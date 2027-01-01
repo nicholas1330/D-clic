@@ -1,579 +1,6 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "lessons": [
-  {
-   "id": "d-20261217-trendmicro",
-   "date": "2026-12-17",
-   "prio": 3,
-   "cat": "Cyber",
-   "t": "Trend Micro touché par NemesIIS : des données de partenaires volées",
-   "s": "NemesIIS : une faille de gravité 9,8 sur IIS",
-   "maj": "À jour : 17 déc. 2026",
-   "pic": "cadenas",
-   "src": [
-    "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-    "https://www.scworld.com/brief/trend-micro-confirms-data-breach-following-nemesiis-exploitation"
-   ],
-   "cards": [
-    {
-     "h": "Ce qui est arrivé",
-     "b": "Trend Micro, une grande société de cybersécurité, confirme qu’un de ses serveurs IIS (Microsoft) a été attaqué par la faille NemesIIS. Les pirates ont volé des données du portail des partenaires."
-    },
-    {
-     "h": "Les données volées",
-     "b": "Noms, noms d’entreprises, courriels, noms d’utilisateur et mots de passe du portail des partenaires. Trend Micro a réinitialisé les mots de passe, n’a vu aucune connexion non autorisée et avise ses clients."
-    },
-    {
-     "h": "Ce qu’on ignore",
-     "b": "Le nombre de clients touchés, la date de l’intrusion et la façon dont les mots de passe étaient stockés ne sont pas précisés. L’entreprise dit que ses produits, ses services et ses contrats ne sont pas touchés."
-    },
-    {
-     "big": "9,8 / 10",
-     "b": "C’est la gravité (CVSS) de NemesIIS. Microsoft l’a corrigée au Patch Tuesday du 8 décembre. Selon Huntress, au moins 3 395 serveurs de 3 066 organisations étaient touchés au 12 décembre. La CISA l’a ajoutée à sa liste des failles exploitées."
-    },
-    {
-     "h": "La leçon",
-     "b": "Même un expert en sécurité subit des attaques. Ce qui compte : appliquer les correctifs vite, limiter ce qu’un portail stocke, et hacher les mots de passe pour que leur vol serve à moins."
-    },
-    {
-     "q": "Quel serveur Trend Micro a été attaqué?",
-     "o": [
-      "Un serveur IIS de Microsoft",
-      "Un téléphone Android",
-      "Un routeur Wi-Fi"
-     ],
-     "a": 0,
-     "w": "Un serveur IIS visé par la faille NemesIIS."
-    },
-    {
-     "q": "Qu’est-ce qui n’est pas précisé dans les sources?",
-     "o": [
-      "Que les mots de passe ont été réinitialisés",
-      "Le nombre de clients touchés",
-      "Que la faille est corrigée"
-     ],
-     "a": 1,
-     "w": "Le nombre de clients touchés n’est pas indiqué."
-    }
-   ]
-  },
-  {
-   "id": "d-20261217-guterres",
-   "date": "2026-12-17",
-   "prio": 3,
-   "cat": "Monde",
-   "t": "Antonio Guterres quitte l’ONU le 31 décembre, sans successeur nommé",
-   "s": "Un discours d’adieu sans illusions",
-   "maj": "À jour : 17 déc. 2026",
-   "pic": "hemi",
-   "src": [
-    "https://www.thenationalnews.com/news/2026/12/14/un-chief-leaving-with-heavy-heart-as-impunity-reigns-in-the-world/",
-    "https://www.middleeastmonitor.com/20261214-guterres-to-leave-office-dec-31-despite-uncertainty-over-successor-un-spokesman/"
-   ],
-   "cards": [
-    {
-     "h": "L’adieu",
-     "b": "Le secrétaire général de l’ONU, Antonio Guterres, a prononcé son discours d’adieu devant l’Assemblée générale. Il quitte ses fonctions le 31 décembre. Il avait pris la tête de l’ONU en 2017. C’est un ancien premier ministre du Portugal."
-    },
-    {
-     "h": "Ses mots",
-     "b": "Il dit partir sans illusions sur l’état du monde et le cœur lourd. À propos de l’ONU : imparfaite, oui, mais indispensable."
-    },
-    {
-     "h": "Qui lui succède?",
-     "b": "Personne n’est nommé, selon le porte-parole de l’ONU. La course serait dans l’impasse, selon The National. L’Assemblée générale nomme le secrétaire général sur recommandation du Conseil de sécurité."
-    },
-    {
-     "h": "Les critiques",
-     "b": "Les États-Unis, par la voix de l’ambassadeur Dan Negrea, ont critiqué son bilan. Le détail de ces critiques n’est pas précisé dans les sources lues."
-    },
-    {
-     "h": "Ce qu’on ne sait pas encore",
-     "b": "Qui prendra le poste le 1er janvier et comment la transition se fera. À suivre dans les prochains jours."
-    },
-    {
-     "q": "Quand Guterres quitte-t-il ses fonctions?",
-     "o": [
-      "Le 31 décembre",
-      "Le 1er mars",
-      "En juin 2027"
-     ],
-     "a": 0,
-     "w": "Le 31 décembre 2026."
-    },
-    {
-     "q": "Qui nomme le secrétaire général de l’ONU?",
-     "o": [
-      "L’Assemblée générale, sur recommandation du Conseil de sécurité",
-      "Le président américain",
-      "Un vote des citoyens"
-     ],
-     "a": 0,
-     "w": "L’Assemblée générale, sur recommandation du Conseil de sécurité."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261217-guterres.jpg",
-     "c": "Photo : The White House · Domaine public"
-    }
-   ]
-  },
-  {
-   "id": "d-20261217-accords",
-   "date": "2026-12-17",
-   "prio": 3,
-   "cat": "Argent",
-   "t": "Accords commerciaux É.-U.–Vietnam et É.-U.–Inde : beaucoup de promesses, rien en vigueur",
-   "s": "Des droits de douane plafonnés… une fois les ententes finalisées",
-   "maj": "À jour : 17 déc. 2026",
-   "pic": "courbe",
-   "src": [
-    "https://www.wcax.com/2026/12/15/us-vietnam-sign-trade-deal-that-includes-boeing-planes-end-nearly-all-tariffs-us-goods/",
-    "https://fortune.com/2026/12/15/vietnam-india-trump-tariffs-boeing-chip-deals/"
-   ],
-   "cards": [
-    {
-     "h": "Ce qui a été signé",
-     "b": "Le 14 décembre, au G20 de Doral, les États-Unis ont signé des documents avec le Vietnam et l’Inde. Ce ne sont pas des traités en vigueur."
-    },
-    {
-     "big": "19 G$",
-     "b": "Le Vietnam promet d’éliminer ses droits de douane sur presque tous les produits industriels et agricoles américains. La Maison-Blanche parle de plus de 19 milliards $ d’ententes, dont des Boeing 777-9 (13,2 G$)."
-    },
-    {
-     "h": "L’Inde",
-     "b": "Elle promet des achats d’énergie, d’avions, de puces graphiques et d’autres produits. New Delhi dit que ça pourrait mener à 500 G$ d’échanges d’ici 2030. Son ministre Goyal parle d’une « intention d’achat »."
-    },
-    {
-     "h": "Les droits de douane",
-     "b": "Washington proposait jusqu’à 35 % sur le Vietnam et 25 % sur l’Inde. Si les ententes sont finalisées, ils seraient plafonnés à 20 % et 17 %. Ils sont actuellement de 12,5 % et 10 %."
-    },
-    {
-     "h": "Les réserves",
-     "b": "Aucun calendrier tarifaire contraignant n’est publié. Le représentant au commerce Greer dit que la cérémonie avec l’Inde a seulement reconnu des progrès vers une entente provisoire."
-    },
-    {
-     "q": "Ces accords sont-ils en vigueur?",
-     "o": [
-      "Oui, depuis le 14 décembre",
-      "Non, ils doivent être finalisés",
-      "Ils sont annulés"
-     ],
-     "a": 1,
-     "w": "Ni l’un ni l’autre n’est en vigueur."
-    },
-    {
-     "q": "Plafond proposé pour le Vietnam si l’entente est finalisée?",
-     "o": [
-      "20 %",
-      "35 %",
-      "0 %"
-     ],
-     "a": 0,
-     "w": "20 %, contre 35 % proposés au départ."
-    }
-   ]
-  },
-  {
-   "id": "d-20261217-wright",
-   "date": "2026-12-17",
-   "prio": 1,
-   "cat": "Histoire",
-   "t": "17 décembre 1903 : le premier vol motorisé des frères Wright",
-   "s": "Douze secondes à Kill Devil Hills",
-   "maj": "Anniversaire, 17 décembre",
-   "pic": "soleil",
-   "src": [
-    "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
-    "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/"
-   ],
-   "cards": [
-    {
-     "big": "12 s",
-     "b": "Le 17 décembre 1903, à Kill Devil Hills, en Caroline du Nord, Orville Wright décolle à 10 h 35 aux commandes du Flyer. Le vol dure 12 secondes et couvre environ 120 pieds (37 m)."
-    },
-    {
-     "h": "Témoins et photo",
-     "b": "Cinq témoins sont présents. L’un d’eux, John Daniels, prend la célèbre photo de l’avion juste après le décollage."
-    },
-    {
-     "h": "Quatre vols",
-     "b": "Les deux frères alternent. Le quatrième vol est le plus long : 852 pieds (260 m) en 59 secondes, selon le Service des parcs américain, qui l’attribue à Wilbur."
-    },
-    {
-     "h": "La fin de la journée",
-     "b": "Selon la NASA, une rafale a renversé l’appareil après le quatrième vol et l’a endommagé. L’altitude maximale de la journée était d’environ 10 pieds (3 m)."
-    },
-    {
-     "h": "Pourquoi ça compte",
-     "b": "C’est le premier vol d’un appareil plus lourd que l’air, motorisé et piloté. Le Service des parcs note un vent d’environ 27 mph au premier vol."
-    },
-    {
-     "q": "Combien de temps a duré le premier vol?",
-     "o": [
-      "12 secondes",
-      "59 secondes",
-      "12 minutes"
-     ],
-     "a": 0,
-     "w": "12 secondes, sur environ 120 pieds."
-    },
-    {
-     "q": "Combien de vols ont eu lieu ce jour-là?",
-     "o": [
-      "Un seul",
-      "Quatre",
-      "Dix"
-     ],
-     "a": 1,
-     "w": "Quatre vols, avec les deux frères en alternance."
-    }
-   ]
-  },
-  {
-   "id": "d-20261217-selvoirie",
-   "date": "2026-12-17",
-   "prio": 2,
-   "cat": "Comment ça marche",
-   "t": "Comment le sel fait fondre la glace (et pourquoi ça ne marche pas par grand froid)",
-   "s": "Il abaisse le point de congélation de l’eau",
-   "maj": "À jour : 17 déc. 2026",
-   "pic": "verglas",
-   "src": [
-    "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
-    "https://www.pbs.org/newshour/science/why-does-salt-melt-road-ice",
-    "https://www.canada.ca/fr/environnement-changement-climatique/services/polluants/sels-voirie/foire-questions.html"
-   ],
-   "cards": [
-    {
-     "h": "Le sel ne fait pas fondre la glace seul",
-     "b": "Il faut une mince couche d’eau liquide. Le sel s’y dissout et forme une saumure dont le point de congélation est plus bas que 0 °C. Les ions du sel gênent la formation de la glace."
-    },
-    {
-     "h": "La limite",
-     "b": "Selon Scientific American, les solutions salées descendent jusqu’à environ 15 °F (autour de −9 °C). En dessous, le sel n’enlève plus la glace et on passe au sable pour la traction."
-    },
-    {
-     "h": "Les alternatives",
-     "b": "Les chlorures de calcium et de magnésium abaissent encore plus le point de congélation, selon PBS."
-    },
-    {
-     "big": "5 Mt",
-     "b": "Plus de 5 millions de tonnes de sel de voirie sont utilisées chaque année au Canada, selon Environnement Canada. Presque tout le chlorure finit dans les cours d’eau."
-    },
-    {
-     "h": "Moins de sel",
-     "b": "Le gouvernement du Canada dit que le prétraitement, l’antigivrage et les systèmes de météo routière peuvent réduire l’usage de 20 % ou plus."
-    },
-    {
-     "q": "Pourquoi le sel fait-il fondre la glace?",
-     "o": [
-      "Il chauffe la glace",
-      "Il abaisse le point de congélation de l’eau",
-      "Il absorbe la glace"
-     ],
-     "a": 1,
-     "w": "La saumure gèle à une température plus basse que l’eau pure."
-    },
-    {
-     "q": "Que fait-on quand il fait trop froid pour le sel?",
-     "o": [
-      "On ajoute plus de sel",
-      "On utilise du sable pour la traction",
-      "On ne fait rien"
-     ],
-     "a": 1,
-     "w": "Sous environ −9 °C, le sable aide pour la traction."
-    }
-   ]
-  },
-  {
-   "id": "d-20261217-rouille",
-   "date": "2026-12-17",
-   "prio": 2,
-   "cat": "Auto",
-   "t": "Sel de voirie et rouille : où ça attaque ton char",
-   "s": "Surtout là où tu ne regardes pas",
-   "maj": "À jour : 17 déc. 2026",
-   "pic": "loupe",
-   "src": [
-    "https://newsroom.aaa.com/wp-content/uploads/2017/02/Road-De-icers-and-Rust-Damage-Fact-Sheet-FINAL.pdf",
-    "https://www.cbsnews.com/minnesota/news/good-question-how-bad-is-road-salt-for-your-car"
-   ],
-   "cards": [
-    {
-     "h": "Sources datées",
-     "b": "Les chiffres viennent d’une étude de l’AAA américaine de 2017 et d’un article de CBS Minnesota de 2010. Ils portent sur les États-Unis, mais la chimie du sel est la même ici."
-    },
-    {
-     "h": "Ce qui rouille",
-     "b": "Le sel n’attaque pas la peinture directement. Il passe par les éclats et les fissures du revêtement jusqu’au métal nu, et accélère la rouille sur les pièces cachées. Ça peut prendre des années à paraître."
-    },
-    {
-     "big": "15 %",
-     "b": "Selon l’AAA, 15 % des conducteurs en climat d’hiver ont fait au moins une réparation liée à la rouille en cinq ans, en moyenne 1,5 réparation à environ 490 $ US chacune."
-    },
-    {
-     "h": "Ce qui aide",
-     "b": "Laver le dessous du véhicule avec un détergent pour auto (pas du savon à vaisselle), cirer à l’automne, retoucher les éclats de peinture, et refaire un nettoyage du dessous au printemps."
-    },
-    {
-     "h": "La fréquence",
-     "b": "L’expert cité par CBS lave sa voiture chaque semaine. Il dit que le sel est le plus dommageable entre environ −15 et 2 °C, donc laver avant un gros froid aide."
-    },
-    {
-     "q": "Où la rouille causée par le sel progresse-t-elle surtout?",
-     "o": [
-      "Sur la peinture lisse",
-      "Sur les pièces cachées, sous le véhicule",
-      "Dans les pneus"
-     ],
-     "a": 1,
-     "w": "Le sel atteint le métal nu et les pièces cachées."
-    },
-    {
-     "q": "Quelle protection recommande l’AAA avant l’hiver?",
-     "o": [
-      "Cirer et retoucher les éclats",
-      "Rouler plus vite",
-      "Ne jamais laver"
-     ],
-     "a": 0,
-     "w": "Laver, cirer et retoucher les éclats de peinture."
-    }
-   ]
-  },
-  {
-   "id": "d-20261217-geminides",
-   "date": "2026-12-17",
-   "prio": 2,
-   "cat": "Science",
-   "t": "Les Géminides viennent d’un astéroïde, pas d’une comète",
-   "s": "3200 Phaethon, une « comète rocheuse »",
-   "maj": "À jour : 17 déc. 2026",
-   "pic": "lune",
-   "src": [
-    "https://fr.euronews.com/2026/12/13/geminides-2026-la-pluie-de-meteores-bien-visible-en-decembre-en-europe",
-    "https://www.futura-sciences.com/en/the-geminids-peak-on-the-night-of-december-13-this-year-a-thin-crescent-moon-sets-right-after-the-sun-c1_904128/"
-   ],
-   "cards": [
-    {
-     "h": "Le pic est passé",
-     "b": "Les Géminides ont atteint leur maximum vers le 13-14 décembre. Jusqu’à 150 météores par heure sous un ciel parfait, avec un mince croissant de lune (environ 16 %) qui ne gênait presque pas."
-    },
-    {
-     "big": "3200",
-     "b": "Leur source est 3200 Phaethon, un astéroïde d’environ 5 km de large qui fait le tour du Soleil en environ 1,4 an. La plupart des pluies de météores viennent de comètes, pas de lui."
-    },
-    {
-     "h": "Un astéroïde bizarre",
-     "b": "Son orbite le mène plus près du Soleil que la moitié de la distance de Mercure. Certains astronomes l’appellent une « comète rocheuse ». Ses débris sont plus rocheux et font des météores brillants."
-    },
-    {
-     "h": "Un mystère ouvert",
-     "b": "Selon Euronews, la NASA cherche encore pourquoi Phaethon libère de la poussière chaque année."
-    },
-    {
-     "h": "Pour la prochaine fois",
-     "b": "Cherche un ciel noir loin de la ville, laisse tes yeux s’adapter environ 30 minutes, et regarde vers n’importe quelle partie du ciel : le radiant est dans les Gémeaux."
-    },
-    {
-     "q": "D’où viennent les Géminides?",
-     "o": [
-      "D’une comète",
-      "De l’astéroïde 3200 Phaethon",
-      "De la Lune"
-     ],
-     "a": 1,
-     "w": "D’un astéroïde, ce qui est inhabituel."
-    },
-    {
-     "q": "Combien de temps faut-il laisser ses yeux s’adapter?",
-     "o": [
-      "30 secondes",
-      "30 minutes",
-      "3 heures"
-     ],
-     "a": 1,
-     "w": "Environ 30 minutes."
-    }
-   ],
-   "ph": [
-    {
-     "f": "img/d-20261217-geminides.jpg",
-     "c": "Photo : Asim Patel · CC BY-SA 3.0"
-    }
-   ]
-  },
-  {
-   "id": "d-20261217-celiapp",
-   "date": "2026-12-17",
-   "prio": 2,
-   "cat": "Argent",
-   "t": "CELIAPP : le compte pensé pour ta première maison",
-   "s": "8 000 $ par année, 40 000 $ au total",
-   "maj": "À jour : 17 déc. 2026",
-   "pic": "pareto",
-   "src": [
-    "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete/cotiser-un-celiapp.html",
-    "https://www.desjardins.com/fr/conseils/admissibilite-celiapp.html"
-   ],
-   "cards": [
-    {
-     "h": "Qui peut en ouvrir un",
-     "b": "Il faut avoir 18 ans ou plus, être résident fiscal du Canada et ne pas avoir possédé et habité une résidence principale pendant l’année en cours ni pendant les quatre années civiles précédentes (la règle s’applique aussi à ton conjoint)."
-    },
-    {
-     "big": "8 000 $",
-     "b": "C’est ton droit de cotisation la première année. Le plafond à vie est de 40 000 $, et la période de participation dure au plus 15 ans, selon Desjardins."
-    },
-    {
-     "h": "Le droit inutilisé",
-     "b": "Ce que tu ne cotises pas se reporte, mais le report est limité à 8 000 $ par année, selon l’ARC. Tu ne peux donc pas accumuler indéfiniment."
-    },
-    {
-     "h": "L’impôt",
-     "b": "Les cotisations sont généralement déductibles. Les transferts depuis un REER ne le sont pas. Dépasser ton droit coûte 1 % par mois sur l’excédent."
-    },
-    {
-     "h": "Une seule personne",
-     "b": "Seul le titulaire peut cotiser et demander la déduction. Ce n’est pas un conseil financier : vérifie ta situation avec l’ARC ou ton institution."
-    },
-    {
-     "q": "Quel est le plafond de cotisation à vie du CELIAPP?",
-     "o": [
-      "8 000 $",
-      "40 000 $",
-      "100 000 $"
-     ],
-     "a": 1,
-     "w": "40 000 $, avec 8 000 $ par année."
-    },
-    {
-     "q": "Les transferts REER vers le CELIAPP sont-ils déductibles?",
-     "o": [
-      "Oui",
-      "Non",
-      "Seulement la première année"
-     ],
-     "a": 1,
-     "w": "Non, selon l’ARC."
-    }
-   ]
-  },
-  {
-   "id": "d-20261217-essenceqc",
-   "date": "2026-12-17",
-   "prio": 3,
-   "cat": "Québec",
-   "t": "Taxe sur l’essence : 7 cents de moins au litre dès le 21 décembre",
-   "s": "Une baisse temporaire jusqu’au 31 décembre 2027",
-   "maj": "À jour : 17 déc. 2026",
-   "pic": "jauge",
-   "src": [
-    "https://www.revenuquebec.ca/fr/salle-de-presse/nouvelles-fiscales/details/2026-12-10/reduction-temporaire-des-taux-courants-de-la-taxe-sur-les-carburants/",
-    "https://www.noovo.info/nouvelles/economie/article/promesse-du-pq-faire-baisser-le-prix-de-lessence-est-ce-que-ca-marche-vraiment/"
-   ],
-   "cards": [
-    {
-     "big": "0,07 $/L",
-     "b": "Selon Revenu Québec, la taxe sur l’essence baisse de 0,07 $ par litre du 21 décembre 2026 au 31 décembre 2027. Les taux d’origine reviennent le 1er janvier 2028."
-    },
-    {
-     "h": "Les nouveaux taux",
-     "b": "Essence : de 0,1920 $ à 0,1220 $ le litre. Mazout non coloré (diesel) : de 0,2020 $ à 0,1320 $. La mesure s’applique partout au Québec, et les rabais ou surtaxes régionaux continuent."
-    },
-    {
-     "h": "Ce que ça change à la pompe",
-     "b": "Selon Noovo, l’économiste Pierre-Olivier Pineau (HEC Montréal) juge l’effet pratiquement invisible, parce que les prix varient souvent de plus de 7 cents. Il parle d’une décision populiste à court terme."
-    },
-    {
-     "h": "Le plan B",
-     "b": "Toujours selon Noovo, le gouvernement dit qu’il verserait un dédommagement si les prix montaient, par exemple à cause d’un conflit au Moyen-Orient."
-    },
-    {
-     "h": "Ce qu’on ne sait pas",
-     "b": "Le coût exact de la mesure n’est pas confirmé par les sources vérifiées ici."
-    },
-    {
-     "q": "Dès quelle date la baisse de la taxe s’applique-t-elle?",
-     "o": [
-      "Le 1er janvier",
-      "Le 21 décembre",
-      "Le 31 décembre"
-     ],
-     "a": 1,
-     "w": "Le 21 décembre 2026."
-    },
-    {
-     "q": "Jusqu’à quand dure la baisse?",
-     "o": [
-      "Le 31 décembre 2027",
-      "Le 31 mars 2027",
-      "Pour toujours"
-     ],
-     "a": 0,
-     "w": "Jusqu’au 31 décembre 2027."
-    }
-   ]
-  },
-  {
-   "id": "d-20261217-bwc",
-   "date": "2026-12-17",
-   "prio": 2,
-   "cat": "Monde",
-   "t": "Armes biologiques : un nouveau groupe de travail sur la vérification",
-   "s": "Un accord après une nuit de négociations à Genève",
-   "maj": "À jour : 17 déc. 2026",
-   "pic": "loi",
-   "src": [
-    "https://www.thestar.com.my/news/world/2026/12/15/us-urges-further-steps-to-control-biological-weapons-after-un-progress",
-    "https://www.gktoday.in/countries-advance-biological-weapons-verification-talks/"
-   ],
-   "cards": [
-    {
-     "h": "L’accord",
-     "b": "Le 12 décembre, à Genève, les États parties à la Convention sur les armes biologiques se sont entendus, après une nuit de négociations, pour créer un groupe de travail sur la conformité et la vérification."
-    },
-    {
-     "h": "Pourquoi c’est important",
-     "b": "La convention date de 1975. Elle interdit ces armes ; le nouveau groupe doit chercher comment vérifier le respect des règles. L’article parle de la plus importante mise à jour en décennies."
-    },
-    {
-     "h": "Ce qui est ouvert",
-     "b": "Le groupe de travail est sans limite de durée, selon un haut responsable américain. Des mesures « possiblement juridiquement contraignantes » sont envisagées, mais sans calendrier."
-    },
-    {
-     "h": "La position américaine",
-     "b": "Thomas DiNanno, sous-secrétaire d’État, parle d’un accord « historique ». Il veut des progrès en mois plutôt qu’en années, avec des mécanismes d’application et des règles de sécurité en laboratoire plus strictes."
-    },
-    {
-     "h": "Ce qu’on ne sait pas",
-     "b": "Le contenu des mesures de vérification et la date où elles pourraient entrer en vigueur ne sont pas connus."
-    },
-    {
-     "q": "Que s’est-il passé le 12 décembre?",
-     "o": [
-      "Un groupe de travail sur la vérification a été créé",
-      "La convention a été abolie",
-      "Une arme a été testée"
-     ],
-     "a": 0,
-     "w": "Un groupe de travail sur la conformité et la vérification."
-    },
-    {
-     "q": "Depuis quand existe la Convention sur les armes biologiques?",
-     "o": [
-      "1975",
-      "1999",
-      "2015"
-     ],
-     "a": 0,
-     "w": "Depuis 1975."
-    }
-   ]
-  },
   {
    "id": "d-20261218-fortra",
    "date": "2026-12-18",
@@ -8499,6 +7926,558 @@
      ],
      "a": 1,
      "w": "Elle se dit prête à « soutenir et faciliter le dialogue »."
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-wyoming",
+   "date": "2027-01-01",
+   "prio": 3,
+   "cat": "Cyber",
+   "t": "Wyoming décrète l’état d’urgence après une vague de cyberattaques",
+   "s": "Quatrième État américain à le faire en décembre; des données personnelles ont été volées",
+   "maj": "À jour : 1er janv. 2027 (annoncé le 28 déc.)",
+   "pic": "loupe",
+   "src": [
+    "https://bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
+    "https://www.fox9.com/news/4-states-have-now-declared-public-emergencies-over-cybersecurity-attacks"
+   ],
+   "cards": [
+    {
+     "h": "L’ordre du gouverneur",
+     "b": "Lundi 28 décembre, le gouverneur du Wyoming, Mark Gordon, a décrété l’état d’urgence après une série de cyberattaques contre les systèmes de l’État. Il avait été précédé par le Maryland (11 décembre), le Missouri et le Kansas : quatre États en décembre, selon Fox."
+    },
+    {
+     "h": "La chronologie",
+     "b": "Le 8 décembre, le fournisseur CGI met des systèmes hors ligne, ce qui perturbe les finances de l’État. Le 9, CrowdStrike signale une exploitation massive de serveurs. Le 20, des pannes surviennent. Le 25, une attaque exploite des failles de serveurs web et d’applications : des renseignements personnels sont volés."
+    },
+    {
+     "h": "L’intelligence artificielle",
+     "b": "Le directeur des services technologiques de l’État, Jeff Clines, dit que certaines attaques des 20 et 25 décembre semblaient assistées par l’IA, vu leur sophistication et leur vitesse. Au Maryland, le gouverneur Wes Moore a aussi évoqué l’IA. Aucun responsable n’a confirmé de lien entre les attaques, ni nommé d’auteur."
+    },
+    {
+     "h": "Les effets",
+     "b": "Des applications et portails publics, dont le site du gouverneur, l’enregistrement d’entreprises et des services de santé et d’emploi, ont été mis hors ligne par précaution. L’ordre permet de mobiliser la Garde nationale et exige une évaluation de toute l’infrastructure technologique. Plus de 30 organismes sont en révision."
+    },
+    {
+     "h": "L’ampleur",
+     "b": "Le Wyoming parle d’une campagne coordonnée touchant des organismes publics dans plus de 25 États. Selon Fox, le département du Travail avait évoqué plus tôt au moins 17 États. Les chiffres diffèrent selon la source et la date, et l’enquête n’est pas terminée."
+    },
+    {
+     "q": "Quelle période a précédé le vol de renseignements personnels au Wyoming ?",
+     "o": [
+      "Une panne de courant régionale",
+      "Une série d’incidents, dont une attaque le jour de Noël",
+      "Un seul piratage le 8 décembre"
+     ],
+     "a": 1,
+     "w": "L’État a subi plusieurs incidents en décembre; l’attaque du 25 décembre exploitait des failles de serveurs web et d’applications."
+    },
+    {
+     "q": "Qui a été désigné comme auteur des attaques ?",
+     "o": [
+      "Un groupe de rançongiciel connu",
+      "Personne : aucun auteur n’a été nommé",
+      "Un fournisseur de l’État"
+     ],
+     "a": 1,
+     "w": "Les responsables n’ont ni confirmé de lien entre les attaques ni nommé d’auteur."
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-crypto",
+   "date": "2027-01-01",
+   "prio": 3,
+   "cat": "Techno",
+   "t": "Cryptographie : Washington liste quatre familles d’algorithmes à remplacer",
+   "s": "NSA, CISA et NIST visent DSA, certains Diffie-Hellman et des courbes elliptiques, dont P-256",
+   "maj": "À jour : 1er janv. 2027 (déclaration du 30 déc.)",
+   "pic": "cle",
+   "src": [
+    "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+    "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
+   ],
+   "cards": [
+    {
+     "h": "L’avis",
+     "b": "Le 30 décembre, la NSA, la CISA, le NIST, le bureau du directeur du renseignement national et celui du cyberdirecteur national précisent leurs consignes. Des découvertes mathématiques de laboratoires américains d’IA ont révélé de nouvelles attaques contre certaines cryptographies à clé publique. Un premier avis datait du 2 décembre."
+    },
+    {
+     "h": "Les plus exposés",
+     "b": "À atténuer sans délai : l’algorithme de signature DSA, les groupes Diffie-Hellman dépréciés (IKE 22, 23 et 24) et la cryptographie à courbes elliptiques à couplage. Des responsables craignent qu’une attaque à faibles ressources, assistée par l’IA, vise l’usage de DSA dans des secteurs critiques."
+    },
+    {
+     "h": "Les courbes elliptiques",
+     "b": "Viennent ensuite les courbes sur corps premier autres que P-384 et P-521, dont P-256 et Ed25519, à migrer rapidement, sans échéance précise. SiliconANGLE note que P-256 protège une large part du trafic HTTPS et qu’Ed25519 est le type de clé SSH par défaut depuis 2023."
+    },
+    {
+     "h": "Que faire",
+     "b": "Passer à des algorithmes approuvés, ajouter des contrôles compensatoires (par exemple retirer des systèmes d’Internet) et protéger d’abord les actifs de grande valeur. Selon SecurityWeek, il faut aussi inventorier la cryptographie utilisée. La CISA et le NIST doivent publier d’autres directives « dans les prochains jours »."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "Les responsables n’ont pas dit si des adversaires ont reproduit les découvertes, ni si les normes visées ont été brisées en pratique. Ils ont indiqué que l’alerte ne reflète pas une situation nouvellement aggravée. Anthropic, OpenAI et Google ont appuyé les consignes dans une déclaration commune."
+    },
+    {
+     "q": "Quel algorithme de signature figure parmi les plus exposés ?",
+     "o": [
+      "RSA-4096",
+      "DSA",
+      "AES-256"
+     ],
+     "a": 1,
+     "w": "DSA, les groupes Diffie-Hellman dépréciés et les courbes à couplage sont à atténuer immédiatement."
+    },
+    {
+     "q": "Quelle courbe elliptique fait partie de la deuxième famille à migrer ?",
+     "o": [
+      "P-384",
+      "P-521",
+      "P-256"
+     ],
+     "a": 2,
+     "w": "P-256 et Ed25519 figurent parmi les courbes sur corps premier visées; P-384 et P-521 ne le sont pas."
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-eztax",
+   "date": "2027-01-01",
+   "prio": 2,
+   "cat": "Fraude",
+   "t": "ezTaxReturn : 2,6 millions de clients touchés, dont des NAS et des feuillets W-2",
+   "s": "Une fuite chez un service américain de déclaration d’impôt, à l’aube de la saison des impôts",
+   "maj": "À jour : 1er janv. 2027 (30–31 déc.)",
+   "pic": "cadenas",
+   "src": [
+    "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+    "https://econotimes.com/ezTaxReturn-Breach-Affected-About-2-6-Million-Customers-1790844"
+   ],
+   "cards": [
+    {
+     "h": "Les faits",
+     "b": "ezTaxReturn, service américain de production de déclarations en ligne, fournisseur autorisé de l’IRS depuis 1999, signale une fuite touchant environ 2,6 millions de clients. Selon les avis publics des États de l’Oregon et du Wisconsin, l’incident date du 10 décembre. Le public a été avisé le 21."
+    },
+    {
+     "h": "Les données",
+     "b": "Selon l’organisme de protection du consommateur du Wisconsin, il s’agit de noms, de numéros de sécurité sociale (l’équivalent américain du NAS), de renseignements de salaire et de revenus du formulaire W-2, et d’autres documents fiscaux. L’avis ne précise pas que chaque type de donnée touche chaque client."
+    },
+    {
+     "h": "Ce qu’on ignore",
+     "b": "On ne sait pas comment l’attaquant est entré, ni s’il a copié les données. Aucun groupe n’a revendiqué l’attaque. L’entreprise dit avoir circonscrit l’activité, engagé des experts externes et avisé les forces de l’ordre et les autorités fiscales, et promet d’aviser directement les personnes touchées."
+    },
+    {
+     "h": "Notre lecture",
+     "b": "Un nom, un numéro de sécurité sociale et un feuillet de revenus sont les éléments qu’il faut pour produire une déclaration, ce qui rend ces données précieuses pour la fraude fiscale. Au Canada, l’équivalent serait le NAS et les feuillets T4, à protéger de la même façon."
+    },
+    {
+     "h": "Après la fuite",
+     "b": "Un cabinet d’avocats américain a annoncé le 30 décembre qu’il examine d’éventuels recours collectifs. Pour les clients, la prudence consiste à vérifier l’avis reçu par le canal officiel et à ignorer les messages non sollicités qui prétendent venir de la société ou de l’IRS."
+    },
+    {
+     "q": "Quelle donnée fiscale l’avis du Wisconsin mentionne-t-il ?",
+     "o": [
+      "Les feuillets W-2",
+      "Les mots de passe bancaires",
+      "Les photos de passeport"
+     ],
+     "a": 0,
+     "w": "Noms, numéros de sécurité sociale, W-2 et autres documents fiscaux."
+    },
+    {
+     "q": "Que sait-on de l’attaquant ?",
+     "o": [
+      "Un groupe l’a revendiquée",
+      "Aucun groupe connu ne l’a revendiquée",
+      "Il s’agit d’un ancien employé"
+     ],
+     "a": 1,
+     "w": "Aucun groupe n’a revendiqué l’attaque; la méthode d’entrée reste inconnue."
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-batista",
+   "date": "2027-01-01",
+   "prio": 2,
+   "cat": "Histoire",
+   "t": "1er janvier 1959 : Batista fuit Cuba",
+   "s": "Quelques heures après minuit, le dictateur s’envole vers la République dominicaine; Castro arrive à La Havane une semaine plus tard",
+   "maj": "À jour : 1er janv. 2027",
+   "pic": "hemi",
+   "src": [
+    "https://www.history.com/this-day-in-history/january-1/batista-forced-out-by-castro-led-revolution",
+    "https://www.history.co.uk/this-day-in-history/01-january/cuban-dictator-batista-falls-from-power",
+    "https://www.deseret.com/2013/12/31/20532274/this-week-in-history-the-batista-government-falls-in-cuba"
+   ],
+   "cards": [
+    {
+     "h": "La fuite",
+     "b": "Le 1er janvier 1959, Fulgencio Batista quitte Cuba pour la République dominicaine avec des partisans. Selon un récit historique repris par le Deseret News, il était dans les airs vers 3 h du matin avec une quarantaine de proches. Des dizaines de milliers de Cubains ont célébré son départ."
+    },
+    {
+     "h": "Un homme déjà venu au pouvoir",
+     "b": "Ancien soldat, Batista avait été dictateur de 1933 à 1944, puis avait repris le pouvoir par un coup d’État en 1952. Les États-Unis l’ont soutenu, puis ont retiré peu à peu leur appui à mesure que la corruption et la brutalité augmentaient."
+    },
+    {
+     "h": "La marche de Castro",
+     "b": "Fidel Castro avait débarqué en décembre 1956, avec Che Guevara. Fin décembre 1958, de durs combats à Santa Clara (29 décembre) ont mis la majeure partie de la ville aux mains des révolutionnaires le 30. Castro est entré à La Havane le 7 janvier; Manuel Urrutia est devenu président provisoire."
+    },
+    {
+     "h": "La suite",
+     "b": "Après la nationalisation de biens américains et l’alliance de Castro avec le parti communiste, les États-Unis ont rompu les liens et imposé un embargo. L’invasion de la baie des Cochons a échoué en avril 1961. Castro a cédé le pouvoir à Raúl en 2006, puis a quitté officiellement en 2008."
+    },
+    {
+     "h": "Un écho de l’actualité",
+     "b": "Soixante-huit ans plus tard, Cuba revient dans l’actualité : frappes américaines du 28 décembre, discussions annoncées par Washington, condamnations internationales. Notre lecture : l’histoire de l’île reste indissociable de sa relation avec son voisin, qu’il s’agisse d’appui, de rupture ou d’embargo."
+    },
+    {
+     "q": "Vers quel pays Batista s’est-il enfui ?",
+     "o": [
+      "États-Unis",
+      "Espagne",
+      "République dominicaine"
+     ],
+     "a": 2,
+     "w": "Il est parti vers la République dominicaine, avec des partisans."
+    },
+    {
+     "q": "Quand Castro est-il entré à La Havane ?",
+     "o": [
+      "Le 7 janvier",
+      "Le 1er janvier",
+      "Le 30 décembre"
+     ],
+     "a": 0,
+     "w": "Le 7 janvier 1959, une semaine après la fuite de Batista."
+    }
+   ],
+   "ph": [
+    {
+     "f": "img/d-20270101-batista.jpg",
+     "c": "Fulgencio Batista en 1938 · Photo : Harris & Ewing · Domaine public · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-signature",
+   "date": "2027-01-01",
+   "prio": 2,
+   "cat": "Comment ça marche",
+   "t": "Comment fonctionne une signature numérique",
+   "s": "Une empreinte, une clé privée, une clé publique : prouver l’auteur et l’intégrité d’un message",
+   "maj": "À jour : 1er janv. 2027",
+   "pic": "hash",
+   "src": [
+    "https://cisa.gov/tips/st04-018",
+    "https://www.techtarget.com/enterprise-software/tip/How-do-digital-signatures-work?amp=1",
+    "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/"
+   ],
+   "cards": [
+    {
+     "h": "Le problème",
+     "b": "Un courriel, un contrat ou une mise à jour logicielle circulent sur des réseaux où n’importe qui peut les copier ou les modifier. Il faut pouvoir vérifier deux choses : qui en est l’auteur, et si le contenu a changé en route. La signature numérique répond aux deux."
+    },
+    {
+     "h": "Signer",
+     "b": "L’expéditeur calcule d’abord une empreinte (hash) du document : un résumé de longueur fixe qui change si la moindre partie du contenu change. Il signe ensuite cette empreinte avec sa clé privée, qu’il garde secrète. La signature voyage avec le message, selon la CISA et TechTarget."
+    },
+    {
+     "h": "Vérifier",
+     "b": "Le destinataire calcule sa propre empreinte du message reçu, puis vérifie la signature avec la clé publique de l’expéditeur. Si tout concorde, le contenu n’a pas été modifié (intégrité) et seul le détenteur de la clé privée a pu signer (authenticité)."
+    },
+    {
+     "h": "La limite",
+     "b": "La sécurité repose sur la protection de la clé privée. Et une signature seule ne prouve pas à qui appartient la clé publique : c’est le rôle des certificats délivrés par une autorité de certification (PKI) ou, pour PGP, d’un réseau de confiance entre utilisateurs."
+    },
+    {
+     "h": "Le lien avec l’actualité",
+     "b": "DSA, l’un des algorithmes que Washington veut voir mis à jour dans son avis du 30 décembre, est justement un algorithme de signature. SiliconANGLE précise que le NIST l’avait écarté pour les nouvelles signatures en 2023."
+    },
+    {
+     "q": "Que signe l’expéditeur avec sa clé privée ?",
+     "o": [
+      "L’empreinte (hash) du document",
+      "Sa clé publique",
+      "Le mot de passe du destinataire"
+     ],
+     "a": 0,
+     "w": "Il signe l’empreinte du document, puis envoie la signature avec le message."
+    },
+    {
+     "q": "Qu’est-ce qui prouve à qui appartient une clé publique ?",
+     "o": [
+      "La signature elle-même",
+      "Un certificat délivré par une autorité de certification",
+      "La longueur de la clé"
+     ],
+     "a": 1,
+     "w": "Une signature seule ne lie pas une clé à une identité : il faut une PKI (certificats) ou un réseau de confiance comme PGP."
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-glace",
+   "date": "2027-01-01",
+   "prio": 2,
+   "cat": "Sport",
+   "t": "Comment on fabrique une patinoire dans un stade de football",
+   "s": "Classique hivernal 2027 à Salt Lake City : des plateaux d’aluminium, du glycol et de l’eau vaporisée",
+   "maj": "À jour : 1er janv. 2027 (match du 31 déc.)",
+   "pic": "verglas",
+   "src": [
+    "https://www.nhl.com/news/utah-mammoth-colorado-avalanche-2027-winter-classic-set-for-new-years-eve",
+    "https://www.deseret.com/sports/2026/12/18/rice-eccles-stadium-nhl-ice-making-process-2027-winter-classic/",
+    "https://sltrib.com/sports/utah-hockey-club/2026/12/17/how-nhl-is-preparing-rice-eccles"
+   ],
+   "cards": [
+    {
+     "h": "Le match",
+     "b": "Le 31 décembre 2026, les Mammoth de l’Utah recevaient l’Avalanche du Colorado au Rice-Eccles Stadium, à Salt Lake City, un stade de football universitaire de plus de 54 000 places. Selon la LNH, les Mammoth et les Panthers étaient les deux seules équipes n’ayant jamais joué dehors avant cette saison."
+    },
+    {
+     "h": "Le plancher",
+     "b": "Plus de 100 personnes ont préparé le terrain à partir du 16 décembre : d’abord des planchers pour protéger la pelouse, puis des plateaux d’aluminium en forme de patinoire (200 sur 85 pieds), reliés par des boyaux à une remorque réfrigérée. Elle y fait circuler jusqu’à 3 000 gallons de glycol."
+    },
+    {
+     "h": "La glace",
+     "b": "Le glycol refroidit les plateaux à environ 22 °F (−5,6 °C). L’eau, ordinaire, est vaporisée en de nombreuses passes : de 20 000 à 25 000 gallons selon les articles. Une première couche, de la peinture blanche pour les lignes et logos, puis d’autres couches donnent environ 2 à 2,5 pouces de glace."
+    },
+    {
+     "h": "La météo",
+     "b": "La neige ne fond pas sur la glace : il faut l’enlever au tracteur, à la souffleuse ou à la pelle, et on ne peut pas faire de glace pendant qu’il neige. Des prévisions de neige avaient fait prévoir la perte d’une journée. Le système peut aussi réchauffer la glace si elle devient trop froide."
+    },
+    {
+     "q": "Quel liquide circule sous les plateaux pour refroidir la glace ?",
+     "o": [
+      "De l’eau salée",
+      "Du glycol",
+      "De l’azote liquide"
+     ],
+     "a": 1,
+     "w": "Une remorque réfrigérée pompe du glycol dans des plateaux d’aluminium sous la glace."
+    },
+    {
+     "q": "Pourquoi faut-il déneiger la patinoire ?",
+     "o": [
+      "La neige ne fond pas sur la glace",
+      "La neige réchauffe la glace",
+      "Elle cache les lignes seulement"
+     ],
+     "a": 0,
+     "w": "La neige ne fond pas sur la glace; elle doit être enlevée à la main ou à la machine."
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-froid",
+   "date": "2027-01-01",
+   "prio": 2,
+   "cat": "Santé",
+   "t": "Froid extrême : ce que disent vraiment l’indice de refroidissement éolien et les engelures",
+   "s": "Les seuils d’Environnement Canada, les premiers soins de Québec.ca et les stades de l’hypothermie",
+   "maj": "À jour : 1er janv. 2027",
+   "pic": "jauge",
+   "src": [
+    "https://www.canada.ca/en/services/environment/weather/severeweather/wind-chill-index.html",
+    "https://quebec.ca/en/health/health-issues/a-z/frostbite",
+    "https://www.canada.ca/en/health-canada/services/healthy-living/your-health/environment/extreme-cold.html"
+   ],
+   "cards": [
+    {
+     "h": "Un ressenti, pas une température",
+     "b": "L’indice de refroidissement éolien exprime l’effet du vent sur la peau : il ne se mesure pas au thermomètre et ne refroidit pas les objets. Il figure aux prévisions quand il fait 0 °C ou moins avec un vent d’au moins 5 km/h. Exemple : −15 °C à 20 km/h donne −24."
+    },
+    {
+     "h": "Les paliers",
+     "b": "De −10 à −27 : risque de gelure après une longue exposition. À −28 et moins : la peau exposée peut geler en 10 à 30 minutes. À −40 : de 5 à 10 minutes. À −48 : de 2 à 5 minutes. À −55 : moins de 2 minutes."
+    },
+    {
+     "h": "Les engelures",
+     "b": "Signes : engourdissement, picotements, rougeur puis pâleur, parfois des ampoules; la forme sévère rend la peau froide, pâle et cireuse. Premiers soins selon Québec.ca : s’abriter, retirer les vêtements mouillés, réchauffer à l’eau tiède sans frotter, appeler le 811. Ni alcool ni cigarette."
+    },
+    {
+     "h": "L’hypothermie",
+     "b": "Santé Canada décrit trois stades. Au premier, frissons et mains engourdies; au deuxième, frissons forts, gestes mal coordonnés (test : toucher le pouce avec le petit doigt), lèvres bleutées; au troisième, sous 32 °C, les frissons cessent. Prévention : couches, coupe-vent, vêtements secs, pas d’alcool avant de sortir."
+    },
+    {
+     "q": "À partir de quelle valeur de refroidissement la peau exposée peut-elle geler en 10 à 30 minutes ?",
+     "o": [
+      "−28",
+      "−10",
+      "−55"
+     ],
+     "a": 0,
+     "w": "À −28 et moins, risque de gelure en 10 à 30 minutes."
+    },
+    {
+     "q": "Que faut-il éviter en cas d’engelure ?",
+     "o": [
+      "Frotter la peau",
+      "Retirer les vêtements mouillés",
+      "Appeler le 811"
+     ],
+     "a": 0,
+     "w": "Il ne faut pas frotter la peau, ni boire d’alcool ni fumer pour se réchauffer."
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-chance",
+   "date": "2027-01-01",
+   "prio": 1,
+   "cat": "Cuisine",
+   "t": "Lentilles, pois à œil noir et choucroute : les plats porte-bonheur du Nouvel An",
+   "s": "Pourquoi certains aliments sont censés attirer la prospérité, de l’Italie aux États-Unis",
+   "maj": "À jour : 1er janv. 2027",
+   "pic": "double",
+   "src": [
+    "https://www.history.com/news/new-years-food-traditions",
+    "https://www.fox13seattle.com/news/pork-and-sauerkraut-hoppin-john-on-new-years-history-of-lucky-food-traditions"
+   ],
+   "cards": [
+    {
+     "h": "Les lentilles italiennes",
+     "b": "En Italie, on mange des lentilles peu après minuit pour attirer la prospérité : rondes, elles rappellent des pièces de monnaie. La tradition remonterait à la Rome antique, où l’on offrait des sachets de lentilles pour souhaiter chance et richesse, selon Fox."
+    },
+    {
+     "h": "Le hoppin’ John",
+     "b": "Ce plat de pois à œil noir, de riz et de porc, vient d’Africains réduits en esclavage aux États-Unis, au XIXe siècle, surtout en Caroline du Sud. On ignore comment il est devenu un symbole de chance. Le nom viendrait peut-être de « pois pigeons », en français."
+    },
+    {
+     "h": "Porc et choucroute",
+     "b": "En Pennsylvanie et en Ohio, on mange du porc parce que le cochon fouille vers l’avant, symbole de progrès, et de la choucroute, dont les longs filaments évoquent richesse et longue vie. Les Hollandais de Pennsylvanie ont apporté cette tradition germanique; elle coïncidait avec l’abattage et la récolte de chou."
+    },
+    {
+     "h": "Le fil conducteur",
+     "b": "Beaucoup de ces aliments évoquent des pièces : lentilles, pois, ou la vasilopita grecque, cuite avec une pièce cachée. Les douze raisins espagnols, eux, ont deux origines possibles : des producteurs d’Alicante au début du XXe siècle, ou des journaux madrilènes des années 1880."
+    },
+    {
+     "q": "Pourquoi mange-t-on des lentilles au Nouvel An en Italie ?",
+     "o": [
+      "Elles ressemblent à des pièces de monnaie",
+      "Elles sont la seule légumineuse de saison",
+      "Elles se gardent un an"
+     ],
+     "a": 0,
+     "w": "Rondes et plates comme des pièces, elles symbolisent la prospérité."
+    },
+    {
+     "q": "Pourquoi le porc porte-t-il chance en Pennsylvanie ?",
+     "o": [
+      "Il est le plat le moins cher",
+      "Le cochon fouille vers l’avant, symbole de progrès",
+      "Il se cuit très vite"
+     ],
+     "a": 1,
+     "w": "On dit que le cochon « fouille vers l’avant », signe de progrès."
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-voyage",
+   "date": "2027-01-01",
+   "prio": 2,
+   "cat": "Voyage",
+   "t": "Avant de partir au soleil : ce que l’assurance voyage doit vraiment couvrir",
+   "s": "Le régime public n’est pas fait pour l’étranger; Affaires mondiales Canada liste ce qu’il faut vérifier",
+   "maj": "À jour : 1er janv. 2027 (pages d’Affaires mondiales Canada)",
+   "pic": "soleil",
+   "src": [
+    "https://www.international.gc.ca/world-monde/stories-histoires/2025/2025-01-22-essential-preperation-preparation-essentielle.aspx?lang=eng",
+    "https://www.canada.ca/en/global-affairs/news/2019/01/advice-for-canadian-travellers-buy-travel-insurance.html",
+    "https://on.bluecross.ca/travel-insurance/travel-tips/what-to-check-before-a-trip"
+   ],
+   "cards": [
+    {
+     "h": "Le régime public",
+     "b": "Selon Affaires mondiales Canada, l’assurance maladie publique canadienne n’est « presque certainement pas valide » hors du Canada. Les hôpitaux étrangers peuvent être très coûteux et exiger un paiement immédiat. Le gouvernement fédéral ne paie pas les frais médicaux d’un Canadien à l’étranger."
+    },
+    {
+     "h": "Ce qu’il faut couvrir",
+     "b": "Même pour un court séjour, la police devrait couvrir l’évacuation médicale, les conditions préexistantes, le rapatriement, l’annulation ou l’interruption du voyage, et les bagages perdus ou volés. Affaires mondiales conseille d’acheter la meilleure assurance qu’on peut se permettre, même jeune et en santé."
+    },
+    {
+     "h": "Les pièges",
+     "b": "Selon Affaires mondiales, beaucoup de polices ne couvrent pas les voyages vers une région visée par un avis « évitez tout voyage » ou « évitez les voyages non essentiels ». Blue Cross ajoute de déclarer les conditions préexistantes et de confirmer que les activités prévues sont admissibles."
+    },
+    {
+     "h": "Avant le départ",
+     "b": "Vérifier que le passeport est valide au moins six mois après le retour et lire l’avis de voyage de la destination. S’inscrire au service Inscription des Canadiens à l’étranger, garder des copies des documents séparées des originaux, et conserver le numéro d’assistance de l’assureur."
+    },
+    {
+     "q": "Que dit Affaires mondiales Canada du régime public de santé à l’étranger ?",
+     "o": [
+      "Il couvre tous les frais",
+      "Il n’est presque certainement pas valide hors du Canada",
+      "Il couvre seulement les urgences"
+     ],
+     "a": 1,
+     "w": "L’assurance maladie publique canadienne n’est presque certainement pas valide à l’étranger."
+    },
+    {
+     "q": "Pourquoi lire l’avis de voyage avant d’acheter l’assurance ?",
+     "o": [
+      "Les avis changent les tarifs de vol",
+      "Beaucoup de polices ne couvrent pas les régions sous avis « évitez tout voyage »",
+      "Les avis remplacent l’assurance"
+     ],
+     "a": 1,
+     "w": "Plusieurs polices excluent les voyages vers des régions visées par un avis « évitez tout voyage » ou « non essentiel »."
+    }
+   ]
+  },
+  {
+   "id": "d-20270101-domainepublic",
+   "date": "2027-01-01",
+   "prio": 2,
+   "cat": "Culture",
+   "t": "Domaine public 2027 : Dracula, Frankenstein et les œuvres de 1931 deviennent libres aux États-Unis",
+   "s": "Le 1er janvier 2027, les droits américains expirent pour les films, livres et chansons de 1931",
+   "maj": "À jour : 1er janv. 2027 (aux États-Unis)",
+   "pic": "loi",
+   "src": [
+    "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
+    "https://www.popsci.com/technology/dracula-frankenstein-enter-public-domain-2027/"
+   ],
+   "cards": [
+    {
+     "h": "La règle",
+     "b": "Aux États-Unis, les droits d’auteur des films, livres, chansons et œuvres d’art de 1931 ont expiré le 1er janvier 2027, après 95 ans. Les enregistrements sonores de 1926 sortent aussi du droit d’auteur, après 100 ans. N’importe qui peut désormais les utiliser ou les réinterpréter."
+    },
+    {
+     "h": "Les films",
+     "b": "Selon le Smithsonian et PopSci : Dracula, avec Béla Lugosi, et Frankenstein, de James Whale, avec Boris Karloff, tous deux d’Universal; Dr Jekyll and Mr Hyde, avec Fredric March; M, de Fritz Lang, avec Peter Lorre (PopSci); et Les Lumières de la ville, de Charlie Chaplin (Smithsonian)."
+    },
+    {
+     "h": "Livres, art, musique",
+     "b": "On compte La Terre chinoise de Pearl Buck, Sanctuary de William Faulkner, la première édition de The Joy of Cooking et Les Vagues de Virginia Woolf. Côté arts : La Persistance de la mémoire de Dalí et la chanson « As Time Goes By ». Le dessin animé The Moose Hunt présente le chien Pluto."
+    },
+    {
+     "h": "Les limites",
+     "b": "Ce qui est libre, c’est l’œuvre de 1931 elle-même; les articles ne précisent pas quels éléments ajoutés plus tard restent protégés, et PopSci prévient que les résultats peuvent varier. Notre lecture : ces règles visent les États-Unis, et on ne peut pas les appliquer telles quelles au Canada."
+    },
+    {
+     "q": "Après combien d’années les œuvres de 1931 entrent-elles dans le domaine public américain ?",
+     "o": [
+      "70 ans",
+      "95 ans",
+      "120 ans"
+     ],
+     "a": 1,
+     "w": "Les œuvres publiées en 1931 sont libres après 95 ans, soit le 1er janvier 2027."
+    },
+    {
+     "q": "Quel film de 1931 met en vedette Boris Karloff ?",
+     "o": [
+      "Dracula",
+      "Frankenstein",
+      "M"
+     ],
+     "a": 1,
+     "w": "Frankenstein, réalisé par James Whale, avec Boris Karloff dans le rôle du monstre."
     }
    ]
   }
